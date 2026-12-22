@@ -1,0 +1,17 @@
+# 운영체제·편집기 파일
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 임시 파일
+*.tmp
+*.log
+__pycache__/
+
+# 비밀 정보는 절대 저장소에 넣지 않음
+.env
+.env.*
+*.key
+*.pem
+credentials*
