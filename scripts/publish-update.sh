@@ -23,10 +23,8 @@ fi
 git add -A
 git commit -m "$MSG"
 
-if git remote get-url origin >/dev/null 2>&1; then
-  git push origin HEAD
-  echo "푸시 완료. Cloudflare Pages가 자동으로 다시 배포합니다 (보통 1~2분)."
-else
-  echo "아직 GitHub 저장소(origin)가 연결되지 않았습니다."
-  echo "커밋만 해 두었습니다. README-자동갱신.md의 연결 단계를 먼저 해 주세요."
-fi
+# GitHub 저장소 slammer050505-sudo/marketpatch-homepage 에 API로 푸시합니다.
+# 토큰은 보안 저장소에 있고, 헬퍼가 대리 자격증명으로 호출합니다. 수동 ZIP 업로드 없음.
+# 배포 주기: 급등 영상 3시간, 아파트 하루 2회, 증시 하루 1회 (하루 최대 9회, 월 약 279회)
+python3 ~/workspace/custom-connectors/custom.github/bin/github_publish.py push "$PWD" "$MSG"
+echo "푸시 완료. Cloudflare Pages가 연결되면 자동으로 다시 배포합니다 (보통 1~2분)."
