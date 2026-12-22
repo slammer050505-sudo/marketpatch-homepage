@@ -236,11 +236,10 @@ a.thumb{text-decoration:none}
 .timeline-note{padding:16px 0 16px 34px;color:var(--muted);font-size:13.5px;font-weight:600}
 
 /* about */
-.about-panel{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;background:
+.about-panel{display:grid;grid-template-columns:1fr;align-items:center;background:
   radial-gradient(560px 300px at 100% 0%,rgba(240,100,35,.32),transparent 60%),
   linear-gradient(128deg,var(--navy-deep),var(--navy) 65%,#1e4568);
   color:#fff;border-radius:26px;padding:42px;box-shadow:var(--sh-md)}
-.about-photo{width:148px;height:148px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.85);box-shadow:var(--sh-lg)}
 .about-panel .section-kicker{color:#ffb27a}
 .about-panel h2{color:#fff}
 .about-lead{font-size:20px;font-weight:800;margin:14px 0 7px;line-height:1.55}

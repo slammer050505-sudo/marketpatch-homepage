@@ -16,7 +16,6 @@
 - `assets/character.jpg` — 메인 등장인물 사진 (사용자 제공 사진에서 상태바·브라우저 UI·검은 여백을 잘라낸 크롭본, 945x1035)
 - `assets/character-profile.jpg` — 등장인물 원형 프로필용 얼굴 크롭본 (480x480)
 - `assets/cover-figure.jpg` — 블로그 커버 캡처에서 잘라낸 참고용 크롭본 (현재 페이지에서는 미사용)
-- `assets/profile.jpg` — 운영자 알렉스 오 프로필 사진 (소개 섹션용, 150x150)
 - `assets/og.svg`, `assets/favicon.svg` — 공유 미리보기와 파비콘 (네이비+오렌지)
 - `privacy.html`, `robots.txt`, `_headers`
 
