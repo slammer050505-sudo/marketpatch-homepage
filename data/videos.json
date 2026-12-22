@@ -1,0 +1,183 @@
+{
+  "updated_at": "2026-12-22T14:20:00+09:00",
+  "note": "공개 보도·집계 표본, 2026-12-22 확인. 조회수·검색량은 각 출처 표기 시점 기준",
+  "categories": [
+    {
+      "id": "romance",
+      "label": "1. 연애",
+      "items": [
+        {
+          "title": "임찬규♥손새은, 5년 열애 끝 부부 됐다",
+          "channel": "인스타그램 릴스",
+          "views": "공개 수치 없음",
+          "age": "12월 21일 게시",
+          "url": "https://www.instagram.com/reel/DhNRFaVh7bO/",
+          "source": "인스타그램 공개 게시물",
+          "youtube_url": "https://www.youtube.com/results?search_query=%EC%9E%84%EC%B0%AC%EA%B7%9C%20%EC%86%90%EC%83%88%EC%9D%80%20%EA%B2%B0%ED%98%BC"
+        },
+        {
+          "title": "손새은♥임찬규 5년 열애 끝 결혼",
+          "channel": "스타뉴스",
+          "views": "-",
+          "age": "12월 19일 보도",
+          "url": "https://www.starnewskorea.com/star/2026/12/19/2026121819564915533",
+          "source": "스타뉴스",
+          "youtube_url": "https://www.youtube.com/results?search_query=%EC%86%90%EC%83%88%EC%9D%80%20%EC%9E%84%EC%B0%AC%EA%B7%9C%20%EA%B2%B0%ED%98%BC"
+        },
+        {
+          "title": "허경환, 비연예인 예비신부와 결혼·임신 소식 발표",
+          "channel": "실시간 검색어 집계",
+          "views": "구글 검색량 5만+ (12월 22일 11:30 기준)",
+          "age": "12월 22일",
+          "url": "https://dima.tools/trending/",
+          "source": "디마툴즈 실시간 검색어",
+          "youtube_url": "https://www.youtube.com/results?search_query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EB%B0%9C%ED%91%9C"
+        },
+        {
+          "title": "미운 우리 새끼 스테파니, 재회와 연애사 공개",
+          "channel": "SBS 미운 우리 새끼",
+          "views": "인기 키워드 1위 (12월 21일 집계)",
+          "age": "12월 21일 방송",
+          "url": "https://some.co.kr/trending/daily/2026-12-22",
+          "source": "썸트렌드 키워드 브리핑",
+          "youtube_url": "https://www.youtube.com/results?search_query=%EB%AF%B8%EC%9A%B4%20%EC%9A%B0%EB%A6%AC%20%EC%83%88%EB%81%BC%20%EC%8A%A4%ED%85%8C%ED%8C%8C%EB%8B%88"
+        }
+      ]
+    },
+    {
+      "id": "politics-economy",
+      "label": "2. 정치·경제",
+      "items": [
+        {
+          "title": "코스피, 美 반도체 수출규제 강화에 하락…외국인 13거래일째 ‘팔자’",
+          "channel": "이투데이",
+          "views": "-",
+          "age": "12월 22일",
+          "url": "https://www.etoday.co.kr/news/view/2663997?trc=main_list_news",
+          "source": "이투데이",
+          "youtube_url": "https://www.youtube.com/results?search_query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EB%8F%84"
+        },
+        {
+          "title": "非 반도체 순환매 지속…소부장·순환매 대응 [먼데이 종결자]",
+          "channel": "머니팜 한국경제TV",
+          "views": "-",
+          "age": "12월 22일",
+          "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220093",
+          "source": "한국경제TV",
+          "youtube_url": "https://www.youtube.com/results?search_query=%EB%A8%BC%EB%8D%B0%EC%9D%B4%20%EC%A2%85%EA%B2%B0%EC%9E%90%20%EC%86%8C%EB%B6%80%EC%9E%A5%20%EC%88%9C%ED%99%98%EB%A7%A4"
+        },
+        {
+          "title": "GTX 삼성역 철근 누락, 기둥 80개 보강 결정",
+          "channel": "정부합동점검단 발표",
+          "views": "인기 키워드 상위 (12월 21일 집계)",
+          "age": "12월 21일 발표",
+          "url": "https://some.co.kr/trending/daily/2026-12-22",
+          "source": "썸트렌드 키워드 브리핑",
+          "youtube_url": "https://www.youtube.com/results?search_query=GTX%20%EC%82%BC%EC%84%B1%EC%97%AD%20%EC%B2%A0%EA%B7%BC%20%EB%88%84%EB%9D%BD%20%EB%B3%B4%EA%B0%95"
+        },
+        {
+          "title": "현대차 주가 15.23% 급등, 31만4천원 마감",
+          "channel": "유가증권시장",
+          "views": "인기 키워드 8위 (12월 21일 집계)",
+          "age": "12월 21일",
+          "url": "https://some.co.kr/trending/daily/2026-12-22",
+          "source": "썸트렌드·여성신문 보도",
+          "youtube_url": "https://www.youtube.com/results?search_query=%ED%98%84%EB%8C%80%EC%B0%A8%20%EC%A3%BC%EA%B0%80%20%EA%B8%89%EB%93%B1"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "label": "3. 스포츠",
+      "items": [
+        {
+          "title": "‘괴물 수비수’ 김민재 EPL 입성 가능성, 아스널→맨유 관심",
+          "channel": "급상승 검색어 집계",
+          "views": "검색량 1000+ 표기",
+          "age": "12월 22일 08:10 확인",
+          "url": "https://xn--hy1b46cpil42g.com/insights/daily-trend-2026-12-22/",
+          "source": "트렌드랩 일간 브리핑",
+          "youtube_url": "https://www.youtube.com/results?search_query=%EA%B9%80%EB%AF%BC%EC%9E%AC%20%EC%95%84%EC%8A%A4%EB%84%90%20%EB%A7%A8%EC%9C%A0%20%EC%9D%B4%EC%A0%81"
+        },
+        {
+          "title": "김민재 사생활, 뮌헨 훈련장 소동+스토킹 사건",
+          "channel": "스포츠조선",
+          "views": "-",
+          "age": "12월 22일",
+          "url": "https://www.sportschosun.com/football/2026-12-22/202612220100127750009599",
+          "source": "스포츠조선",
+          "youtube_url": "https://www.youtube.com/results?search_query=%EA%B9%80%EB%AF%BC%EC%9E%AC%20%EB%AE%8C%ED%97%A8%20%ED%9B%88%EB%A0%A8%EC%9E%A5%20%EC%8A%A4%ED%86%A0%ED%82%B9"
+        },
+        {
+          "title": "두산, 포수 박동원과 4년 최대 50억원 FA 계약",
+          "channel": "두산 베어스",
+          "views": "인기 키워드 3위 (12월 21일 집계)",
+          "age": "12월 21일 발표",
+          "url": "https://some.co.kr/trending/daily/2026-12-22",
+          "source": "썸트렌드 키워드 브리핑",
+          "youtube_url": "https://www.youtube.com/results?search_query=%EB%91%90%EC%82%B0%20%EB%B0%95%EB%8F%99%EC%9B%90%20FA%20%EA%B3%84%EC%95%BD"
+        },
+        {
+          "title": "KT, 좌완 박성웅과 연봉 4천만원 계약",
+          "channel": "KT 위즈",
+          "views": "실시간 검색어 상위 (12월 22일 11:30 기준)",
+          "age": "12월 22일",
+          "url": "https://dima.tools/trending/",
+          "source": "디마툴즈 실시간 검색어",
+          "youtube_url": "https://www.youtube.com/results?search_query=KT%20%EB%B0%95%EC%84%B1%EC%9B%85%20%EA%B3%84%EC%95%BD"
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "label": "4. 기타 일반",
+      "items": [
+        {
+          "title": "황영웅 ‘청춘, 상영 중’ 유튜브 하이프 1위",
+          "channel": "유튜브 하이프",
+          "views": "티저 26만 회(12월 19일 기준)",
+          "age": "12월 22일 오전 확인",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=332599",
+          "source": "더퍼블릭",
+          "youtube_url": "https://www.youtube.com/watch?v=xXiIOO_jhj0"
+        },
+        {
+          "title": "성리 ‘오늘 이 밤’ 경연 영상 620만 뷰 돌파",
+          "channel": "MBN MUSIC",
+          "views": "621만 회(12월 22일 09시 기준)",
+          "age": "12월 22일",
+          "url": "https://www.ajunews.com/view/20261222091354957",
+          "source": "아주경제",
+          "youtube_url": "https://www.youtube.com/watch?v=e229ghL4akE"
+        },
+        {
+          "title": "성리·나태주 ‘비에 스친 날들’ 무대 영상 58만 회",
+          "channel": "KBS 레전드 케이팝",
+          "views": "58만 회 (12월 22일 오전 10:30 기준)",
+          "age": "공개 9일째",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=332607",
+          "source": "더퍼블릭",
+          "youtube_url": "https://www.youtube.com/watch?v=KTrMQ9x7Zzg"
+        },
+        {
+          "title": "장한별 ‘Drowning’ 커버 영상, 유튜브 하이프 5위",
+          "channel": "장한별 유튜브",
+          "views": "조회수 11만 회 돌파 (12월 20일 기준)",
+          "age": "12월 22일 오전 확인",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=332604",
+          "source": "더퍼블릭",
+          "youtube_url": "https://www.youtube.com/watch?v=cfQbza8xhxI"
+        },
+        {
+          "title": "임영웅 ‘킬링보이스’ 선공개 ‘사랑은 늘 도망가’ 56만 뷰",
+          "channel": "딩고뮤직",
+          "views": "56만 회 (12월 22일 오전 기준)",
+          "age": "12월 22일 오후 6시 본편 공개",
+          "url": "https://www.nocutnews.co.kr/news/6625444",
+          "source": "노컷뉴스",
+          "youtube_url": "https://www.youtube.com/watch?v=dfoVHgCziHU"
+        }
+      ]
+    }
+  ]
+}

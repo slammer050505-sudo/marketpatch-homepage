@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#16324f"/>
+  <rect width="1200" height="14" fill="#e85d04"/>
+  <circle cx="1060" cy="90" r="260" fill="#f06423" opacity="0.25"/>
+  <rect x="80" y="120" width="64" height="64" rx="16" fill="#e85d04"/>
+  <text x="112" y="166" font-size="38" font-weight="900" text-anchor="middle" fill="#ffffff" font-family="sans-serif">M</text>
+  <text x="80" y="290" font-size="104" font-weight="900" fill="#ffffff" font-family="sans-serif">마켓패치</text>
+  <text x="82" y="372" font-size="50" font-weight="700" fill="#f5b98a" font-family="sans-serif">세계를 읽는 투자노트</text>
+  <text x="82" y="466" font-size="38" fill="#d7e1ea" font-family="sans-serif">화제의 경제 뉴스와 종목, 내 투자에 미치는 영향을 쉽게 풉니다.</text>
+</svg>
