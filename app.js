@@ -99,15 +99,30 @@ async function initMarket() {
 let videoData = null;
 const playSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>';
 const fmtNum = n => Number(n).toLocaleString('ko-KR');
+const thumbClass = c => ({'정치·경제':'thumb-politics-economy','연예':'thumb-romance','스포츠':'thumb-sports','기타':'thumb-general'}[c] || 'thumb-general');
 async function initVideos() {
   videoData = await load('data/videos.json');
-  $('#videos-updated').textContent = fmtDate(videoData.measured_at || videoData.updated_at) + ' 측정';
-  const tabs = $('#video-tabs'); if (tabs) tabs.remove();
-  const items = videoData.items || [];
-  $('#video-cards').innerHTML = items.length ? items.map((v, n) => `
+  const measured = fmtDate(videoData.measured_at || videoData.updated_at);
+  $('#videos-updated').textContent = measured + ' 측정';
+  const cats = videoData.categories || [];
+  const kws = videoData.keywords || [];
+  $('#keyword-dashboard').innerHTML = kws.length ? `
+    <div class="keyword-head"><h3>오늘의 급등 키워드</h3><span>${esc(measured)} 측정 · 카테고리 Top 5 제목에서 추출</span></div>
+    <div class="keyword-grid">${kws.map((k, n) => `
+      <div class="keyword-card"><span class="keyword-rank">${n + 1}</span><strong>${esc(k.keyword)}</strong>
+      <small>${esc((k.categories || []).join(' · '))} · 영상 ${k.count}개 · 합산 ${fmtNum(k.total_multiple)}배</small></div>`).join('')}
+    </div>` : '';
+  const tabs = $('#video-tabs');
+  const render = idx => {
+    tabs.querySelectorAll('button').forEach((b, i) => {
+      b.classList.toggle('active', i === idx);
+      b.setAttribute('aria-pressed', String(i === idx));
+    });
+    const items = (cats[idx] && cats[idx].items) || [];
+    $('#video-cards').innerHTML = items.length ? items.map((v, n) => `
     <article class="rank-item">
       <span class="rank-num" aria-hidden="true">${n + 1}</span>
-      <a class="thumb thumb-general" href="${esc(v.youtube_url)}" target="_blank" rel="noopener" aria-label="${esc(v.title)} 유튜브 바로가기">${playSvg}<small>${esc(v.category || '유튜브')}</small></a>
+      <a class="thumb ${thumbClass(v.category)}" href="${esc(v.youtube_url)}" target="_blank" rel="noopener" aria-label="${esc(v.title)} 유튜브 바로가기">${playSvg}<small>${esc(v.category || '유튜브')}</small></a>
       <span class="rank-body">
         <h3>${esc(v.title)}</h3>
         <span class="rank-meta">${esc(v.channel)} · ${esc(v.category || '')} · ${esc(v.published_at || '')} 게시</span>
@@ -117,7 +132,11 @@ async function initVideos() {
         </span>
       </span>
     </article>`).join('') : '<p class="empty-state">아직 수집된 영상이 없습니다. 다음 갱신에서 채워집니다.</p>';
-  reveal($('#video-cards'));
+    reveal($('#video-cards'));
+  };
+  tabs.innerHTML = cats.map((c, i) => `<button type="button" data-cat="${i}" aria-pressed="${i === 0}">${esc(c.label)} Top 5</button>`).join('');
+  tabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => render(Number(b.dataset.cat))));
+  render(0);
 }
 
 let aptData = null;

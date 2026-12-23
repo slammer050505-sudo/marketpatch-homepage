@@ -61,26 +61,41 @@ if market:
 videos = load("videos.json")
 if videos:
     stale("videos.json", videos, 24)
-    items = videos.get("items", [])
-    if len(items) != 5:
-        errors.append(f"videos.json: Top 5가 아닙니다 (현재 {len(items)}개)")
-    multiples = []
-    for item in items:
-        yt = item.get("youtube_url", "")
-        if not re.match(r"https://www\.youtube\.com/watch\?v=[\w-]+$", yt):
-            errors.append(f"videos.json '{item.get('title')}': 유튜브 영상 링크가 아닙니다 ({yt})")
-        if item.get("url") or item.get("source"):
-            errors.append(f"videos.json '{item.get('title')}': 신문/외부 출처 필드가 남아 있습니다. 유튜브 전용이어야 합니다")
-        views, subs, mult = item.get("views"), item.get("subscribers"), item.get("multiple")
-        if not isinstance(views, int) or not isinstance(subs, int) or subs <= 0:
-            errors.append(f"videos.json '{item.get('title')}': 조회수/구독자수가 숫자가 아닙니다")
-        else:
-            calc = round(views / subs, 2)
-            if abs(calc - mult) > 0.01:
-                errors.append(f"videos.json '{item.get('title')}': 배수 {mult}가 계산값 {calc}와 다릅니다")
-            multiples.append(mult)
-    if multiples != sorted(multiples, reverse=True):
-        errors.append("videos.json: 배수 큰 순으로 정렬되지 않았습니다")
+    labels = [c.get("label") for c in videos.get("categories", [])]
+    if labels != ["정치·경제", "연예", "스포츠", "기타"]:
+        errors.append(f"videos.json: 카테고리 순서가 다릅니다 ({labels})")
+    seen_urls = set()
+    for cat in videos.get("categories", []):
+        items = cat.get("items", [])
+        if len(items) != 5:
+            errors.append(f"videos.json {cat.get('label')}: Top 5가 아닙니다 (현재 {len(items)}개)")
+        multiples = []
+        for item in items:
+            yt = item.get("youtube_url", "")
+            if not re.match(r"https://www\.youtube\.com/watch\?v=[\w-]+$", yt):
+                errors.append(f"videos.json '{item.get('title')}': 유튜브 영상 링크가 아닙니다 ({yt})")
+            if yt in seen_urls:
+                errors.append(f"videos.json '{item.get('title')}': 중복 영상입니다")
+            seen_urls.add(yt)
+            if item.get("url") or item.get("source"):
+                errors.append(f"videos.json '{item.get('title')}': 신문/외부 출처 필드가 남아 있습니다. 유튜브 전용이어야 합니다")
+            if item.get("category") != cat.get("label"):
+                errors.append(f"videos.json '{item.get('title')}': 카테고리가 {cat.get('label')}와 다릅니다")
+            views, subs, mult = item.get("views"), item.get("subscribers"), item.get("multiple")
+            if not isinstance(views, int) or not isinstance(subs, int) or subs <= 0:
+                errors.append(f"videos.json '{item.get('title')}': 조회수/구독자수가 숫자가 아닙니다")
+            else:
+                if views < 50000 or subs < 1000:
+                    errors.append(f"videos.json '{item.get('title')}': 제외 기준(조회 5만/구독 1천) 미만입니다")
+                calc = round(views / subs, 2)
+                if abs(calc - mult) > 0.01:
+                    errors.append(f"videos.json '{item.get('title')}': 배수 {mult}가 계산값 {calc}와 다릅니다")
+                multiples.append(mult)
+        if multiples != sorted(multiples, reverse=True):
+            errors.append(f"videos.json {cat.get('label')}: 배수 큰 순으로 정렬되지 않았습니다")
+    kws = videos.get("keywords", [])
+    if not 8 <= len(kws) <= 15:
+        errors.append(f"videos.json: 키워드가 8~15개가 아닙니다 (현재 {len(kws)}개)")
 
 apts = load("apartments.json")
 if apts:

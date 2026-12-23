@@ -345,3 +345,17 @@ a.thumb{text-decoration:none}
   .card,.issue,.index-card,.rank-item{box-shadow:none;break-inside:avoid}
   .reveal{opacity:1;transform:none}
 }
+
+/* keyword dashboard */
+.keyword-dashboard{background:linear-gradient(140deg,var(--navy-deep),var(--navy));border-radius:var(--r-lg);padding:22px;margin-bottom:20px;color:#fff;box-shadow:var(--sh-sm)}
+.keyword-dashboard:empty{display:none}
+.keyword-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.keyword-head h3{margin:0;font-size:20px;font-weight:900;letter-spacing:-.02em}
+.keyword-head span{font-size:12.5px;font-weight:700;color:rgba(255,255,255,.72)}
+.keyword-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.keyword-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:13px 15px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.keyword-rank{font-size:11px;font-weight:900;color:#ffb27a;letter-spacing:.08em}
+.keyword-card strong{font-size:18px;font-weight:900;letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.keyword-card small{font-size:12px;font-weight:700;color:rgba(255,255,255,.72);line-height:1.45}
+@media (max-width:900px){.keyword-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.keyword-grid{grid-template-columns:repeat(2,1fr)}.keyword-dashboard{padding:17px}}

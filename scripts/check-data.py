@@ -39,12 +39,20 @@ if market:
 
 videos = load("videos.json")
 if videos:
-    need(videos, ["updated_at", "measured_at", "method", "items"], "videos.json")
-    if len(videos.get("items", [])) != 5:
-        errors.append(f"videos.json: Top 5가 아닙니다 (현재 {len(videos.get('items', []))}개)")
-    for i, item in enumerate(videos.get("items", [])):
-        need(item, ["title", "channel", "category", "views", "subscribers", "multiple",
-                    "published_at", "youtube_url"], f"videos.json items[{i}]")
+    need(videos, ["updated_at", "measured_at", "method", "categories", "keywords"], "videos.json")
+    labels = [c.get("label") for c in videos.get("categories", [])]
+    if labels != ["정치·경제", "연예", "스포츠", "기타"]:
+        errors.append(f"videos.json: 카테고리 순서가 다릅니다 ({labels})")
+    for c in videos.get("categories", []):
+        if len(c.get("items", [])) != 5:
+            errors.append(f"videos.json {c.get('label')}: Top 5가 아닙니다 (현재 {len(c.get('items', []))}개)")
+        for i, item in enumerate(c.get("items", [])):
+            need(item, ["title", "channel", "category", "views", "subscribers", "multiple",
+                        "published_at", "youtube_url"], f"videos.json {c.get('label')}[{i}]")
+    if not 8 <= len(videos.get("keywords", [])) <= 15:
+        errors.append(f"videos.json: 키워드가 8~15개가 아닙니다 (현재 {len(videos.get('keywords', []))}개)")
+    for i, k in enumerate(videos.get("keywords", [])):
+        need(k, ["keyword", "count", "total_multiple", "categories"], f"videos.json keywords[{i}]")
 
 apts = load("apartments.json")
 if apts:
