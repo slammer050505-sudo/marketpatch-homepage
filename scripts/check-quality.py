@@ -61,20 +61,26 @@ if market:
 videos = load("videos.json")
 if videos:
     stale("videos.json", videos, 24)
-    seen_titles, seen_urls = {}, {}
-    for c in videos.get("categories", []):
-        for item in c.get("items", []):
-            title = re.sub(r"\s+", "", item.get("title", ""))
-            if title in seen_titles:
-                warnings.append(f"videos.json: 중복 제목 '{item.get('title')}' ({seen_titles[title]} / {c.get('label')})")
-            seen_titles[title] = c.get("label")
-            url = item.get("url", "")
-            if url in seen_urls:
-                warnings.append(f"videos.json: 중복 링크 {url}")
-            seen_urls[url] = c.get("label")
-            yt = item.get("youtube_url", "")
-            if not yt.startswith("https://www.youtube.com/"):
-                errors.append(f"videos.json '{item.get('title')}': 유튜브 바로가기 링크가 없거나 youtube.com 주소가 아닙니다")
+    items = videos.get("items", [])
+    if len(items) != 5:
+        errors.append(f"videos.json: Top 5가 아닙니다 (현재 {len(items)}개)")
+    multiples = []
+    for item in items:
+        yt = item.get("youtube_url", "")
+        if not re.match(r"https://www\.youtube\.com/watch\?v=[\w-]+$", yt):
+            errors.append(f"videos.json '{item.get('title')}': 유튜브 영상 링크가 아닙니다 ({yt})")
+        if item.get("url") or item.get("source"):
+            errors.append(f"videos.json '{item.get('title')}': 신문/외부 출처 필드가 남아 있습니다. 유튜브 전용이어야 합니다")
+        views, subs, mult = item.get("views"), item.get("subscribers"), item.get("multiple")
+        if not isinstance(views, int) or not isinstance(subs, int) or subs <= 0:
+            errors.append(f"videos.json '{item.get('title')}': 조회수/구독자수가 숫자가 아닙니다")
+        else:
+            calc = round(views / subs, 2)
+            if abs(calc - mult) > 0.01:
+                errors.append(f"videos.json '{item.get('title')}': 배수 {mult}가 계산값 {calc}와 다릅니다")
+            multiples.append(mult)
+    if multiples != sorted(multiples, reverse=True):
+        errors.append("videos.json: 배수 큰 순으로 정렬되지 않았습니다")
 
 apts = load("apartments.json")
 if apts:

@@ -1,174 +1,58 @@
 {
-  "updated_at": "2026-12-23T13:55:57+09:00",
-  "note": "공개 보도·집계 표본, 2026-12-23 확인. 조회수는 출처 표기 시점 기준",
-  "categories": [
+  "updated_at": "2026-12-23T14:32:54+09:00",
+  "measured_at": "2026-12-23T14:32:54+09:00",
+  "method": "유튜브 전용: 최근 7일 영상 중 조회수÷구독자수 배수가 큰 순 Top 5. 조회수 5만 미만·구독자 1천 미만·구독자 비공개 채널 제외. 신문기사 사용 안 함.",
+  "note": "조회수와 구독자수는 측정 시각에 유튜브에서 직접 확인한 값입니다.",
+  "items": [
     {
-      "id": "romance",
-      "label": "1. 연애",
-      "items": [
-        {
-          "title": "에일리, 최시훈과 2년 만에 이혼…서로의 앞날 응원",
-          "channel": "연합뉴스TV",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 보도",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612221020089KR",
-          "source": "연합뉴스TV",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EC%97%90%EC%9D%BC%EB%A6%AC%20%EC%B5%9C%EC%8B%9C%ED%9B%88%20%ED%95%A9%EC%9D%98%20%EC%9D%B4%ED%98%BC"
-        },
-        {
-          "title": "결혼·임신 발표한 허경환에 이어지는 축하",
-          "channel": "조선비즈",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 보도",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/22/GUZDOMJRGUZDEYTBHFSDAMLCGM/",
-          "source": "조선비즈",
-          "youtube_url": "https://www.youtube.com/results?search_query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EB%B0%9C%ED%91%9C"
-        },
-        {
-          "title": "환승연애4 민경, 승용에게 명품 시계 선물 화제",
-          "channel": "엑스포츠뉴스",
-          "views": "공개 수치 없음",
-          "age": "12월 23일 보도",
-          "url": "https://www.xportsnews.com/article/2231396",
-          "source": "엑스포츠뉴스",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EB%AF%BC%EC%99%80%EC%99%80%20%EB%82%A8%EC%B9%9C%20%EC%83%9D%EC%9D%BC%EC%97%90%20%EC%A7%84%EC%8B%AC%EC%9D%B8%20%EC%97%AC%EC%9E%90"
-        },
-        {
-          "title": "모델 고소현, 짠한형에서 열애 인정",
-          "channel": "마이데일리",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 보도",
-          "url": "https://www.mydaily.co.kr/page/view/2026122210304773801",
-          "source": "마이데일리",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EC%A7%A0%ED%95%9C%ED%98%95%20%EA%B3%A0%EC%86%8C%ED%98%84%20%EC%97%B4%EC%95%A0"
-        }
-      ]
+      "title": "\"여행 때 본 건 다 가짜예요...\" 한국인들이 오해하는 일본 서민들의 실제 현실",
+      "channel": "경제나그네",
+      "category": "기타 일반",
+      "views": 828154,
+      "subscribers": 1390,
+      "multiple": 595.79,
+      "published_at": "2026-12-20",
+      "youtube_url": "https://www.youtube.com/watch?v=Rip5gLdlfDk"
     },
     {
-      "id": "politics-economy",
-      "label": "2. 정치·경제",
-      "items": [
-        {
-          "title": "공공기관 174개 지방이전, 한국은행은 세종으로",
-          "channel": "연합뉴스TV",
-          "views": "공개 수치 없음",
-          "age": "12월 23일 발표",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223103637Jrw",
-          "source": "연합뉴스TV",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20174%EA%B0%9C%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%84%B8%EC%A2%85"
-        },
-        {
-          "title": "정부, 내년 3.9% 성장 제시…민생에 50조원 투입",
-          "channel": "이투데이",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 보도",
-          "url": "https://www.etoday.co.kr/news/view/2663736",
-          "source": "이투데이",
-          "youtube_url": "https://www.youtube.com/results?search_query=2027%EB%85%84%20%EA%B2%BD%EC%A0%9C%EC%A0%95%EC%B1%85%EB%B0%A9%ED%96%A5%20%EC%84%B1%EC%9E%A5%EB%A5%A0%203.9%25"
-        },
-        {
-          "title": "코스피 2%대 하락 마감, 美 반도체 수출통제 우려",
-          "channel": "연합뉴스",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 마감",
-          "url": "https://www.yna.co.kr/view/AKR20261222137751008",
-          "source": "연합뉴스",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EC%BD%94%EC%8A%A4%ED%94%BC%205173%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C"
-        },
-        {
-          "title": "내년 4월 산업용 전기요금 지역별 차등 시행",
-          "channel": "연합뉴스",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 보도",
-          "url": "https://www.yna.co.kr/view/AKR20261222064100530",
-          "source": "연합뉴스",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EC%82%B0%EC%97%85%EC%9A%A9%20%EC%A0%84%EA%B8%B0%EC%9A%94%EA%B8%88%20%EC%A7%80%EC%97%AD%EB%B3%84%20%EC%B0%A8%EB%93%B1"
-        }
-      ]
+      "title": "동점 이후 무너진 일본! 2분 만에 2골 터뜨린 한국 | 하이라이트 일본 U18 1-3 대한민국 U18 | SBS컵 2026",
+      "channel": "Liu Farmer",
+      "category": "스포츠",
+      "views": 563315,
+      "subscribers": 2010,
+      "multiple": 280.26,
+      "published_at": "2026-12-18",
+      "youtube_url": "https://www.youtube.com/watch?v=TxC75n8luQ0"
     },
     {
-      "id": "sports",
-      "label": "3. 스포츠",
-      "items": [
-        {
-          "title": "이강인, KFA 올해의 선수 2년 연속…스페인도 주목",
-          "channel": "스포티비뉴스",
-          "views": "공개 수치 없음",
-          "age": "12월 23일 보도",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026347",
-          "source": "스포티비뉴스",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EC%9D%B4%EA%B0%95%EC%9D%B8%20KFA%20%EC%98%AC%ED%95%B4%EC%9D%98%20%EC%84%A0%EC%88%98%202%EB%85%84%20%EC%97%B0%EC%86%8D"
-        },
-        {
-          "title": "강소휘, 샐러리캡·FA 규정 개편한 KOVO 직격",
-          "channel": "스포츠조선",
-          "views": "공개 수치 없음",
-          "age": "12월 23일 보도",
-          "url": "https://www.sportschosun.com/volleyball/2026-12-22/202612220100132050009897",
-          "source": "스포츠조선",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EA%B0%95%EC%86%8C%ED%9C%98%20%EC%83%90%EB%9F%AC%EB%A6%AC%EC%BA%A1%20FA%20KOVO"
-        },
-        {
-          "title": "프로야구 kt, MLB 올스타 경력 로렌젠 영입",
-          "channel": "연합뉴스",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 발표",
-          "url": "https://www.yna.co.kr/view/AKR20261222065900007",
-          "source": "연합뉴스",
-          "youtube_url": "https://www.youtube.com/results?search_query=KT%20%EC%9C%84%EC%A6%88%20%EB%A7%88%EC%9D%B4%ED%81%B4%20%EB%A1%9C%EB%A0%8C%EC%A0%A0%20%EC%98%81%EC%9E%85"
-        },
-        {
-          "title": "박동원 이적 후폭풍, 포수 연쇄 이동 본격화",
-          "channel": "스포츠조선",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 보도",
-          "url": "https://www.sportschosun.com/baseball/2026-12-22/202612220100127460009577",
-          "source": "스포츠조선",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EB%B0%95%EB%8F%99%EC%9B%90%20%EB%91%90%EC%82%B0%20FA%20%EC%9D%B4%EC%A0%81"
-        }
-      ]
+      "title": "[태국반응] 박항서 태국 2부 10경기 무패에 관중 1만 1,639명 역대 신기록… 1부 평균 2배 몰리자 구단주 공개 편지와 마담 팡 VAR 부활까지",
+      "channel": "이슈한바퀴",
+      "category": "스포츠",
+      "views": 1123394,
+      "subscribers": 5130,
+      "multiple": 218.99,
+      "published_at": "2026-12-20",
+      "youtube_url": "https://www.youtube.com/watch?v=-EiqeKY6tgA"
     },
     {
-      "id": "general",
-      "label": "4. 기타 일반",
-      "items": [
-        {
-          "title": "서천 규모 3.6 지진, 중대본 1단계 가동",
-          "channel": "연합뉴스",
-          "views": "공개 수치 없음",
-          "age": "12월 23일 보도",
-          "url": "https://www.yna.co.kr/view/AKR20261223007151530",
-          "source": "연합뉴스",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EC%B6%A9%EB%82%A8%20%EC%84%9C%EC%B2%9C%20%EA%B7%9C%EB%AA%A8%203.6%20%EC%A7%80%EC%A7%84"
-        },
-        {
-          "title": "성탄절 북극한파 예보, 서울 영하 11도 전망",
-          "channel": "한국경제",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 보도",
-          "url": "https://www.hankyung.com/article/2026122263487",
-          "source": "한국경제",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EC%84%B1%ED%83%84%EC%A0%88%20%EB%B6%81%EA%B7%B9%ED%95%9C%ED%8C%8C%20%EC%84%9C%EC%9A%B8%20%EC%98%81%ED%95%98%2011%EB%8F%84"
-        },
-        {
-          "title": "투어스 커버 무대 1000만 뷰 돌파",
-          "channel": "스포츠동아",
-          "views": "1000만 회 돌파 (12월 22일 20:20 기준)",
-          "age": "12월 23일 보도",
-          "url": "https://sports.donga.com/ent/article/all/20261223/135252685/1",
-          "source": "스포츠동아",
-          "youtube_url": "https://www.youtube.com/results?search_query=KBS%20Kpop%20%ED%88%AC%EC%96%B4%EC%8A%A4%20%EC%97%B0%EC%95%A0%EC%9D%98%20%EC%A1%B0%EA%B1%B4%20%EC%BB%A4%EB%B2%84"
-        },
-        {
-          "title": "이마트 사원·대리급 권고사직에 노조 반발",
-          "channel": "연합뉴스",
-          "views": "공개 수치 없음",
-          "age": "12월 22일 보도",
-          "url": "https://www.yna.co.kr/amp/view/AKR20261222148100030",
-          "source": "연합뉴스",
-          "youtube_url": "https://www.youtube.com/results?search_query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EA%B6%8C%EA%B3%A0%EC%82%AC%EC%A7%81%20%EB%85%B8%EC%A1%B0%20%EB%B0%98%EB%B0%9C"
-        }
-      ]
+      "title": "\"시키는 대로만 해! 그럼 리그 제패!\" 태국 축구 영웅이 40년 만에 꺼낸 말 '박항서 말만 들으면 우리도 한국처럼 된다'",
+      "channel": "한국이 답이다",
+      "category": "스포츠",
+      "views": 170629,
+      "subscribers": 1990,
+      "multiple": 85.74,
+      "published_at": "2026-12-22",
+      "youtube_url": "https://www.youtube.com/watch?v=tXbF14D2fMU"
+    },
+    {
+      "title": "37살 내가 아직 결혼 안한이유 (2탄)",
+      "channel": "원준김",
+      "category": "연애",
+      "views": 167417,
+      "subscribers": 5340,
+      "multiple": 31.35,
+      "published_at": "2026-12-19",
+      "youtube_url": "https://www.youtube.com/watch?v=BxA4YWiHqQE"
     }
   ]
 }

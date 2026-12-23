@@ -39,16 +39,12 @@ if market:
 
 videos = load("videos.json")
 if videos:
-    need(videos, ["updated_at", "categories"], "videos.json")
-    labels = [c.get("label", "") for c in videos.get("categories", [])]
-    expected = ["1. 연애", "2. 정치·경제", "3. 스포츠", "4. 기타 일반"]
-    if labels != expected:
-        errors.append(f"videos.json: 카테고리 순서가 {expected} 가 아닙니다 (현재 {labels})")
-    for c in videos.get("categories", []):
-        if not c.get("items"):
-            errors.append(f"videos.json {c.get('label')}: 항목이 없습니다")
-        for i, item in enumerate(c.get("items", [])):
-            need(item, ["title", "url", "source", "youtube_url"], f"videos.json {c.get('label')}[{i}]")
+    need(videos, ["updated_at", "measured_at", "method", "items"], "videos.json")
+    if len(videos.get("items", [])) != 5:
+        errors.append(f"videos.json: Top 5가 아닙니다 (현재 {len(videos.get('items', []))}개)")
+    for i, item in enumerate(videos.get("items", [])):
+        need(item, ["title", "channel", "category", "views", "subscribers", "multiple",
+                    "published_at", "youtube_url"], f"videos.json items[{i}]")
 
 apts = load("apartments.json")
 if apts:

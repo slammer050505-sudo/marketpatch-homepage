@@ -98,46 +98,26 @@ async function initMarket() {
 
 let videoData = null;
 const playSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>';
-function renderVideos(id) {
-  const cat = videoData.categories.find(c => c.id === id) || videoData.categories[1] || videoData.categories[0];
-  document.querySelectorAll('#video-tabs button').forEach(b => {
-    const active = b.dataset.id === cat.id;
-    b.classList.toggle('active', active);
-    b.setAttribute('aria-selected', active ? 'true' : 'false');
-    b.tabIndex = active ? 0 : -1;
-  });
-  $('#video-cards').innerHTML = cat.items.length ? cat.items.map((v, n) => `
+const fmtNum = n => Number(n).toLocaleString('ko-KR');
+async function initVideos() {
+  videoData = await load('data/videos.json');
+  $('#videos-updated').textContent = fmtDate(videoData.measured_at || videoData.updated_at) + ' 측정';
+  const tabs = $('#video-tabs'); if (tabs) tabs.remove();
+  const items = videoData.items || [];
+  $('#video-cards').innerHTML = items.length ? items.map((v, n) => `
     <article class="rank-item">
       <span class="rank-num" aria-hidden="true">${n + 1}</span>
-      <a class="thumb thumb-${esc(cat.id)}" href="${esc(v.youtube_url || v.url)}" target="_blank" rel="noopener" aria-label="${esc(v.title)} 유튜브 바로가기">${playSvg}<small>${esc(cat.label.replace(/^[0-9]\.\s*/, ''))}</small></a>
+      <a class="thumb thumb-general" href="${esc(v.youtube_url)}" target="_blank" rel="noopener" aria-label="${esc(v.title)} 유튜브 바로가기">${playSvg}<small>${esc(v.category || '유튜브')}</small></a>
       <span class="rank-body">
         <h3>${esc(v.title)}</h3>
-        <span class="rank-meta">${esc([v.channel, v.views && v.views !== '-' ? v.views : ''].filter(Boolean).join(' · '))}</span>
-        <span class="rank-foot"><span>${esc(v.age)}</span></span>
+        <span class="rank-meta">${esc(v.channel)} · ${esc(v.category || '')} · ${esc(v.published_at || '')} 게시</span>
+        <span class="rank-foot"><span>조회수 <b>${fmtNum(v.views)}</b> · 구독자 ${fmtNum(v.subscribers)}</span><b>구독자 대비 ${Number(v.multiple).toLocaleString('ko-KR')}배</b></span>
         <span class="rank-links">
-          <a class="rank-link rank-link-youtube" href="${esc(v.youtube_url || v.url)}" target="_blank" rel="noopener">${playSvg}유튜브 바로가기</a>
-          <a class="rank-link rank-link-source" href="${esc(v.url)}" target="_blank" rel="noopener">출처 · ${esc(v.source)}</a>
+          <a class="rank-link rank-link-youtube" href="${esc(v.youtube_url)}" target="_blank" rel="noopener">${playSvg}유튜브 바로가기</a>
         </span>
       </span>
     </article>`).join('') : '<p class="empty-state">아직 수집된 영상이 없습니다. 다음 갱신에서 채워집니다.</p>';
   reveal($('#video-cards'));
-}
-async function initVideos() {
-  videoData = await load('data/videos.json');
-  $('#videos-updated').textContent = fmtDate(videoData.updated_at);
-  $('#video-tabs').innerHTML = videoData.categories.map(c =>
-    `<button type="button" role="tab" data-id="${esc(c.id)}" aria-selected="false">${esc(c.label)} <span aria-hidden="true">·</span> ${c.items.length}</button>`).join('');
-  const tabs = [...document.querySelectorAll('#video-tabs button')];
-  tabs.forEach((b, idx) => {
-    b.addEventListener('click', () => renderVideos(b.dataset.id));
-    b.addEventListener('keydown', e => {
-      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-      e.preventDefault();
-      const next = tabs[(idx + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
-      next.focus(); renderVideos(next.dataset.id);
-    });
-  });
-  renderVideos('politics-economy'); // 첫 탭은 정치·경제 (브랜드 연결)
 }
 
 let aptData = null;
