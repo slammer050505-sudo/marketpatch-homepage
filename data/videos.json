@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T14:32:54+09:00",
-  "measured_at": "2026-12-23T14:32:54+09:00",
+  "updated_at": "2026-12-23T15:01:49+09:00",
+  "measured_at": "2026-12-23T15:01:49+09:00",
   "method": "유튜브 전용: 최근 7일 영상 중 조회수÷구독자수 배수가 큰 순 Top 5. 조회수 5만 미만·구독자 1천 미만·구독자 비공개 채널 제외. 신문기사 사용 안 함.",
   "note": "조회수와 구독자수는 측정 시각에 유튜브에서 직접 확인한 값입니다.",
   "items": [
@@ -8,19 +8,29 @@
       "title": "\"여행 때 본 건 다 가짜예요...\" 한국인들이 오해하는 일본 서민들의 실제 현실",
       "channel": "경제나그네",
       "category": "기타 일반",
-      "views": 828154,
+      "views": 831847,
       "subscribers": 1390,
-      "multiple": 595.79,
+      "multiple": 598.45,
       "published_at": "2026-12-20",
       "youtube_url": "https://www.youtube.com/watch?v=Rip5gLdlfDk"
+    },
+    {
+      "title": "우승 포수 박동원 FA 찬바람에 타팀 팬들이 '자업자득·쌤통' 외친 진짜 이유",
+      "channel": "경기 끝 댓글창",
+      "category": "스포츠",
+      "views": 459709,
+      "subscribers": 1370,
+      "multiple": 335.55,
+      "published_at": "2026-12-20",
+      "youtube_url": "https://www.youtube.com/watch?v=EO-WrK7mkAs"
     },
     {
       "title": "동점 이후 무너진 일본! 2분 만에 2골 터뜨린 한국 | 하이라이트 일본 U18 1-3 대한민국 U18 | SBS컵 2026",
       "channel": "Liu Farmer",
       "category": "스포츠",
-      "views": 563315,
+      "views": 563438,
       "subscribers": 2010,
-      "multiple": 280.26,
+      "multiple": 280.32,
       "published_at": "2026-12-18",
       "youtube_url": "https://www.youtube.com/watch?v=TxC75n8luQ0"
     },
@@ -28,9 +38,9 @@
       "title": "[태국반응] 박항서 태국 2부 10경기 무패에 관중 1만 1,639명 역대 신기록… 1부 평균 2배 몰리자 구단주 공개 편지와 마담 팡 VAR 부활까지",
       "channel": "이슈한바퀴",
       "category": "스포츠",
-      "views": 1123394,
+      "views": 1123938,
       "subscribers": 5130,
-      "multiple": 218.99,
+      "multiple": 219.09,
       "published_at": "2026-12-20",
       "youtube_url": "https://www.youtube.com/watch?v=-EiqeKY6tgA"
     },
@@ -38,21 +48,11 @@
       "title": "\"시키는 대로만 해! 그럼 리그 제패!\" 태국 축구 영웅이 40년 만에 꺼낸 말 '박항서 말만 들으면 우리도 한국처럼 된다'",
       "channel": "한국이 답이다",
       "category": "스포츠",
-      "views": 170629,
+      "views": 171199,
       "subscribers": 1990,
-      "multiple": 85.74,
+      "multiple": 86.03,
       "published_at": "2026-12-22",
       "youtube_url": "https://www.youtube.com/watch?v=tXbF14D2fMU"
-    },
-    {
-      "title": "37살 내가 아직 결혼 안한이유 (2탄)",
-      "channel": "원준김",
-      "category": "연애",
-      "views": 167417,
-      "subscribers": 5340,
-      "multiple": 31.35,
-      "published_at": "2026-12-19",
-      "youtube_url": "https://www.youtube.com/watch?v=BxA4YWiHqQE"
     }
   ]
 }
