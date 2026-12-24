@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T18:05:18+09:00",
-  "measured_at": "2026-12-24T18:05:18+09:00",
+  "updated_at": "2026-12-24T21:01:22+09:00",
+  "measured_at": "2026-12-24T21:01:22+09:00",
   "method": "유튜브 전용: 정치·경제/연예/스포츠/기타 각 카테고리 최근 7일 영상 중 조회수÷구독자수 배수가 큰 순 Top 5. 조회수 5만 미만·구독자 1천 미만·구독자 비공개·미성년자 중심/미확인 폭로성 영상 제외. 신문기사 사용 안 함.",
   "note": "조회수와 구독자수는 측정 시각에 유튜브에서 직접 확인한 값입니다. 급등 키워드는 오늘 카테고리 Top 5 영상 제목에서 추출했습니다.",
   "categories": [
@@ -12,9 +12,9 @@
           "title": "이재명 대통령, 트럼프 대통령과 2시간…다음 날엔 기자들과 공원에서 2시간!",
           "channel": "오늘 한 장면",
           "category": "정치·경제",
-          "views": 158777,
+          "views": 159007,
           "subscribers": 1590,
-          "multiple": 99.86,
+          "multiple": 100.0,
           "published_at": "2026-12-21",
           "youtube_url": "https://www.youtube.com/watch?v=Y0Xx0XMGEkw",
           "tags": []
@@ -23,9 +23,9 @@
           "title": "트럼프가 화난 이유 한국은 끝까지 버텼다 #정치 #shorts #이재명 #민주당 #외교",
           "channel": "정치나침반",
           "category": "정치·경제",
-          "views": 451528,
-          "subscribers": 14400,
-          "multiple": 31.36,
+          "views": 481192,
+          "subscribers": 14500,
+          "multiple": 33.19,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=srL5nu5PlX4",
           "tags": []
@@ -34,9 +34,9 @@
           "title": "(속보) 서영교 향해 진중권, 일개 의원 나부랭이가 #Shorts #정치",
           "channel": "우향우",
           "category": "정치·경제",
-          "views": 162935,
-          "subscribers": 15100,
-          "multiple": 10.79,
+          "views": 336156,
+          "subscribers": 15500,
+          "multiple": 21.69,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=4p2CeBl742E",
           "tags": []
@@ -45,9 +45,9 @@
           "title": "우리 사회에 40%이상이 극우입니까? #정치 #국회 #김문수 #민형배 #극우",
           "channel": "팩트정치",
           "category": "정치·경제",
-          "views": 108240,
+          "views": 118976,
           "subscribers": 15600,
-          "multiple": 6.94,
+          "multiple": 7.63,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=ULICndFaMOM",
           "tags": [
@@ -64,9 +64,9 @@
           "title": "#뉴스 #정치",
           "channel": "뉴스",
           "category": "정치·경제",
-          "views": 137661,
+          "views": 142049,
           "subscribers": 22300,
-          "multiple": 6.17,
+          "multiple": 6.37,
           "published_at": "2026-12-22",
           "youtube_url": "https://www.youtube.com/watch?v=fNPLPgxsRbg",
           "tags": []
@@ -81,31 +81,20 @@
           "title": "와...하필이면 폭풍이 몰아친 그날 세계 최고봉에 올라버린 원정대...정상에서 2시를 넘긴 대가는 너무 컸다...ㄷㄷ 🔥실화🔥 [영화리뷰/결말포함]",
           "channel": "토리시네마",
           "category": "연예",
-          "views": 304774,
-          "subscribers": 3940,
-          "multiple": 77.35,
+          "views": 308843,
+          "subscribers": 3950,
+          "multiple": 78.19,
           "published_at": "2026-12-18",
           "youtube_url": "https://www.youtube.com/watch?v=CELKY4YtkiI",
-          "tags": []
-        },
-        {
-          "title": "[Teaser] 아이돌이 되고싶어서 아이돌을 만들겠습니다.",
-          "channel": "아이돌이되고싶어서아이돌을만들겠습니다",
-          "category": "연예",
-          "views": 119710,
-          "subscribers": 1810,
-          "multiple": 66.14,
-          "published_at": "2026-12-18",
-          "youtube_url": "https://www.youtube.com/watch?v=SJJo4fbx1EI",
           "tags": []
         },
         {
           "title": "[해외반응]미국에선 백인도 동양인도 아니었던 배우 데이비드 맥기니스의 첫 고백 한국에서 찾은 진짜 뿌리",
           "channel": "궁금팩트",
           "category": "연예",
-          "views": 131864,
-          "subscribers": 2150,
-          "multiple": 61.33,
+          "views": 145330,
+          "subscribers": 2160,
+          "multiple": 67.28,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=yX6aZAtx5yA",
           "tags": [
@@ -127,9 +116,9 @@
           "title": "\"저 한국에서 뜬거에요?\" 한일가왕전에 나왔던 무명 일본가수를 알아봐 준 한국, 다시 오고 싶다는 카노우 미유 #해외반응 #외국인반응",
           "channel": "세계톡톡",
           "category": "연예",
-          "views": 554533,
+          "views": 555415,
           "subscribers": 13100,
-          "multiple": 42.33,
+          "multiple": 42.4,
           "published_at": "2026-12-19",
           "youtube_url": "https://www.youtube.com/watch?v=o21OccrXP4k",
           "tags": []
@@ -138,11 +127,22 @@
           "title": "[결말포함] 와...개봉 첫날 \"87만\" 몰린 톰 크루즈 괴물 영화..추락한 수송기 시신 가방에서 멀쩡히 깨어난 남자에게 벌어지는 일 ㄷㄷ",
           "channel": "팬더의e무비",
           "category": "연예",
-          "views": 444936,
-          "subscribers": 13400,
-          "multiple": 33.2,
+          "views": 448621,
+          "subscribers": 13500,
+          "multiple": 33.23,
           "published_at": "2026-12-18",
           "youtube_url": "https://www.youtube.com/watch?v=LObARF9ng4E",
+          "tags": []
+        },
+        {
+          "title": "37살 내가 아직 결혼 안한이유 (2탄)",
+          "channel": "원준김",
+          "category": "연예",
+          "views": 175257,
+          "subscribers": 5470,
+          "multiple": 32.04,
+          "published_at": "2026-12-19",
+          "youtube_url": "https://www.youtube.com/watch?v=BxA4YWiHqQE",
           "tags": []
         }
       ]
@@ -152,110 +152,109 @@
       "label": "스포츠",
       "items": [
         {
-          "title": "\"아픈 저와 계속 같이하겠다며\" 떠나지 않은 캐디… 박민지가 우승 상금 2억을 모두 기부한 이유",
-          "channel": "골프한입⛳",
+          "title": "우승 포수 박동원 FA 찬바람에 타팀 팬들이 '자업자득·쌤통' 외친 진짜 이유",
+          "channel": "경기 끝 댓글창",
           "category": "스포츠",
-          "views": 573384,
-          "subscribers": 2790,
-          "multiple": 205.51,
+          "views": 499135,
+          "subscribers": 1380,
+          "multiple": 361.69,
           "published_at": "2026-12-20",
-          "youtube_url": "https://www.youtube.com/watch?v=mgGr__ZrQmQ",
+          "youtube_url": "https://www.youtube.com/watch?v=EO-WrK7mkAs",
           "tags": [
-            "박민지",
-            "박민지 프로",
-            "박민지 골프",
-            "박민지 20승",
-            "KLPGA",
-            "KLPGA 최다승",
-            "셀트리온 퀸즈 마스터즈",
-            "MBN 여자오픈",
-            "3차 신경통",
-            "상금 기부",
-            "여자골프",
-            "골프 선수 스토리"
+            "박동원",
+            "박동원 FA",
+            "LG트윈스",
+            "KBO",
+            "프로야구",
+            "FA",
+            "KIA 타이거즈",
+            "두산베어스",
+            "삼성라이온즈",
+            "한화이글스",
+            "롯데자이언츠",
+            "키움히어로즈"
           ]
         },
         {
           "title": "\"시즌 최고평점 미친 원맨쇼\" 독일무대 한경기 2골 환상득점 터트린 MVP 22살 한국 무명선수 정체 ㄷㄷ",
           "channel": "스포멘터리",
           "category": "스포츠",
-          "views": 192844,
-          "subscribers": 2560,
-          "multiple": 75.33,
+          "views": 193189,
+          "subscribers": 2570,
+          "multiple": 75.17,
           "published_at": "2026-12-21",
           "youtube_url": "https://www.youtube.com/watch?v=a3i-wNZ1Abo",
           "tags": []
         },
         {
-          "title": "[오피셜]내년 야구 8일 빨리 돌아온다! 2027 KBO 일정 핵심만 정리",
-          "channel": "야구핏",
-          "category": "스포츠",
-          "views": 190158,
-          "subscribers": 2620,
-          "multiple": 72.58,
-          "published_at": "2026-12-18",
-          "youtube_url": "https://www.youtube.com/watch?v=GEQ0028-KGY",
-          "tags": [
-            "#KIA타이거즈",
-            "#KT위즈",
-            "#LG트윈스",
-            "#NC다이노스",
-            "#SSG랜더스",
-            "#두산베어스",
-            "#삼성라이온즈",
-            "#키움히어로즈",
-            "#한화이글스",
-            "#롯데자이언츠",
-            "#롯데",
-            "#한화"
-          ]
-        },
-        {
-          "title": "[오피셜]163km/h 강속구 '브라이언 마타' 영입!! 삼성 2027 선발진 분석",
-          "channel": "야구핏",
-          "category": "스포츠",
-          "views": 111322,
-          "subscribers": 2620,
-          "multiple": 42.49,
-          "published_at": "2026-12-18",
-          "youtube_url": "https://www.youtube.com/watch?v=ZcPlVUjygsk",
-          "tags": [
-            "#KIA타이거즈",
-            "#KT위즈",
-            "#LG트윈스",
-            "#NC다이노스",
-            "#SSG랜더스",
-            "#두산베어스",
-            "#삼성라이온즈",
-            "#키움히어로즈",
-            "#한화이글스",
-            "#롯데자이언츠",
-            "#롯데",
-            "#한화"
-          ]
-        },
-        {
-          "title": "‘이적료 0원이면 연봉에 다 붓겠다’ 유럽 빅클럽 구단주 손흥민 앞 파격 베팅 현지 난리 난 상황",
+          "title": "'EPL 복귀면 연봉 깎아도..' 손흥민 에이전트 한마디에 영국 발칵",
           "channel": "풋볼매거진",
           "category": "스포츠",
-          "views": 62529,
+          "views": 54391,
           "subscribers": 2040,
-          "multiple": 30.65,
-          "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=MDne7yKx0FY",
+          "multiple": 26.66,
+          "published_at": "2026-12-20",
+          "youtube_url": "https://www.youtube.com/watch?v=vXB44BRmPxU",
           "tags": [
-            "AC밀란",
-            "LAFC",
-            "MLS",
-            "라포르타",
-            "바르셀로나",
             "손흥민",
-            "연봉",
-            "이적료",
-            "자유계약",
-            "축구이적시장",
-            "카르디날레",
-            "풋볼매거진"
+            "EPL",
+            "프리미어리그",
+            "LAFC",
+            "손흥민이적",
+            "에이전트",
+            "해외축구",
+            "풋볼매거진",
+            "MLS",
+            "토트넘",
+            "한국축구"
+          ]
+        },
+        {
+          "title": "이다현은 왜 연봉 절반 이상을 포기했나… 일본 여자배구를 선택한 진짜 이유",
+          "channel": "숏포츄",
+          "category": "스포츠",
+          "views": 85661,
+          "subscribers": 6110,
+          "multiple": 14.02,
+          "published_at": "2026-12-20",
+          "youtube_url": "https://www.youtube.com/watch?v=45BqSzKkx4o",
+          "tags": [
+            "이다현",
+            "여자배구",
+            "일본배구",
+            "SV리그",
+            "NEC레드로케츠가와사키",
+            "한국여자배구",
+            "국가대표",
+            "미들블로커",
+            "양효진",
+            "흥국생명",
+            "요시하라도모코",
+            "배구다큐"
+          ]
+        },
+        {
+          "title": "🔥 야구여왕 시즌3 상대는 누구?! 여자 사회인 야구 우승팀후라와 준우승팀 나익빅스 전격 공개!#야구여왕 #사회인야구 #블랙퀸즈 #여자야구",
+          "channel": "Cherry Sunny-KoreaReCoN",
+          "category": "스포츠",
+          "views": 68331,
+          "subscribers": 8260,
+          "multiple": 8.27,
+          "published_at": "2026-12-19",
+          "youtube_url": "https://www.youtube.com/watch?v=Fbcmwz_Qwz8",
+          "tags": [
+            "야구여왕2",
+            "야구여왕시즌2",
+            "야구여왕 시즌2",
+            "야구여왕시즌 2",
+            "야구여왕시즌투",
+            "야구여왕시즌Ⅱ",
+            "야구여왕2기",
+            "약구여왕2",
+            "약구여왕시즌2",
+            "야구여왕",
+            "블랙퀸즈",
+            "블랙퀸즈시즌2"
           ]
         }
       ]
@@ -265,27 +264,60 @@
       "label": "기타",
       "items": [
         {
-          "title": "\"여행 때 본 건 다 가짜예요...\" 한국인들이 오해하는 일본 서민들의 실제 현실",
-          "channel": "경제나그네",
+          "title": "평양의 실제 삶: 화려한 외관 뒤에 무엇이 숨어 있을까? 낡은 집들이 보여 주는 이면",
+          "channel": "국경 없는 여행",
           "category": "기타",
-          "views": 976374,
-          "subscribers": 1600,
-          "multiple": 610.23,
+          "views": 1380433,
+          "subscribers": 5610,
+          "multiple": 246.07,
           "published_at": "2026-12-20",
-          "youtube_url": "https://www.youtube.com/watch?v=Rip5gLdlfDk",
+          "youtube_url": "https://www.youtube.com/watch?v=cw18JxTh2AI",
           "tags": [
-            "일본",
-            "일본 근황",
-            "일본 경제"
+            "국경 없는 여행",
+            "세계 여행",
+            "해외여행",
+            "여행 다큐멘터리",
+            "세계 다큐멘터리",
+            "실제 생활",
+            "세계 문화",
+            "현지인들의 삶",
+            "숨겨진 이야기",
+            "숨겨진 명소",
+            "세계 빈곤",
+            "빈민가"
+          ]
+        },
+        {
+          "title": "죽기 직전 사람 손에 구조된 동물 3마리, 그 뒤에 벌어진 일",
+          "channel": "두더지 생태연구소",
+          "category": "기타",
+          "views": 106257,
+          "subscribers": 1330,
+          "multiple": 79.89,
+          "published_at": "2026-12-22",
+          "youtube_url": "https://www.youtube.com/watch?v=jlnNNap8mQs",
+          "tags": [
+            "동물구조",
+            "구조영상",
+            "동물감동",
+            "동물감동실화",
+            "불곰",
+            "곰구조",
+            "올무",
+            "고양이구조",
+            "새끼고양이",
+            "핏불",
+            "유기견",
+            "피팔팜"
           ]
         },
         {
           "title": "카메라에 포착된 가장 무시무시한 피라냐의 공격 | 동물세계",
           "channel": "동물세계",
           "category": "기타",
-          "views": 382068,
-          "subscribers": 6480,
-          "multiple": 58.96,
+          "views": 388151,
+          "subscribers": 6490,
+          "multiple": 59.81,
           "published_at": "2026-12-21",
           "youtube_url": "https://www.youtube.com/watch?v=9oomklt71Ys",
           "tags": [
@@ -307,47 +339,23 @@
           "title": "T1더빙게임 이범배 아저씨ㅋㅋㅋ",
           "channel": "레고를밟았네",
           "category": "기타",
-          "views": 1522040,
+          "views": 1528128,
           "subscribers": 49800,
-          "multiple": 30.56,
+          "multiple": 30.69,
           "published_at": "2026-12-20",
           "youtube_url": "https://www.youtube.com/watch?v=cFHTpV0MspA",
           "tags": []
         },
         {
-          "title": "스팀 현재 심각한 상황.. 아무도 신작게임을 하지 않는다",
-          "channel": "게임백반",
+          "title": "천만 명이 보고 충격받은 한국 게임",
+          "channel": "꼬등어",
           "category": "기타",
-          "views": 129519,
-          "subscribers": 7560,
-          "multiple": 17.13,
-          "published_at": "2026-12-17",
-          "youtube_url": "https://www.youtube.com/watch?v=-C-uXk15SfM",
+          "views": 393321,
+          "subscribers": 44200,
+          "multiple": 8.9,
+          "published_at": "2026-12-21",
+          "youtube_url": "https://www.youtube.com/watch?v=u1P8azYlaBY",
           "tags": []
-        },
-        {
-          "title": "영하 20도 DMZ 철책 안 멸종위기 야생 동물들은 어떻게 밤을 넘길까?",
-          "channel": "자연관찰소",
-          "category": "기타",
-          "views": 123895,
-          "subscribers": 14400,
-          "multiple": 8.6,
-          "published_at": "2026-12-17",
-          "youtube_url": "https://www.youtube.com/watch?v=M4vhVN5ENJY",
-          "tags": [
-            "DMZ",
-            "비무장지대",
-            "두루미",
-            "반달가슴곰",
-            "산양",
-            "사향노루",
-            "수달",
-            "수리부엉이",
-            "철원",
-            "민통선",
-            "야생동물",
-            "멸종위기"
-          ]
         }
       ]
     }
@@ -357,9 +365,9 @@
       "title": "이재명 대통령, 트럼프 대통령과 2시간…다음 날엔 기자들과 공원에서 2시간!",
       "channel": "오늘 한 장면",
       "category": "정치·경제",
-      "views": 158777,
+      "views": 159007,
       "subscribers": 1590,
-      "multiple": 99.86,
+      "multiple": 100.0,
       "published_at": "2026-12-21",
       "youtube_url": "https://www.youtube.com/watch?v=Y0Xx0XMGEkw",
       "tags": []
@@ -368,9 +376,9 @@
       "title": "트럼프가 화난 이유 한국은 끝까지 버텼다 #정치 #shorts #이재명 #민주당 #외교",
       "channel": "정치나침반",
       "category": "정치·경제",
-      "views": 451528,
-      "subscribers": 14400,
-      "multiple": 31.36,
+      "views": 481192,
+      "subscribers": 14500,
+      "multiple": 33.19,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=srL5nu5PlX4",
       "tags": []
@@ -379,9 +387,9 @@
       "title": "(속보) 서영교 향해 진중권, 일개 의원 나부랭이가 #Shorts #정치",
       "channel": "우향우",
       "category": "정치·경제",
-      "views": 162935,
-      "subscribers": 15100,
-      "multiple": 10.79,
+      "views": 336156,
+      "subscribers": 15500,
+      "multiple": 21.69,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=4p2CeBl742E",
       "tags": []
@@ -390,9 +398,9 @@
       "title": "우리 사회에 40%이상이 극우입니까? #정치 #국회 #김문수 #민형배 #극우",
       "channel": "팩트정치",
       "category": "정치·경제",
-      "views": 108240,
+      "views": 118976,
       "subscribers": 15600,
-      "multiple": 6.94,
+      "multiple": 7.63,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=ULICndFaMOM",
       "tags": [
@@ -409,9 +417,9 @@
       "title": "#뉴스 #정치",
       "channel": "뉴스",
       "category": "정치·경제",
-      "views": 137661,
+      "views": 142049,
       "subscribers": 22300,
-      "multiple": 6.17,
+      "multiple": 6.37,
       "published_at": "2026-12-22",
       "youtube_url": "https://www.youtube.com/watch?v=fNPLPgxsRbg",
       "tags": []
@@ -420,31 +428,20 @@
       "title": "와...하필이면 폭풍이 몰아친 그날 세계 최고봉에 올라버린 원정대...정상에서 2시를 넘긴 대가는 너무 컸다...ㄷㄷ 🔥실화🔥 [영화리뷰/결말포함]",
       "channel": "토리시네마",
       "category": "연예",
-      "views": 304774,
-      "subscribers": 3940,
-      "multiple": 77.35,
+      "views": 308843,
+      "subscribers": 3950,
+      "multiple": 78.19,
       "published_at": "2026-12-18",
       "youtube_url": "https://www.youtube.com/watch?v=CELKY4YtkiI",
-      "tags": []
-    },
-    {
-      "title": "[Teaser] 아이돌이 되고싶어서 아이돌을 만들겠습니다.",
-      "channel": "아이돌이되고싶어서아이돌을만들겠습니다",
-      "category": "연예",
-      "views": 119710,
-      "subscribers": 1810,
-      "multiple": 66.14,
-      "published_at": "2026-12-18",
-      "youtube_url": "https://www.youtube.com/watch?v=SJJo4fbx1EI",
       "tags": []
     },
     {
       "title": "[해외반응]미국에선 백인도 동양인도 아니었던 배우 데이비드 맥기니스의 첫 고백 한국에서 찾은 진짜 뿌리",
       "channel": "궁금팩트",
       "category": "연예",
-      "views": 131864,
-      "subscribers": 2150,
-      "multiple": 61.33,
+      "views": 145330,
+      "subscribers": 2160,
+      "multiple": 67.28,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=yX6aZAtx5yA",
       "tags": [
@@ -466,9 +463,9 @@
       "title": "\"저 한국에서 뜬거에요?\" 한일가왕전에 나왔던 무명 일본가수를 알아봐 준 한국, 다시 오고 싶다는 카노우 미유 #해외반응 #외국인반응",
       "channel": "세계톡톡",
       "category": "연예",
-      "views": 554533,
+      "views": 555415,
       "subscribers": 13100,
-      "multiple": 42.33,
+      "multiple": 42.4,
       "published_at": "2026-12-19",
       "youtube_url": "https://www.youtube.com/watch?v=o21OccrXP4k",
       "tags": []
@@ -477,142 +474,185 @@
       "title": "[결말포함] 와...개봉 첫날 \"87만\" 몰린 톰 크루즈 괴물 영화..추락한 수송기 시신 가방에서 멀쩡히 깨어난 남자에게 벌어지는 일 ㄷㄷ",
       "channel": "팬더의e무비",
       "category": "연예",
-      "views": 444936,
-      "subscribers": 13400,
-      "multiple": 33.2,
+      "views": 448621,
+      "subscribers": 13500,
+      "multiple": 33.23,
       "published_at": "2026-12-18",
       "youtube_url": "https://www.youtube.com/watch?v=LObARF9ng4E",
       "tags": []
     },
     {
-      "title": "\"아픈 저와 계속 같이하겠다며\" 떠나지 않은 캐디… 박민지가 우승 상금 2억을 모두 기부한 이유",
-      "channel": "골프한입⛳",
+      "title": "37살 내가 아직 결혼 안한이유 (2탄)",
+      "channel": "원준김",
+      "category": "연예",
+      "views": 175257,
+      "subscribers": 5470,
+      "multiple": 32.04,
+      "published_at": "2026-12-19",
+      "youtube_url": "https://www.youtube.com/watch?v=BxA4YWiHqQE",
+      "tags": []
+    },
+    {
+      "title": "우승 포수 박동원 FA 찬바람에 타팀 팬들이 '자업자득·쌤통' 외친 진짜 이유",
+      "channel": "경기 끝 댓글창",
       "category": "스포츠",
-      "views": 573384,
-      "subscribers": 2790,
-      "multiple": 205.51,
+      "views": 499135,
+      "subscribers": 1380,
+      "multiple": 361.69,
       "published_at": "2026-12-20",
-      "youtube_url": "https://www.youtube.com/watch?v=mgGr__ZrQmQ",
+      "youtube_url": "https://www.youtube.com/watch?v=EO-WrK7mkAs",
       "tags": [
-        "박민지",
-        "박민지 프로",
-        "박민지 골프",
-        "박민지 20승",
-        "KLPGA",
-        "KLPGA 최다승",
-        "셀트리온 퀸즈 마스터즈",
-        "MBN 여자오픈",
-        "3차 신경통",
-        "상금 기부",
-        "여자골프",
-        "골프 선수 스토리"
+        "박동원",
+        "박동원 FA",
+        "LG트윈스",
+        "KBO",
+        "프로야구",
+        "FA",
+        "KIA 타이거즈",
+        "두산베어스",
+        "삼성라이온즈",
+        "한화이글스",
+        "롯데자이언츠",
+        "키움히어로즈"
       ]
     },
     {
       "title": "\"시즌 최고평점 미친 원맨쇼\" 독일무대 한경기 2골 환상득점 터트린 MVP 22살 한국 무명선수 정체 ㄷㄷ",
       "channel": "스포멘터리",
       "category": "스포츠",
-      "views": 192844,
-      "subscribers": 2560,
-      "multiple": 75.33,
+      "views": 193189,
+      "subscribers": 2570,
+      "multiple": 75.17,
       "published_at": "2026-12-21",
       "youtube_url": "https://www.youtube.com/watch?v=a3i-wNZ1Abo",
       "tags": []
     },
     {
-      "title": "[오피셜]내년 야구 8일 빨리 돌아온다! 2027 KBO 일정 핵심만 정리",
-      "channel": "야구핏",
-      "category": "스포츠",
-      "views": 190158,
-      "subscribers": 2620,
-      "multiple": 72.58,
-      "published_at": "2026-12-18",
-      "youtube_url": "https://www.youtube.com/watch?v=GEQ0028-KGY",
-      "tags": [
-        "#KIA타이거즈",
-        "#KT위즈",
-        "#LG트윈스",
-        "#NC다이노스",
-        "#SSG랜더스",
-        "#두산베어스",
-        "#삼성라이온즈",
-        "#키움히어로즈",
-        "#한화이글스",
-        "#롯데자이언츠",
-        "#롯데",
-        "#한화"
-      ]
-    },
-    {
-      "title": "[오피셜]163km/h 강속구 '브라이언 마타' 영입!! 삼성 2027 선발진 분석",
-      "channel": "야구핏",
-      "category": "스포츠",
-      "views": 111322,
-      "subscribers": 2620,
-      "multiple": 42.49,
-      "published_at": "2026-12-18",
-      "youtube_url": "https://www.youtube.com/watch?v=ZcPlVUjygsk",
-      "tags": [
-        "#KIA타이거즈",
-        "#KT위즈",
-        "#LG트윈스",
-        "#NC다이노스",
-        "#SSG랜더스",
-        "#두산베어스",
-        "#삼성라이온즈",
-        "#키움히어로즈",
-        "#한화이글스",
-        "#롯데자이언츠",
-        "#롯데",
-        "#한화"
-      ]
-    },
-    {
-      "title": "‘이적료 0원이면 연봉에 다 붓겠다’ 유럽 빅클럽 구단주 손흥민 앞 파격 베팅 현지 난리 난 상황",
+      "title": "'EPL 복귀면 연봉 깎아도..' 손흥민 에이전트 한마디에 영국 발칵",
       "channel": "풋볼매거진",
       "category": "스포츠",
-      "views": 62529,
+      "views": 54391,
       "subscribers": 2040,
-      "multiple": 30.65,
-      "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=MDne7yKx0FY",
+      "multiple": 26.66,
+      "published_at": "2026-12-20",
+      "youtube_url": "https://www.youtube.com/watch?v=vXB44BRmPxU",
       "tags": [
-        "AC밀란",
-        "LAFC",
-        "MLS",
-        "라포르타",
-        "바르셀로나",
         "손흥민",
-        "연봉",
-        "이적료",
-        "자유계약",
-        "축구이적시장",
-        "카르디날레",
-        "풋볼매거진"
+        "EPL",
+        "프리미어리그",
+        "LAFC",
+        "손흥민이적",
+        "에이전트",
+        "해외축구",
+        "풋볼매거진",
+        "MLS",
+        "토트넘",
+        "한국축구"
       ]
     },
     {
-      "title": "\"여행 때 본 건 다 가짜예요...\" 한국인들이 오해하는 일본 서민들의 실제 현실",
-      "channel": "경제나그네",
-      "category": "기타",
-      "views": 976374,
-      "subscribers": 1600,
-      "multiple": 610.23,
+      "title": "이다현은 왜 연봉 절반 이상을 포기했나… 일본 여자배구를 선택한 진짜 이유",
+      "channel": "숏포츄",
+      "category": "스포츠",
+      "views": 85661,
+      "subscribers": 6110,
+      "multiple": 14.02,
       "published_at": "2026-12-20",
-      "youtube_url": "https://www.youtube.com/watch?v=Rip5gLdlfDk",
+      "youtube_url": "https://www.youtube.com/watch?v=45BqSzKkx4o",
       "tags": [
-        "일본",
-        "일본 근황",
-        "일본 경제"
+        "이다현",
+        "여자배구",
+        "일본배구",
+        "SV리그",
+        "NEC레드로케츠가와사키",
+        "한국여자배구",
+        "국가대표",
+        "미들블로커",
+        "양효진",
+        "흥국생명",
+        "요시하라도모코",
+        "배구다큐"
+      ]
+    },
+    {
+      "title": "🔥 야구여왕 시즌3 상대는 누구?! 여자 사회인 야구 우승팀후라와 준우승팀 나익빅스 전격 공개!#야구여왕 #사회인야구 #블랙퀸즈 #여자야구",
+      "channel": "Cherry Sunny-KoreaReCoN",
+      "category": "스포츠",
+      "views": 68331,
+      "subscribers": 8260,
+      "multiple": 8.27,
+      "published_at": "2026-12-19",
+      "youtube_url": "https://www.youtube.com/watch?v=Fbcmwz_Qwz8",
+      "tags": [
+        "야구여왕2",
+        "야구여왕시즌2",
+        "야구여왕 시즌2",
+        "야구여왕시즌 2",
+        "야구여왕시즌투",
+        "야구여왕시즌Ⅱ",
+        "야구여왕2기",
+        "약구여왕2",
+        "약구여왕시즌2",
+        "야구여왕",
+        "블랙퀸즈",
+        "블랙퀸즈시즌2"
+      ]
+    },
+    {
+      "title": "평양의 실제 삶: 화려한 외관 뒤에 무엇이 숨어 있을까? 낡은 집들이 보여 주는 이면",
+      "channel": "국경 없는 여행",
+      "category": "기타",
+      "views": 1380433,
+      "subscribers": 5610,
+      "multiple": 246.07,
+      "published_at": "2026-12-20",
+      "youtube_url": "https://www.youtube.com/watch?v=cw18JxTh2AI",
+      "tags": [
+        "국경 없는 여행",
+        "세계 여행",
+        "해외여행",
+        "여행 다큐멘터리",
+        "세계 다큐멘터리",
+        "실제 생활",
+        "세계 문화",
+        "현지인들의 삶",
+        "숨겨진 이야기",
+        "숨겨진 명소",
+        "세계 빈곤",
+        "빈민가"
+      ]
+    },
+    {
+      "title": "죽기 직전 사람 손에 구조된 동물 3마리, 그 뒤에 벌어진 일",
+      "channel": "두더지 생태연구소",
+      "category": "기타",
+      "views": 106257,
+      "subscribers": 1330,
+      "multiple": 79.89,
+      "published_at": "2026-12-22",
+      "youtube_url": "https://www.youtube.com/watch?v=jlnNNap8mQs",
+      "tags": [
+        "동물구조",
+        "구조영상",
+        "동물감동",
+        "동물감동실화",
+        "불곰",
+        "곰구조",
+        "올무",
+        "고양이구조",
+        "새끼고양이",
+        "핏불",
+        "유기견",
+        "피팔팜"
       ]
     },
     {
       "title": "카메라에 포착된 가장 무시무시한 피라냐의 공격 | 동물세계",
       "channel": "동물세계",
       "category": "기타",
-      "views": 382068,
-      "subscribers": 6480,
-      "multiple": 58.96,
+      "views": 388151,
+      "subscribers": 6490,
+      "multiple": 59.81,
       "published_at": "2026-12-21",
       "youtube_url": "https://www.youtube.com/watch?v=9oomklt71Ys",
       "tags": [
@@ -634,62 +674,46 @@
       "title": "T1더빙게임 이범배 아저씨ㅋㅋㅋ",
       "channel": "레고를밟았네",
       "category": "기타",
-      "views": 1522040,
+      "views": 1528128,
       "subscribers": 49800,
-      "multiple": 30.56,
+      "multiple": 30.69,
       "published_at": "2026-12-20",
       "youtube_url": "https://www.youtube.com/watch?v=cFHTpV0MspA",
       "tags": []
     },
     {
-      "title": "스팀 현재 심각한 상황.. 아무도 신작게임을 하지 않는다",
-      "channel": "게임백반",
+      "title": "천만 명이 보고 충격받은 한국 게임",
+      "channel": "꼬등어",
       "category": "기타",
-      "views": 129519,
-      "subscribers": 7560,
-      "multiple": 17.13,
-      "published_at": "2026-12-17",
-      "youtube_url": "https://www.youtube.com/watch?v=-C-uXk15SfM",
+      "views": 393321,
+      "subscribers": 44200,
+      "multiple": 8.9,
+      "published_at": "2026-12-21",
+      "youtube_url": "https://www.youtube.com/watch?v=u1P8azYlaBY",
       "tags": []
-    },
-    {
-      "title": "영하 20도 DMZ 철책 안 멸종위기 야생 동물들은 어떻게 밤을 넘길까?",
-      "channel": "자연관찰소",
-      "category": "기타",
-      "views": 123895,
-      "subscribers": 14400,
-      "multiple": 8.6,
-      "published_at": "2026-12-17",
-      "youtube_url": "https://www.youtube.com/watch?v=M4vhVN5ENJY",
-      "tags": [
-        "DMZ",
-        "비무장지대",
-        "두루미",
-        "반달가슴곰",
-        "산양",
-        "사향노루",
-        "수달",
-        "수리부엉이",
-        "철원",
-        "민통선",
-        "야생동물",
-        "멸종위기"
-      ]
     }
   ],
   "keywords": [
     {
       "keyword": "정치",
       "count": 4,
-      "total_multiple": 55.26,
+      "total_multiple": 68.88,
       "categories": [
         "정치·경제"
       ]
     },
     {
+      "keyword": "뒤에",
+      "count": 2,
+      "total_multiple": 325.96,
+      "categories": [
+        "기타"
+      ]
+    },
+    {
       "keyword": "이재명",
       "count": 2,
-      "total_multiple": 131.22,
+      "total_multiple": 133.19,
       "categories": [
         "정치·경제"
       ]
@@ -697,23 +721,15 @@
     {
       "keyword": "트럼프",
       "count": 2,
-      "total_multiple": 131.22,
+      "total_multiple": 133.19,
       "categories": [
         "정치·경제"
       ]
     },
     {
-      "keyword": "오피셜",
-      "count": 2,
-      "total_multiple": 115.07,
-      "categories": [
-        "스포츠"
-      ]
-    },
-    {
       "keyword": "결말포함",
       "count": 2,
-      "total_multiple": 110.55,
+      "total_multiple": 111.42,
       "categories": [
         "연예"
       ]
@@ -721,56 +737,56 @@
     {
       "keyword": "해외반응",
       "count": 2,
-      "total_multiple": 103.66,
+      "total_multiple": 109.68,
       "categories": [
         "연예"
       ]
     },
     {
-      "keyword": "상황",
+      "keyword": "연봉",
       "count": 2,
-      "total_multiple": 47.78,
-      "categories": [
-        "스포츠",
-        "기타"
-      ]
-    },
-    {
-      "keyword": "KIA타이거즈",
-      "count": 2,
-      "total_multiple": 115.07,
+      "total_multiple": 40.68,
       "categories": [
         "스포츠"
       ]
     },
     {
-      "keyword": "KT위즈",
+      "keyword": "이상",
       "count": 2,
-      "total_multiple": 115.07,
+      "total_multiple": 21.65,
+      "categories": [
+        "정치·경제",
+        "스포츠"
+      ]
+    },
+    {
+      "keyword": "박동원",
+      "count": 1,
+      "total_multiple": 361.69,
+      "categories": [
+        "스포츠"
+      ]
+    },
+    {
+      "keyword": "박동원 FA",
+      "count": 1,
+      "total_multiple": 361.69,
       "categories": [
         "스포츠"
       ]
     },
     {
       "keyword": "LG트윈스",
-      "count": 2,
-      "total_multiple": 115.07,
+      "count": 1,
+      "total_multiple": 361.69,
       "categories": [
         "스포츠"
       ]
     },
     {
-      "keyword": "NC다이노스",
-      "count": 2,
-      "total_multiple": 115.07,
-      "categories": [
-        "스포츠"
-      ]
-    },
-    {
-      "keyword": "SSG랜더스",
-      "count": 2,
-      "total_multiple": 115.07,
+      "keyword": "KBO",
+      "count": 1,
+      "total_multiple": 361.69,
       "categories": [
         "스포츠"
       ]
