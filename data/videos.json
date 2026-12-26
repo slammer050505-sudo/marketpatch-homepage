@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T15:01:35+09:00",
-  "measured_at": "2026-12-26T15:01:35+09:00",
+  "updated_at": "2026-12-26T18:01:40+09:00",
+  "measured_at": "2026-12-26T18:01:40+09:00",
   "method": "유튜브 전용: 정치·경제/연예/스포츠/기타 각 카테고리 최근 7일 영상 중 조회수÷구독자수 배수가 큰 순 Top 5. 조회수 5만 미만·구독자 1천 미만·구독자 비공개·미성년자 중심/미확인 폭로성 영상 제외. 신문기사 사용 안 함.",
   "note": "조회수와 구독자수는 측정 시각에 유튜브에서 직접 확인한 값입니다. 급등 키워드는 오늘 카테고리 Top 5 영상 제목에서 추출했습니다.",
   "categories": [
@@ -12,20 +12,31 @@
           "title": "(속보) 서영교 향해 진중권, 일개 의원 나부랭이가 #Shorts #정치",
           "channel": "우향우",
           "category": "정치·경제",
-          "views": 1508717,
-          "subscribers": 19200,
-          "multiple": 78.58,
+          "views": 1526049,
+          "subscribers": 19300,
+          "multiple": 79.07,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=4p2CeBl742E",
+          "tags": []
+        },
+        {
+          "title": "트럼프가 화난 이유 한국은 끝까지 버텼다 #정치 #shorts #이재명 #민주당 #외교",
+          "channel": "정치나침반",
+          "category": "정치·경제",
+          "views": 700361,
+          "subscribers": 16300,
+          "multiple": 42.97,
+          "published_at": "2026-12-23",
+          "youtube_url": "https://www.youtube.com/watch?v=srL5nu5PlX4",
           "tags": []
         },
         {
           "title": "우리 사회에 40%이상이 극우입니까? #정치 #국회 #김문수 #민형배 #극우",
           "channel": "팩트정치",
           "category": "정치·경제",
-          "views": 156795,
+          "views": 159258,
           "subscribers": 15700,
-          "multiple": 9.99,
+          "multiple": 10.14,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=ULICndFaMOM",
           "tags": [
@@ -39,76 +50,34 @@
           ]
         },
         {
-          "title": "[존리 대표 출연] \"9000으로 다시 가느냐가 중요한게 아닙니다, 코스피 5만을 보세요!\" #존리 _261223",
-          "channel": "경제통마늘",
+          "title": "왜 마음대로 해석을 하냐고요? #정치 #국회 #김문수 #위성곤 #임시정부",
+          "channel": "팩트정치",
           "category": "정치·경제",
-          "views": 160715,
-          "subscribers": 19600,
-          "multiple": 8.2,
-          "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=eJ1sNiu2_iY",
+          "views": 133077,
+          "subscribers": 15700,
+          "multiple": 8.48,
+          "published_at": "2026-12-26",
+          "youtube_url": "https://www.youtube.com/watch?v=_Dwcsa4bjYY",
           "tags": [
-            "ytn경제라디오",
-            "ytn",
-            "보이는 라디오",
-            "생생경제",
-            "조태현의생생경제",
-            "주식",
-            "주식전망",
-            "삼전",
-            "삼성전자",
-            "SK하이닉스",
-            "주식실시간방송",
-            "주식방송"
+            "정치",
+            "국회",
+            "김문수",
+            "위성곤",
+            "임시정부",
+            "우파",
+            "보수"
           ]
         },
         {
-          "title": "코스피부터 나스닥까지, 2027년 증시 전망 총정리",
-          "channel": "PLUS TV (플러스 TV)",
+          "title": "국민들은 속았는가…?  '이재명' 슬슬 본색을… #대한민국 #한국 #정치 #이슈 #정치이슈 #뉴스 #속보 #논란 #대통령 #윤석열 #계엄 #계엄령 #역사 #보수 #민주당 #이재명",
+          "channel": "Briefing Korea",
           "category": "정치·경제",
-          "views": 952604,
-          "subscribers": 177000,
-          "multiple": 5.38,
-          "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=mwlXzjmnRmE",
-          "tags": [
-            "플러스티비",
-            "플러스TV",
-            "한화",
-            "금융",
-            "경제",
-            "팟캐스트",
-            "PLUSTV",
-            "인터뷰",
-            "plus",
-            "플러스프리뷰",
-            "2027PLUS프리뷰",
-            "연말특집"
-          ]
-        },
-        {
-          "title": "“국회의원들이 하지 못한 일을…” 이진숙, 국회 행진 앞둔 대학생들에게 던진 한마디",
-          "channel": "UBC 뉴스",
-          "category": "정치·경제",
-          "views": 159736,
-          "subscribers": 54700,
-          "multiple": 2.92,
-          "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=jgwK3jJH7xE",
-          "tags": [
-            "UBC뉴스",
-            "UBC울산방송",
-            "UBC",
-            "울산뉴스",
-            "울산",
-            "울산방송",
-            "울산시",
-            "울주군",
-            "울산시장",
-            "울산정치",
-            "울산선거",
-            "울산경제"
-          ]
+          "views": 1206520,
+          "subscribers": 159000,
+          "multiple": 7.59,
+          "published_at": "2026-12-24",
+          "youtube_url": "https://www.youtube.com/watch?v=b1oTLZO-4kU",
+          "tags": []
         }
       ]
     },
@@ -117,84 +86,58 @@
       "label": "연예",
       "items": [
         {
-          "title": "[해외반응]미국에선 백인도 동양인도 아니었던 배우 데이비드 맥기니스의 첫 고백 한국에서 찾은 진짜 뿌리",
-          "channel": "궁금팩트",
+          "title": "[1~46화 완결 몰아보기] 1.6억 받던 8년 에이스에게 성과급 380만 원… 사표 던진 뒤 8,000억 회사가 무너졌다 | 사이다 복수극 풀버전 | AI드라마 [ENG SUB]",
+          "channel": "Dreamina_사이다 역전극장",
           "category": "연예",
-          "views": 236992,
-          "subscribers": 2230,
-          "multiple": 106.27,
+          "views": 508332,
+          "subscribers": 4230,
+          "multiple": 120.17,
+          "published_at": "2026-12-20",
+          "youtube_url": "https://www.youtube.com/watch?v=mmAi-lsK7Xo",
+          "tags": []
+        },
+        {
+          "title": "4K60 261223 ILLIT 아일릿 You're Under Arrest 체포하겠어 Fancam 직캠 @ PRESS START❤ ENCORE",
+          "channel": "coldnadongie",
+          "category": "연예",
+          "views": 1131245,
+          "subscribers": 12500,
+          "multiple": 90.5,
           "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=yX6aZAtx5yA",
-          "tags": [
-            "David McInnis",
-            "데이비드 맥기니스",
-            "데이비드 맥기니스 근황",
-            "데이비드 맥기니스 인터뷰",
-            "미스터 션샤인",
-            "미스터 션샤인 카일 무어",
-            "아이리스2",
-            "이병헌",
-            "태양의 후예",
-            "태양의 후예 아구스",
-            "포화 속으로",
-            "한국 드라마"
-          ]
+          "youtube_url": "https://www.youtube.com/watch?v=jVHkczre0DE",
+          "tags": []
         },
         {
           "title": "37살 내가 아직 결혼 안한이유 (2탄)",
           "channel": "원준김",
           "category": "연예",
-          "views": 181064,
-          "subscribers": 5600,
-          "multiple": 32.33,
+          "views": 181327,
+          "subscribers": 5610,
+          "multiple": 32.32,
           "published_at": "2026-12-19",
           "youtube_url": "https://www.youtube.com/watch?v=BxA4YWiHqQE",
           "tags": []
         },
         {
-          "title": "AI영화 | 자청비 | 건너면 며느리, 떨어지면 재다 [판타지 로맨스 4K]",
-          "channel": "AI Short Theater",
+          "title": "4K60 261223 ILLIT MOKA 아일릿 모카 It's Me Fancam 직캠 @ PRESS START❤ ENCORE",
+          "channel": "coldnadongie",
           "category": "연예",
-          "views": 345304,
-          "subscribers": 20300,
-          "multiple": 17.01,
+          "views": 352839,
+          "subscribers": 12500,
+          "multiple": 28.23,
           "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=A9U963IJYgA",
-          "tags": [
-            "자청비",
-            "문도령",
-            "세경본풀이",
-            "제주신화",
-            "제주도 전설",
-            "한국신화",
-            "한국설화",
-            "서천꽃밭",
-            "멸망꽃",
-            "자청도령",
-            "칼선다리",
-            "부루"
-          ]
+          "youtube_url": "https://www.youtube.com/watch?v=m1vhQTb3YBU",
+          "tags": []
         },
         {
           "title": "서로를 영원히 귀여워하는 레이와 카즈하 | 아이돌 집밥 향우회 🇯🇵 EP.01 [SUB]",
           "channel": "스튜디오 모닥",
           "category": "연예",
-          "views": 700433,
-          "subscribers": 47500,
-          "multiple": 14.75,
+          "views": 772963,
+          "subscribers": 47600,
+          "multiple": 16.24,
           "published_at": "2026-12-25",
           "youtube_url": "https://www.youtube.com/watch?v=1MBePMXUSQ4",
-          "tags": []
-        },
-        {
-          "title": "내좋 배우 무대 (커버)",
-          "channel": "광",
-          "category": "연예",
-          "views": 184645,
-          "subscribers": 19000,
-          "multiple": 9.72,
-          "published_at": "2026-12-19",
-          "youtube_url": "https://www.youtube.com/watch?v=KPC3Jxx_ndw",
           "tags": []
         }
       ]
@@ -204,60 +147,47 @@
       "label": "스포츠",
       "items": [
         {
-          "title": "우승 포수 박동원 FA 찬바람에 타팀 팬들이 '자업자득·쌤통' 외친 진짜 이유",
-          "channel": "경기 끝 댓글창",
+          "title": "\"식단부터 한국식으로 바꿔!\" 박항서식 선진축구에 태국 2부 환골탈태…꼴찌 강등팀을 10경기 무패로 \"자다가 쥐가 났다니까?!\" 훔쳐보던 베트남 난리난 상황",
+          "channel": "백구이슈",
           "category": "스포츠",
-          "views": 593996,
-          "subscribers": 1400,
-          "multiple": 424.28,
-          "published_at": "2026-12-20",
-          "youtube_url": "https://www.youtube.com/watch?v=EO-WrK7mkAs",
-          "tags": [
-            "박동원",
-            "박동원 FA",
-            "LG트윈스",
-            "KBO",
-            "프로야구",
-            "FA",
-            "KIA 타이거즈",
-            "두산베어스",
-            "삼성라이온즈",
-            "한화이글스",
-            "롯데자이언츠",
-            "키움히어로즈"
-          ]
+          "views": 889634,
+          "subscribers": 3470,
+          "multiple": 256.38,
+          "published_at": "2026-12-22",
+          "youtube_url": "https://www.youtube.com/watch?v=iX30zlu15_g",
+          "tags": []
         },
         {
-          "title": "[국내반응] 3년 동안 번 상금보다 많은 10억, 홍현지는 나흘 만에 벌었습니다",
-          "channel": "이슈플래쉬",
+          "title": "\"아픈 저와 계속 같이하겠다며\" 떠나지 않은 캐디… 박민지가 우승 상금 2억을 모두 기부한 이유",
+          "channel": "골프한입⛳",
           "category": "스포츠",
-          "views": 153092,
-          "subscribers": 1600,
-          "multiple": 95.68,
-          "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=nZcc19E8Rjg",
+          "views": 611378,
+          "subscribers": 2810,
+          "multiple": 217.57,
+          "published_at": "2026-12-20",
+          "youtube_url": "https://www.youtube.com/watch?v=mgGr__ZrQmQ",
           "tags": [
-            "이슈플래쉬",
-            "해외반응",
-            "한국 해외반응",
-            "외신반응",
-            "홍현지",
-            "스크린골프",
-            "골프존 차이나 오픈",
-            "스크린 여왕",
+            "박민지",
+            "박민지 프로",
+            "박민지 골프",
+            "박민지 20승",
             "KLPGA",
-            "이진경",
-            "임성재",
-            "황유민"
+            "KLPGA 최다승",
+            "셀트리온 퀸즈 마스터즈",
+            "MBN 여자오픈",
+            "3차 신경통",
+            "상금 기부",
+            "여자골프",
+            "골프 선수 스토리"
           ]
         },
         {
           "title": "[태국반응] 밤에도 못 쉬게 한 박항서, \"자다가도 쥐가 났어요\" 태국 선수가 털어놓은 훈련",
           "channel": "리액션 82",
           "category": "스포츠",
-          "views": 182070,
+          "views": 182486,
           "subscribers": 2260,
-          "multiple": 80.56,
+          "multiple": 80.75,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=GYS7n-OR7ko",
           "tags": [
@@ -279,23 +209,36 @@
           "title": "\"시즌 최고평점 미친 원맨쇼\" 독일무대 한경기 2골 환상득점 터트린 MVP 22살 한국 무명선수 정체 ㄷㄷ",
           "channel": "스포멘터리",
           "category": "스포츠",
-          "views": 196460,
+          "views": 196722,
           "subscribers": 2640,
-          "multiple": 74.42,
+          "multiple": 74.52,
           "published_at": "2026-12-21",
           "youtube_url": "https://www.youtube.com/watch?v=a3i-wNZ1Abo",
           "tags": []
         },
         {
-          "title": "\"BBC가 극찬한 현시점 최고의 선수\" 최근 2경기 연속골 영국 폭격중인 한국 선수 미친 원더골에 미쳐버린 현지반응 ㄷㄷ",
-          "channel": "스포멘터리",
+          "title": "골프 인생, 이 순서를 알기 전과 후로 나뉩니다 (7번 119m→166m)",
+          "channel": "한인규프로",
           "category": "스포츠",
-          "views": 157192,
-          "subscribers": 2640,
-          "multiple": 59.54,
-          "published_at": "2026-12-21",
-          "youtube_url": "https://www.youtube.com/watch?v=mh3OybEsxXs",
-          "tags": []
+          "views": 115513,
+          "subscribers": 2240,
+          "multiple": 51.57,
+          "published_at": "2026-12-23",
+          "youtube_url": "https://www.youtube.com/watch?v=QxJMRlQmJlI",
+          "tags": [
+            "7번 아이언 비거리",
+            "KPGA 투어프로",
+            "골반 회전",
+            "골프",
+            "골프 다운스윙",
+            "골프 비거리 늘리는 법",
+            "골프 임팩트",
+            "골프 하체 쓰는 법",
+            "골프레슨",
+            "골프잘치는법",
+            "다운스윙",
+            "다운스윙 순서"
+          ]
         }
       ]
     },
@@ -304,12 +247,47 @@
       "label": "기타",
       "items": [
         {
+          "title": "집밥, 이렇게 하면 무조건 지칩니다 '최악의 요리습관 5가지'",
+          "channel": "초간단요리 : 요캔두잇",
+          "category": "기타",
+          "views": 273391,
+          "subscribers": 3260,
+          "multiple": 83.86,
+          "published_at": "2026-12-19",
+          "youtube_url": "https://www.youtube.com/watch?v=NevHD5QYZeI",
+          "tags": [
+            "집밥",
+            "집밥꿀팁",
+            "요리꿀팁",
+            "살림꿀팁",
+            "주부꿀팁",
+            "초간단요리",
+            "간단한요리",
+            "쉬운요리",
+            "집밥레시피",
+            "집밥노하우",
+            "요리노하우",
+            "살림노하우"
+          ]
+        },
+        {
+          "title": "게임에서 가장 재현하기 힘들었던 모션을 극복한 게임",
+          "channel": "겜담화",
+          "category": "기타",
+          "views": 501460,
+          "subscribers": 6360,
+          "multiple": 78.85,
+          "published_at": "2026-12-22",
+          "youtube_url": "https://www.youtube.com/watch?v=YU77_QWF4N8",
+          "tags": []
+        },
+        {
           "title": "카메라에 포착된 가장 무시무시한 피라냐의 공격 | 동물세계",
           "channel": "동물세계",
           "category": "기타",
-          "views": 466887,
-          "subscribers": 6670,
-          "multiple": 70.0,
+          "views": 471228,
+          "subscribers": 6690,
+          "multiple": 70.44,
           "published_at": "2026-12-21",
           "youtube_url": "https://www.youtube.com/watch?v=9oomklt71Ys",
           "tags": [
@@ -328,23 +306,12 @@
           ]
         },
         {
-          "title": "옆자리 튀르키예 여성이 나에게 한 말 (1편) [튀르키예 여행]",
-          "channel": "J의 여행로그(J Trip log)",
-          "category": "기타",
-          "views": 373978,
-          "subscribers": 29000,
-          "multiple": 12.9,
-          "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=1mQH6skAjPA",
-          "tags": []
-        },
-        {
           "title": "스팀 겨울할인, 이것만 사세요 | 최저가 게임 60선",
           "channel": "BaD-Mouth Game",
           "category": "기타",
-          "views": 536950,
-          "subscribers": 46300,
-          "multiple": 11.6,
+          "views": 563044,
+          "subscribers": 46400,
+          "multiple": 12.13,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=CSPUgwrIuLY",
           "tags": [
@@ -366,36 +333,12 @@
           "title": "천만 명이 보고 충격받은 한국 게임",
           "channel": "꼬등어",
           "category": "기타",
-          "views": 416469,
+          "views": 417075,
           "subscribers": 44200,
-          "multiple": 9.42,
+          "multiple": 9.44,
           "published_at": "2026-12-21",
           "youtube_url": "https://www.youtube.com/watch?v=u1P8azYlaBY",
           "tags": []
-        },
-        {
-          "title": "설현 멘붕 오게 한 차셰프 동시 요리! 제육볶음하다가 갑자기 만든 김치찌개, 김치볶음밥🔥 [신상출시 편스토랑/funstaurant] | KBS 261224 방송",
-          "channel": "편스토랑X   FUNSTAURANT-X",
-          "category": "기타",
-          "views": 558677,
-          "subscribers": 81800,
-          "multiple": 6.83,
-          "published_at": "2026-12-24",
-          "youtube_url": "https://www.youtube.com/watch?v=dZnuvqMbCz0",
-          "tags": [
-            "편스토랑",
-            "신상출시편스토랑",
-            "KBS",
-            "KBS예능",
-            "펀스토랑",
-            "이연복",
-            "효정",
-            "편스토랑레시피",
-            "요리레시피",
-            "집밥",
-            "집밥요리",
-            "집밥레시피"
-          ]
         }
       ]
     }
@@ -405,20 +348,31 @@
       "title": "(속보) 서영교 향해 진중권, 일개 의원 나부랭이가 #Shorts #정치",
       "channel": "우향우",
       "category": "정치·경제",
-      "views": 1508717,
-      "subscribers": 19200,
-      "multiple": 78.58,
+      "views": 1526049,
+      "subscribers": 19300,
+      "multiple": 79.07,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=4p2CeBl742E",
+      "tags": []
+    },
+    {
+      "title": "트럼프가 화난 이유 한국은 끝까지 버텼다 #정치 #shorts #이재명 #민주당 #외교",
+      "channel": "정치나침반",
+      "category": "정치·경제",
+      "views": 700361,
+      "subscribers": 16300,
+      "multiple": 42.97,
+      "published_at": "2026-12-23",
+      "youtube_url": "https://www.youtube.com/watch?v=srL5nu5PlX4",
       "tags": []
     },
     {
       "title": "우리 사회에 40%이상이 극우입니까? #정치 #국회 #김문수 #민형배 #극우",
       "channel": "팩트정치",
       "category": "정치·경제",
-      "views": 156795,
+      "views": 159258,
       "subscribers": 15700,
-      "multiple": 9.99,
+      "multiple": 10.14,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=ULICndFaMOM",
       "tags": [
@@ -432,213 +386,132 @@
       ]
     },
     {
-      "title": "[존리 대표 출연] \"9000으로 다시 가느냐가 중요한게 아닙니다, 코스피 5만을 보세요!\" #존리 _261223",
-      "channel": "경제통마늘",
+      "title": "왜 마음대로 해석을 하냐고요? #정치 #국회 #김문수 #위성곤 #임시정부",
+      "channel": "팩트정치",
       "category": "정치·경제",
-      "views": 160715,
-      "subscribers": 19600,
-      "multiple": 8.2,
-      "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=eJ1sNiu2_iY",
+      "views": 133077,
+      "subscribers": 15700,
+      "multiple": 8.48,
+      "published_at": "2026-12-26",
+      "youtube_url": "https://www.youtube.com/watch?v=_Dwcsa4bjYY",
       "tags": [
-        "ytn경제라디오",
-        "ytn",
-        "보이는 라디오",
-        "생생경제",
-        "조태현의생생경제",
-        "주식",
-        "주식전망",
-        "삼전",
-        "삼성전자",
-        "SK하이닉스",
-        "주식실시간방송",
-        "주식방송"
+        "정치",
+        "국회",
+        "김문수",
+        "위성곤",
+        "임시정부",
+        "우파",
+        "보수"
       ]
     },
     {
-      "title": "코스피부터 나스닥까지, 2027년 증시 전망 총정리",
-      "channel": "PLUS TV (플러스 TV)",
+      "title": "국민들은 속았는가…?  '이재명' 슬슬 본색을… #대한민국 #한국 #정치 #이슈 #정치이슈 #뉴스 #속보 #논란 #대통령 #윤석열 #계엄 #계엄령 #역사 #보수 #민주당 #이재명",
+      "channel": "Briefing Korea",
       "category": "정치·경제",
-      "views": 952604,
-      "subscribers": 177000,
-      "multiple": 5.38,
-      "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=mwlXzjmnRmE",
-      "tags": [
-        "플러스티비",
-        "플러스TV",
-        "한화",
-        "금융",
-        "경제",
-        "팟캐스트",
-        "PLUSTV",
-        "인터뷰",
-        "plus",
-        "플러스프리뷰",
-        "2027PLUS프리뷰",
-        "연말특집"
-      ]
+      "views": 1206520,
+      "subscribers": 159000,
+      "multiple": 7.59,
+      "published_at": "2026-12-24",
+      "youtube_url": "https://www.youtube.com/watch?v=b1oTLZO-4kU",
+      "tags": []
     },
     {
-      "title": "“국회의원들이 하지 못한 일을…” 이진숙, 국회 행진 앞둔 대학생들에게 던진 한마디",
-      "channel": "UBC 뉴스",
-      "category": "정치·경제",
-      "views": 159736,
-      "subscribers": 54700,
-      "multiple": 2.92,
-      "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=jgwK3jJH7xE",
-      "tags": [
-        "UBC뉴스",
-        "UBC울산방송",
-        "UBC",
-        "울산뉴스",
-        "울산",
-        "울산방송",
-        "울산시",
-        "울주군",
-        "울산시장",
-        "울산정치",
-        "울산선거",
-        "울산경제"
-      ]
-    },
-    {
-      "title": "[해외반응]미국에선 백인도 동양인도 아니었던 배우 데이비드 맥기니스의 첫 고백 한국에서 찾은 진짜 뿌리",
-      "channel": "궁금팩트",
+      "title": "[1~46화 완결 몰아보기] 1.6억 받던 8년 에이스에게 성과급 380만 원… 사표 던진 뒤 8,000억 회사가 무너졌다 | 사이다 복수극 풀버전 | AI드라마 [ENG SUB]",
+      "channel": "Dreamina_사이다 역전극장",
       "category": "연예",
-      "views": 236992,
-      "subscribers": 2230,
-      "multiple": 106.27,
+      "views": 508332,
+      "subscribers": 4230,
+      "multiple": 120.17,
+      "published_at": "2026-12-20",
+      "youtube_url": "https://www.youtube.com/watch?v=mmAi-lsK7Xo",
+      "tags": []
+    },
+    {
+      "title": "4K60 261223 ILLIT 아일릿 You're Under Arrest 체포하겠어 Fancam 직캠 @ PRESS START❤ ENCORE",
+      "channel": "coldnadongie",
+      "category": "연예",
+      "views": 1131245,
+      "subscribers": 12500,
+      "multiple": 90.5,
       "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=yX6aZAtx5yA",
-      "tags": [
-        "David McInnis",
-        "데이비드 맥기니스",
-        "데이비드 맥기니스 근황",
-        "데이비드 맥기니스 인터뷰",
-        "미스터 션샤인",
-        "미스터 션샤인 카일 무어",
-        "아이리스2",
-        "이병헌",
-        "태양의 후예",
-        "태양의 후예 아구스",
-        "포화 속으로",
-        "한국 드라마"
-      ]
+      "youtube_url": "https://www.youtube.com/watch?v=jVHkczre0DE",
+      "tags": []
     },
     {
       "title": "37살 내가 아직 결혼 안한이유 (2탄)",
       "channel": "원준김",
       "category": "연예",
-      "views": 181064,
-      "subscribers": 5600,
-      "multiple": 32.33,
+      "views": 181327,
+      "subscribers": 5610,
+      "multiple": 32.32,
       "published_at": "2026-12-19",
       "youtube_url": "https://www.youtube.com/watch?v=BxA4YWiHqQE",
       "tags": []
     },
     {
-      "title": "AI영화 | 자청비 | 건너면 며느리, 떨어지면 재다 [판타지 로맨스 4K]",
-      "channel": "AI Short Theater",
+      "title": "4K60 261223 ILLIT MOKA 아일릿 모카 It's Me Fancam 직캠 @ PRESS START❤ ENCORE",
+      "channel": "coldnadongie",
       "category": "연예",
-      "views": 345304,
-      "subscribers": 20300,
-      "multiple": 17.01,
+      "views": 352839,
+      "subscribers": 12500,
+      "multiple": 28.23,
       "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=A9U963IJYgA",
-      "tags": [
-        "자청비",
-        "문도령",
-        "세경본풀이",
-        "제주신화",
-        "제주도 전설",
-        "한국신화",
-        "한국설화",
-        "서천꽃밭",
-        "멸망꽃",
-        "자청도령",
-        "칼선다리",
-        "부루"
-      ]
+      "youtube_url": "https://www.youtube.com/watch?v=m1vhQTb3YBU",
+      "tags": []
     },
     {
       "title": "서로를 영원히 귀여워하는 레이와 카즈하 | 아이돌 집밥 향우회 🇯🇵 EP.01 [SUB]",
       "channel": "스튜디오 모닥",
       "category": "연예",
-      "views": 700433,
-      "subscribers": 47500,
-      "multiple": 14.75,
+      "views": 772963,
+      "subscribers": 47600,
+      "multiple": 16.24,
       "published_at": "2026-12-25",
       "youtube_url": "https://www.youtube.com/watch?v=1MBePMXUSQ4",
       "tags": []
     },
     {
-      "title": "내좋 배우 무대 (커버)",
-      "channel": "광",
-      "category": "연예",
-      "views": 184645,
-      "subscribers": 19000,
-      "multiple": 9.72,
-      "published_at": "2026-12-19",
-      "youtube_url": "https://www.youtube.com/watch?v=KPC3Jxx_ndw",
+      "title": "\"식단부터 한국식으로 바꿔!\" 박항서식 선진축구에 태국 2부 환골탈태…꼴찌 강등팀을 10경기 무패로 \"자다가 쥐가 났다니까?!\" 훔쳐보던 베트남 난리난 상황",
+      "channel": "백구이슈",
+      "category": "스포츠",
+      "views": 889634,
+      "subscribers": 3470,
+      "multiple": 256.38,
+      "published_at": "2026-12-22",
+      "youtube_url": "https://www.youtube.com/watch?v=iX30zlu15_g",
       "tags": []
     },
     {
-      "title": "우승 포수 박동원 FA 찬바람에 타팀 팬들이 '자업자득·쌤통' 외친 진짜 이유",
-      "channel": "경기 끝 댓글창",
+      "title": "\"아픈 저와 계속 같이하겠다며\" 떠나지 않은 캐디… 박민지가 우승 상금 2억을 모두 기부한 이유",
+      "channel": "골프한입⛳",
       "category": "스포츠",
-      "views": 593996,
-      "subscribers": 1400,
-      "multiple": 424.28,
+      "views": 611378,
+      "subscribers": 2810,
+      "multiple": 217.57,
       "published_at": "2026-12-20",
-      "youtube_url": "https://www.youtube.com/watch?v=EO-WrK7mkAs",
+      "youtube_url": "https://www.youtube.com/watch?v=mgGr__ZrQmQ",
       "tags": [
-        "박동원",
-        "박동원 FA",
-        "LG트윈스",
-        "KBO",
-        "프로야구",
-        "FA",
-        "KIA 타이거즈",
-        "두산베어스",
-        "삼성라이온즈",
-        "한화이글스",
-        "롯데자이언츠",
-        "키움히어로즈"
-      ]
-    },
-    {
-      "title": "[국내반응] 3년 동안 번 상금보다 많은 10억, 홍현지는 나흘 만에 벌었습니다",
-      "channel": "이슈플래쉬",
-      "category": "스포츠",
-      "views": 153092,
-      "subscribers": 1600,
-      "multiple": 95.68,
-      "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=nZcc19E8Rjg",
-      "tags": [
-        "이슈플래쉬",
-        "해외반응",
-        "한국 해외반응",
-        "외신반응",
-        "홍현지",
-        "스크린골프",
-        "골프존 차이나 오픈",
-        "스크린 여왕",
+        "박민지",
+        "박민지 프로",
+        "박민지 골프",
+        "박민지 20승",
         "KLPGA",
-        "이진경",
-        "임성재",
-        "황유민"
+        "KLPGA 최다승",
+        "셀트리온 퀸즈 마스터즈",
+        "MBN 여자오픈",
+        "3차 신경통",
+        "상금 기부",
+        "여자골프",
+        "골프 선수 스토리"
       ]
     },
     {
       "title": "[태국반응] 밤에도 못 쉬게 한 박항서, \"자다가도 쥐가 났어요\" 태국 선수가 털어놓은 훈련",
       "channel": "리액션 82",
       "category": "스포츠",
-      "views": 182070,
+      "views": 182486,
       "subscribers": 2260,
-      "multiple": 80.56,
+      "multiple": 80.75,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=GYS7n-OR7ko",
       "tags": [
@@ -660,31 +533,79 @@
       "title": "\"시즌 최고평점 미친 원맨쇼\" 독일무대 한경기 2골 환상득점 터트린 MVP 22살 한국 무명선수 정체 ㄷㄷ",
       "channel": "스포멘터리",
       "category": "스포츠",
-      "views": 196460,
+      "views": 196722,
       "subscribers": 2640,
-      "multiple": 74.42,
+      "multiple": 74.52,
       "published_at": "2026-12-21",
       "youtube_url": "https://www.youtube.com/watch?v=a3i-wNZ1Abo",
       "tags": []
     },
     {
-      "title": "\"BBC가 극찬한 현시점 최고의 선수\" 최근 2경기 연속골 영국 폭격중인 한국 선수 미친 원더골에 미쳐버린 현지반응 ㄷㄷ",
-      "channel": "스포멘터리",
+      "title": "골프 인생, 이 순서를 알기 전과 후로 나뉩니다 (7번 119m→166m)",
+      "channel": "한인규프로",
       "category": "스포츠",
-      "views": 157192,
-      "subscribers": 2640,
-      "multiple": 59.54,
-      "published_at": "2026-12-21",
-      "youtube_url": "https://www.youtube.com/watch?v=mh3OybEsxXs",
+      "views": 115513,
+      "subscribers": 2240,
+      "multiple": 51.57,
+      "published_at": "2026-12-23",
+      "youtube_url": "https://www.youtube.com/watch?v=QxJMRlQmJlI",
+      "tags": [
+        "7번 아이언 비거리",
+        "KPGA 투어프로",
+        "골반 회전",
+        "골프",
+        "골프 다운스윙",
+        "골프 비거리 늘리는 법",
+        "골프 임팩트",
+        "골프 하체 쓰는 법",
+        "골프레슨",
+        "골프잘치는법",
+        "다운스윙",
+        "다운스윙 순서"
+      ]
+    },
+    {
+      "title": "집밥, 이렇게 하면 무조건 지칩니다 '최악의 요리습관 5가지'",
+      "channel": "초간단요리 : 요캔두잇",
+      "category": "기타",
+      "views": 273391,
+      "subscribers": 3260,
+      "multiple": 83.86,
+      "published_at": "2026-12-19",
+      "youtube_url": "https://www.youtube.com/watch?v=NevHD5QYZeI",
+      "tags": [
+        "집밥",
+        "집밥꿀팁",
+        "요리꿀팁",
+        "살림꿀팁",
+        "주부꿀팁",
+        "초간단요리",
+        "간단한요리",
+        "쉬운요리",
+        "집밥레시피",
+        "집밥노하우",
+        "요리노하우",
+        "살림노하우"
+      ]
+    },
+    {
+      "title": "게임에서 가장 재현하기 힘들었던 모션을 극복한 게임",
+      "channel": "겜담화",
+      "category": "기타",
+      "views": 501460,
+      "subscribers": 6360,
+      "multiple": 78.85,
+      "published_at": "2026-12-22",
+      "youtube_url": "https://www.youtube.com/watch?v=YU77_QWF4N8",
       "tags": []
     },
     {
       "title": "카메라에 포착된 가장 무시무시한 피라냐의 공격 | 동물세계",
       "channel": "동물세계",
       "category": "기타",
-      "views": 466887,
-      "subscribers": 6670,
-      "multiple": 70.0,
+      "views": 471228,
+      "subscribers": 6690,
+      "multiple": 70.44,
       "published_at": "2026-12-21",
       "youtube_url": "https://www.youtube.com/watch?v=9oomklt71Ys",
       "tags": [
@@ -703,23 +624,12 @@
       ]
     },
     {
-      "title": "옆자리 튀르키예 여성이 나에게 한 말 (1편) [튀르키예 여행]",
-      "channel": "J의 여행로그(J Trip log)",
-      "category": "기타",
-      "views": 373978,
-      "subscribers": 29000,
-      "multiple": 12.9,
-      "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=1mQH6skAjPA",
-      "tags": []
-    },
-    {
       "title": "스팀 겨울할인, 이것만 사세요 | 최저가 게임 60선",
       "channel": "BaD-Mouth Game",
       "category": "기타",
-      "views": 536950,
-      "subscribers": 46300,
-      "multiple": 11.6,
+      "views": 563044,
+      "subscribers": 46400,
+      "multiple": 12.13,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=CSPUgwrIuLY",
       "tags": [
@@ -741,133 +651,109 @@
       "title": "천만 명이 보고 충격받은 한국 게임",
       "channel": "꼬등어",
       "category": "기타",
-      "views": 416469,
+      "views": 417075,
       "subscribers": 44200,
-      "multiple": 9.42,
+      "multiple": 9.44,
       "published_at": "2026-12-21",
       "youtube_url": "https://www.youtube.com/watch?v=u1P8azYlaBY",
       "tags": []
-    },
-    {
-      "title": "설현 멘붕 오게 한 차셰프 동시 요리! 제육볶음하다가 갑자기 만든 김치찌개, 김치볶음밥🔥 [신상출시 편스토랑/funstaurant] | KBS 261224 방송",
-      "channel": "편스토랑X   FUNSTAURANT-X",
-      "category": "기타",
-      "views": 558677,
-      "subscribers": 81800,
-      "multiple": 6.83,
-      "published_at": "2026-12-24",
-      "youtube_url": "https://www.youtube.com/watch?v=dZnuvqMbCz0",
-      "tags": [
-        "편스토랑",
-        "신상출시편스토랑",
-        "KBS",
-        "KBS예능",
-        "펀스토랑",
-        "이연복",
-        "효정",
-        "편스토랑레시피",
-        "요리레시피",
-        "집밥",
-        "집밥요리",
-        "집밥레시피"
-      ]
     }
   ],
   "keywords": [
     {
-      "keyword": "선수",
-      "count": 2,
-      "total_multiple": 140.1,
-      "categories": [
-        "스포츠"
-      ]
-    },
-    {
-      "keyword": "미친",
-      "count": 2,
-      "total_multiple": 133.96,
-      "categories": [
-        "스포츠"
-      ]
-    },
-    {
-      "keyword": "배우",
-      "count": 2,
-      "total_multiple": 115.99,
-      "categories": [
-        "연예"
-      ]
-    },
-    {
       "keyword": "정치",
-      "count": 2,
-      "total_multiple": 88.57,
+      "count": 5,
+      "total_multiple": 148.25,
       "categories": [
         "정치·경제"
       ]
     },
     {
       "keyword": "게임",
-      "count": 2,
-      "total_multiple": 21.02,
+      "count": 3,
+      "total_multiple": 100.42,
       "categories": [
         "기타"
       ]
     },
     {
-      "keyword": "코스피",
+      "keyword": "태국",
       "count": 2,
-      "total_multiple": 13.58,
+      "total_multiple": 337.13,
       "categories": [
-        "정치·경제"
+        "스포츠"
       ]
     },
     {
-      "keyword": "국회",
+      "keyword": "쥐가",
       "count": 2,
-      "total_multiple": 12.91,
-      "categories": [
-        "정치·경제"
-      ]
-    },
-    {
-      "keyword": "박동원",
-      "count": 1,
-      "total_multiple": 424.28,
+      "total_multiple": 337.13,
       "categories": [
         "스포츠"
       ]
     },
     {
-      "keyword": "박동원 FA",
-      "count": 1,
-      "total_multiple": 424.28,
+      "keyword": "가장",
+      "count": 2,
+      "total_multiple": 149.29,
       "categories": [
-        "스포츠"
+        "기타"
       ]
     },
     {
-      "keyword": "LG트윈스",
-      "count": 1,
-      "total_multiple": 424.28,
+      "keyword": "SUB",
+      "count": 2,
+      "total_multiple": 136.41,
       "categories": [
-        "스포츠"
+        "연예"
       ]
     },
     {
-      "keyword": "KBO",
-      "count": 1,
-      "total_multiple": 424.28,
+      "keyword": "K60",
+      "count": 2,
+      "total_multiple": 118.73,
       "categories": [
-        "스포츠"
+        "연예"
       ]
     },
     {
-      "keyword": "프로야구",
-      "count": 1,
-      "total_multiple": 424.28,
+      "keyword": "ILLIT",
+      "count": 2,
+      "total_multiple": 118.73,
       "categories": [
-        "스포츠"
+        "연예"
+      ]
+    },
+    {
+      "keyword": "아일릿",
+      "count": 2,
+      "total_multiple": 118.73,
+      "categories": [
+        "연예"
+      ]
+    },
+    {
+      "keyword": "Fancam",
+      "count": 2,
+      "total_multiple": 118.73,
+      "categories": [
+        "연예"
+      ]
+    },
+    {
+      "keyword": "직캠",
+      "count": 2,
+      "total_multiple": 118.73,
+      "categories": [
+        "연예"
+      ]
+    },
+    {
+      "keyword": "PRESS",
+      "count": 2,
+      "total_multiple": 118.73,
+      "categories": [
+        "연예"
       ]
     }
   ]
