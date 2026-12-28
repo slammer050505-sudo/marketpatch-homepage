@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T21:01:48+09:00",
-  "measured_at": "2026-12-27T21:01:48+09:00",
+  "updated_at": "2026-12-28T09:04:56+09:00",
+  "measured_at": "2026-12-28T09:04:56+09:00",
   "method": "유튜브 전용: 정치·경제/연예/스포츠/기타 각 카테고리 최근 7일 영상 중 조회수÷구독자수 배수가 큰 순 Top 5. 조회수 5만 미만·구독자 1천 미만·구독자 비공개·미성년자 중심/미확인 폭로성 영상 제외. 신문기사 사용 안 함.",
   "note": "조회수와 구독자수는 측정 시각에 유튜브에서 직접 확인한 값입니다. 급등 키워드는 오늘 카테고리 Top 5 영상 제목에서 추출했습니다.",
   "categories": [
@@ -12,9 +12,9 @@
           "title": "유시민 \"그들을 지금 다 배척했습니다\"… 대통령 지지율 깎은 사람들 정면 저격",
           "channel": "시사탄산",
           "category": "정치·경제",
-          "views": 945483,
-          "subscribers": 2190,
-          "multiple": 431.73,
+          "views": 978004,
+          "subscribers": 2290,
+          "multiple": 427.08,
           "published_at": "2026-12-25",
           "youtube_url": "https://www.youtube.com/watch?v=Hrz9glmdbH0",
           "tags": []
@@ -23,9 +23,9 @@
           "title": "(속보) 서영교 향해 진중권, 일개 의원 나부랭이가 #Shorts #정치",
           "channel": "우향우",
           "category": "정치·경제",
-          "views": 1590952,
-          "subscribers": 19700,
-          "multiple": 80.76,
+          "views": 1601619,
+          "subscribers": 19800,
+          "multiple": 80.89,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=4p2CeBl742E",
           "tags": []
@@ -34,9 +34,9 @@
           "title": "왜 마음대로 해석을 하냐고요? #정치 #국회 #김문수 #위성곤 #임시정부",
           "channel": "팩트정치",
           "category": "정치·경제",
-          "views": 289098,
+          "views": 291463,
           "subscribers": 15800,
-          "multiple": 18.3,
+          "multiple": 18.45,
           "published_at": "2026-12-26",
           "youtube_url": "https://www.youtube.com/watch?v=_Dwcsa4bjYY",
           "tags": [
@@ -50,36 +50,12 @@
           ]
         },
         {
-          "title": "[존리 대표 출연] \"9000으로 다시 가느냐가 중요한게 아닙니다, 코스피 5만을 보세요!\" #존리 _261223",
-          "channel": "경제통마늘",
-          "category": "정치·경제",
-          "views": 167737,
-          "subscribers": 19600,
-          "multiple": 8.56,
-          "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=eJ1sNiu2_iY",
-          "tags": [
-            "ytn경제라디오",
-            "ytn",
-            "보이는 라디오",
-            "생생경제",
-            "조태현의생생경제",
-            "주식",
-            "주식전망",
-            "삼전",
-            "삼성전자",
-            "SK하이닉스",
-            "주식실시간방송",
-            "주식방송"
-          ]
-        },
-        {
           "title": "왜 철 지난 색깔론이 지금 나옵니까? #정치 #국회 #김민식 #민형배 #광주",
           "channel": "팩트정치",
           "category": "정치·경제",
-          "views": 123367,
+          "views": 125435,
           "subscribers": 15800,
-          "multiple": 7.81,
+          "multiple": 7.94,
           "published_at": "2026-12-26",
           "youtube_url": "https://www.youtube.com/watch?v=J7_ryCPmlFg",
           "tags": [
@@ -91,6 +67,30 @@
             "보수",
             "우파"
           ]
+        },
+        {
+          "title": "한은이 환율 방어 포기한 이유..?? 환율 1540원 절망적인 전망이 나왔다..!! 살면서 이런 발표는 처음..",
+          "channel": "내일의투자소식",
+          "category": "정치·경제",
+          "views": 72783,
+          "subscribers": 10000,
+          "multiple": 7.28,
+          "published_at": "2026-12-25",
+          "youtube_url": "https://www.youtube.com/watch?v=Tv1duSEpJtA",
+          "tags": [
+            "환율",
+            "원달러 환율",
+            "환율 전망",
+            "2027년 환율 전망",
+            "내년 환율",
+            "환율 1540원",
+            "환율 폭등",
+            "한국은행",
+            "한은",
+            "한국은행 발표",
+            "환율 방어",
+            "환율 방어책"
+          ]
         }
       ]
     },
@@ -99,12 +99,54 @@
       "label": "연예",
       "items": [
         {
+          "title": "쥬라기 공원에서 버려진 실패작들을 한 곳에 모아두면 생기는 일 ㄷㄷ [영화리뷰/결말포함]",
+          "channel": "심심한편",
+          "category": "연예",
+          "views": 754180,
+          "subscribers": 4230,
+          "multiple": 178.29,
+          "published_at": "2026-12-23",
+          "youtube_url": "https://www.youtube.com/watch?v=BHfKAbmXs40",
+          "tags": [
+            "영화리뷰",
+            "결말포함",
+            "영화",
+            "SF영화",
+            "공룡",
+            "쥬라기월드",
+            "쥬라기공원",
+            "스칼렛요한슨"
+          ]
+        },
+        {
+          "title": "4K60 261223 ILLIT 아일릿 You're Under Arrest 체포하겠어 Fancam 직캠 @ PRESS START❤ ENCORE",
+          "channel": "coldnadongie",
+          "category": "연예",
+          "views": 1498407,
+          "subscribers": 12700,
+          "multiple": 117.98,
+          "published_at": "2026-12-23",
+          "youtube_url": "https://www.youtube.com/watch?v=jVHkczre0DE",
+          "tags": []
+        },
+        {
+          "title": "4K60 261223 ILLIT MOKA 아일릿 모카 It's Me Fancam 직캠 @ PRESS START❤ ENCORE",
+          "channel": "coldnadongie",
+          "category": "연예",
+          "views": 442258,
+          "subscribers": 12700,
+          "multiple": 34.82,
+          "published_at": "2026-12-23",
+          "youtube_url": "https://www.youtube.com/watch?v=m1vhQTb3YBU",
+          "tags": []
+        },
+        {
           "title": "와...🔥7개국에서 상영 금지된 영화🔥 신이 인류를 쓸어버리기로 하자, 방주를 지은 남자가 '마지막 인간'까지 없애려 한 이유 ㄷㄷ [영화리뷰/결말포함]",
           "channel": "토리시네마",
           "category": "연예",
-          "views": 128528,
-          "subscribers": 4150,
-          "multiple": 30.97,
+          "views": 140870,
+          "subscribers": 4160,
+          "multiple": 33.86,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=n9_1gk-gqzY",
           "tags": []
@@ -113,69 +155,11 @@
           "title": "서로를 영원히 귀여워하는 레이와 카즈하 | 아이돌 집밥 향우회 🇯🇵 EP.01 [SUB]",
           "channel": "스튜디오 모닥",
           "category": "연예",
-          "views": 1050603,
-          "subscribers": 47900,
-          "multiple": 21.93,
+          "views": 1138603,
+          "subscribers": 48100,
+          "multiple": 23.67,
           "published_at": "2026-12-25",
           "youtube_url": "https://www.youtube.com/watch?v=1MBePMXUSQ4",
-          "tags": []
-        },
-        {
-          "title": "‘일가족 4명 전원 사형' 너무 기괴해 영화로 만들어진 일본의 실제 사건",
-          "channel": "테가미",
-          "category": "연예",
-          "views": 510530,
-          "subscribers": 33500,
-          "multiple": 15.24,
-          "published_at": "2026-12-26",
-          "youtube_url": "https://www.youtube.com/watch?v=WDxRWXnK5uA",
-          "tags": [
-            "테가미",
-            "일본사건파일",
-            "다크재팬",
-            "일본미제사건",
-            "일본 사건사고",
-            "일본 사건",
-            "일본 실화",
-            "일본 미제사건",
-            "일본 사건 다큐멘터리",
-            "일본 사건 라디오",
-            "일본 사건 몰아보기",
-            "미제사건"
-          ]
-        },
-        {
-          "title": "일반인과는 차원이 다른 사냥꾼들만의 복수법 [영화리뷰/결말포함]",
-          "channel": "디쿠무비",
-          "category": "연예",
-          "views": 190156,
-          "subscribers": 16600,
-          "multiple": 11.46,
-          "published_at": "2026-12-22",
-          "youtube_url": "https://www.youtube.com/watch?v=9fv_dTbEreo",
-          "tags": [
-            "영화리뷰",
-            "영화결말포함",
-            "결말포함",
-            "영화리뷰 결말포함",
-            "영화리뷰결말포함",
-            "복수극",
-            "사냥꾼",
-            "스릴러",
-            "스릴러 결말포함",
-            "스릴러 영화추천",
-            "스릴러 추천"
-          ]
-        },
-        {
-          "title": "재벌남 기싸움 1초 만에 꺾어버리는 조선 악녀 포스🔥연출·대사·연기합 삼박자 진짜 미쳤습니다🔥한국 드라마 몰아보기 [결말포함 통합본]",
-          "channel": "현그레이",
-          "category": "연예",
-          "views": 202235,
-          "subscribers": 21600,
-          "multiple": 9.36,
-          "published_at": "2026-12-24",
-          "youtube_url": "https://www.youtube.com/watch?v=dpSbh8gFyic",
           "tags": []
         }
       ]
@@ -185,47 +169,12 @@
       "label": "스포츠",
       "items": [
         {
-          "title": "우승 포수 박동원 FA 찬바람에 타팀 팬들이 '자업자득·쌤통' 외친 진짜 이유",
-          "channel": "경기 끝 댓글창",
-          "category": "스포츠",
-          "views": 640798,
-          "subscribers": 1400,
-          "multiple": 457.71,
-          "published_at": "2026-12-20",
-          "youtube_url": "https://www.youtube.com/watch?v=EO-WrK7mkAs",
-          "tags": [
-            "박동원",
-            "박동원 FA",
-            "LG트윈스",
-            "KBO",
-            "프로야구",
-            "FA",
-            "KIA 타이거즈",
-            "두산베어스",
-            "삼성라이온즈",
-            "한화이글스",
-            "롯데자이언츠",
-            "키움히어로즈"
-          ]
-        },
-        {
-          "title": "[김민수 하이라이트] 김민수, 1골 2도움으로 경기 지배! 킬마녹전 MOTM까지 차지!",
-          "channel": "K-Talent Europe",
-          "category": "스포츠",
-          "views": 193542,
-          "subscribers": 2300,
-          "multiple": 84.15,
-          "published_at": "2026-12-26",
-          "youtube_url": "https://www.youtube.com/watch?v=8J6_6l-N0kw",
-          "tags": []
-        },
-        {
           "title": "\"시즌 최고평점 미친 원맨쇼\" 독일무대 한경기 2골 환상득점 터트린 MVP 22살 한국 무명선수 정체 ㄷㄷ",
           "channel": "스포멘터리",
           "category": "스포츠",
-          "views": 198674,
+          "views": 198927,
           "subscribers": 2650,
-          "multiple": 74.97,
+          "multiple": 75.07,
           "published_at": "2026-12-21",
           "youtube_url": "https://www.youtube.com/watch?v=a3i-wNZ1Abo",
           "tags": []
@@ -234,20 +183,31 @@
           "title": "우리나라는 역시 손흥민 보유국! 초대형 겹경사 터졌다…“쏘니에게 또 이런 대박이!” 깜짝 소식에 대한민국 발칵!",
           "channel": "풋볼매거진",
           "category": "스포츠",
-          "views": 88055,
+          "views": 93341,
           "subscribers": 2140,
-          "multiple": 41.15,
+          "multiple": 43.62,
           "published_at": "2026-12-25",
           "youtube_url": "https://www.youtube.com/watch?v=5otZxmCtCAY",
+          "tags": []
+        },
+        {
+          "title": "전체 1순위 정현우, LG로 가나? | 키움 트레이드 시나리오 TOP3",
+          "channel": "오늘의 스포츠픽",
+          "category": "스포츠",
+          "views": 54764,
+          "subscribers": 1660,
+          "multiple": 32.99,
+          "published_at": "2026-12-24",
+          "youtube_url": "https://www.youtube.com/watch?v=KJjIdHW-ENM",
           "tags": []
         },
         {
           "title": "2027 KBO 예상순위 10위부터 1위까지, 우승 후보는 어느 팀?",
           "channel": "야구이야기 이모저모",
           "category": "스포츠",
-          "views": 134363,
+          "views": 135566,
           "subscribers": 5220,
-          "multiple": 25.74,
+          "multiple": 25.97,
           "published_at": "2026-12-23",
           "youtube_url": "https://www.youtube.com/watch?v=IHN3MoIUszs",
           "tags": [
@@ -262,6 +222,17 @@
             "SSG 랜더스",
             "LG 트윈스"
           ]
+        },
+        {
+          "title": "[KFA 리포트] 오현규 vs 에스키셰히르스포르 | 1골! 그는 팀을 터키 컵 6라운드까지 이끌었습니다!!",
+          "channel": "Korean Football Abroad",
+          "category": "스포츠",
+          "views": 72575,
+          "subscribers": 3940,
+          "multiple": 18.42,
+          "published_at": "2026-12-24",
+          "youtube_url": "https://www.youtube.com/watch?v=iD5meCVgmwA",
+          "tags": []
         }
       ]
     },
@@ -270,100 +241,84 @@
       "label": "기타",
       "items": [
         {
-          "title": "\"여행 때 본 건 다 가짜예요...\" 한국인들이 오해하는 일본 서민들의 실제 현실",
-          "channel": "경제나그네",
+          "title": "[교사브이로그] 퇴근 후가 더 바쁜 직장인\\머랭롤\\모찌케이크",
+          "channel": "헤이Hey",
           "category": "기타",
-          "views": 1227373,
-          "subscribers": 2090,
-          "multiple": 587.26,
-          "published_at": "2026-12-20",
-          "youtube_url": "https://www.youtube.com/watch?v=Rip5gLdlfDk",
-          "tags": [
-            "일본",
-            "일본 근황",
-            "일본 경제"
-          ]
-        },
-        {
-          "title": "카메라에 포착된 가장 무시무시한 피라냐의 공격 | 동물세계",
-          "channel": "동물세계",
-          "category": "기타",
-          "views": 509858,
-          "subscribers": 6810,
-          "multiple": 74.87,
-          "published_at": "2026-12-21",
-          "youtube_url": "https://www.youtube.com/watch?v=9oomklt71Ys",
-          "tags": [
-            "동물세계",
-            "동물의왕국",
-            "야생동물",
-            "동물싸움",
-            "동물공격",
-            "동물다큐",
-            "자연다큐",
-            "야생의순간",
-            "야생 동물 공격",
-            "야생 동물 싸움",
-            "동물 다큐멘터리",
-            "야생 동물 다큐멘터리"
-          ]
-        },
-        {
-          "title": "성우 본인이 직접 등판한 화제의 술게임 방송 ㅋㅋ",
-          "channel": "숏부기",
-          "category": "기타",
-          "views": 1216505,
-          "subscribers": 35300,
-          "multiple": 34.46,
-          "published_at": "2026-12-21",
-          "youtube_url": "https://www.youtube.com/watch?v=Wezmht56gQA",
+          "views": 116694,
+          "subscribers": 9840,
+          "multiple": 11.86,
+          "published_at": "2026-12-25",
+          "youtube_url": "https://www.youtube.com/watch?v=5emC7Bp7yaw",
           "tags": []
         },
         {
-          "title": "What If You Were Born With the Genetics of EVERY Animal?",
-          "channel": "Raph Explores",
+          "title": "천만 명이 보고 충격받은 한국 게임",
+          "channel": "꼬등어",
           "category": "기타",
-          "views": 1980362,
-          "subscribers": 66500,
-          "multiple": 29.78,
-          "published_at": "2026-12-23",
-          "youtube_url": "https://www.youtube.com/watch?v=gvF0sq_nFiw",
+          "views": 427131,
+          "subscribers": 44200,
+          "multiple": 9.66,
+          "published_at": "2026-12-21",
+          "youtube_url": "https://www.youtube.com/watch?v=u1P8azYlaBY",
+          "tags": []
+        },
+        {
+          "title": "대파와 계란 있으면 이렇게 끓여보세요! 얼큰 칼칼 \"고기 없이도 전문점 맛 그대로\" 속이 확 풀리는  초간단 얼큰계란탕~ 아침국, 초간단국물요리, 계란국끓이는법",
+          "channel": "쿠킹옥 Cooking OK Korean food",
+          "category": "기타",
+          "views": 619860,
+          "subscribers": 87700,
+          "multiple": 7.07,
+          "published_at": "2026-12-21",
+          "youtube_url": "https://www.youtube.com/watch?v=hTmpdRFqESM",
           "tags": [
-            "what if",
-            "what if animation",
-            "animated story",
-            "stickman animation",
-            "animation",
-            "what if series",
-            "what if you had animal powers",
-            "genetics of every animal",
-            "animal powers",
-            "animal superpowers",
-            "god genetics",
-            "dna"
+            "얼큰계란탕",
+            "얼큰대파계란탕",
+            "계란탕",
+            "계란국",
+            "아침국",
+            "쿠킹옥",
+            "아침메뉴",
+            "해장국",
+            "한식",
+            "간단국",
+            "요리",
+            "레시피"
           ]
         },
         {
-          "title": "'올공 조롱' 개그우먼 난리났다 충격 자필 사과문 발칵",
-          "channel": "대한민국 핫포커스",
+          "title": "⭐️150분⭐️지금 방송하면 난리 날 그 시절 개그ㅋㅋ [명품남녀] #지금봐도웃긴 #그시절개그 #몰아보기#추억의개그#개그야#웃긴영상#옛날코미디",
+          "channel": "라떼TV",
           "category": "기타",
-          "views": 376438,
-          "subscribers": 16900,
-          "multiple": 22.27,
-          "published_at": "2026-12-21",
-          "youtube_url": "https://www.youtube.com/watch?v=FDoEAMPIQuo",
+          "views": 136220,
+          "subscribers": 20700,
+          "multiple": 6.58,
+          "published_at": "2026-12-24",
+          "youtube_url": "https://www.youtube.com/watch?v=_8V6pQ7r678",
           "tags": [
-            "#시사뉴스",
-            "#뉴스논평",
-            "#정치뉴스",
-            "#시사토론",
-            "#속보",
-            "#정치논평",
-            "#분석 및논평",
-            "#정치토론",
-            "#대통령연설분석",
-            "#국회뉴스"
+            "개그야",
+            "명품남녀",
+            "개그야명품남녀",
+            "웃긴영상",
+            "추억의개그",
+            "김주철",
+            "조현민",
+            "남정미",
+            "옛날개그",
+            "그때그시절",
+            "옛날코미디"
           ]
+        },
+        {
+          "title": "금손 겜돌이들에게 뚫려버린 게임 근황ㅋㅋ",
+          "channel": "고인물랭킹",
+          "category": "기타",
+          "views": 512012,
+          "subscribers": 93300,
+          "multiple": 5.49,
+          "published_at": "2026-12-24",
+          "youtube_url": "https://www.youtube.com/watch?v=MV3p5KZgEJs",
+          "tags": []
         }
       ]
     }
@@ -373,9 +328,9 @@
       "title": "유시민 \"그들을 지금 다 배척했습니다\"… 대통령 지지율 깎은 사람들 정면 저격",
       "channel": "시사탄산",
       "category": "정치·경제",
-      "views": 945483,
-      "subscribers": 2190,
-      "multiple": 431.73,
+      "views": 978004,
+      "subscribers": 2290,
+      "multiple": 427.08,
       "published_at": "2026-12-25",
       "youtube_url": "https://www.youtube.com/watch?v=Hrz9glmdbH0",
       "tags": []
@@ -384,9 +339,9 @@
       "title": "(속보) 서영교 향해 진중권, 일개 의원 나부랭이가 #Shorts #정치",
       "channel": "우향우",
       "category": "정치·경제",
-      "views": 1590952,
-      "subscribers": 19700,
-      "multiple": 80.76,
+      "views": 1601619,
+      "subscribers": 19800,
+      "multiple": 80.89,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=4p2CeBl742E",
       "tags": []
@@ -395,9 +350,9 @@
       "title": "왜 마음대로 해석을 하냐고요? #정치 #국회 #김문수 #위성곤 #임시정부",
       "channel": "팩트정치",
       "category": "정치·경제",
-      "views": 289098,
+      "views": 291463,
       "subscribers": 15800,
-      "multiple": 18.3,
+      "multiple": 18.45,
       "published_at": "2026-12-26",
       "youtube_url": "https://www.youtube.com/watch?v=_Dwcsa4bjYY",
       "tags": [
@@ -411,36 +366,12 @@
       ]
     },
     {
-      "title": "[존리 대표 출연] \"9000으로 다시 가느냐가 중요한게 아닙니다, 코스피 5만을 보세요!\" #존리 _261223",
-      "channel": "경제통마늘",
-      "category": "정치·경제",
-      "views": 167737,
-      "subscribers": 19600,
-      "multiple": 8.56,
-      "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=eJ1sNiu2_iY",
-      "tags": [
-        "ytn경제라디오",
-        "ytn",
-        "보이는 라디오",
-        "생생경제",
-        "조태현의생생경제",
-        "주식",
-        "주식전망",
-        "삼전",
-        "삼성전자",
-        "SK하이닉스",
-        "주식실시간방송",
-        "주식방송"
-      ]
-    },
-    {
       "title": "왜 철 지난 색깔론이 지금 나옵니까? #정치 #국회 #김민식 #민형배 #광주",
       "channel": "팩트정치",
       "category": "정치·경제",
-      "views": 123367,
+      "views": 125435,
       "subscribers": 15800,
-      "multiple": 7.81,
+      "multiple": 7.94,
       "published_at": "2026-12-26",
       "youtube_url": "https://www.youtube.com/watch?v=J7_ryCPmlFg",
       "tags": [
@@ -454,12 +385,78 @@
       ]
     },
     {
+      "title": "한은이 환율 방어 포기한 이유..?? 환율 1540원 절망적인 전망이 나왔다..!! 살면서 이런 발표는 처음..",
+      "channel": "내일의투자소식",
+      "category": "정치·경제",
+      "views": 72783,
+      "subscribers": 10000,
+      "multiple": 7.28,
+      "published_at": "2026-12-25",
+      "youtube_url": "https://www.youtube.com/watch?v=Tv1duSEpJtA",
+      "tags": [
+        "환율",
+        "원달러 환율",
+        "환율 전망",
+        "2027년 환율 전망",
+        "내년 환율",
+        "환율 1540원",
+        "환율 폭등",
+        "한국은행",
+        "한은",
+        "한국은행 발표",
+        "환율 방어",
+        "환율 방어책"
+      ]
+    },
+    {
+      "title": "쥬라기 공원에서 버려진 실패작들을 한 곳에 모아두면 생기는 일 ㄷㄷ [영화리뷰/결말포함]",
+      "channel": "심심한편",
+      "category": "연예",
+      "views": 754180,
+      "subscribers": 4230,
+      "multiple": 178.29,
+      "published_at": "2026-12-23",
+      "youtube_url": "https://www.youtube.com/watch?v=BHfKAbmXs40",
+      "tags": [
+        "영화리뷰",
+        "결말포함",
+        "영화",
+        "SF영화",
+        "공룡",
+        "쥬라기월드",
+        "쥬라기공원",
+        "스칼렛요한슨"
+      ]
+    },
+    {
+      "title": "4K60 261223 ILLIT 아일릿 You're Under Arrest 체포하겠어 Fancam 직캠 @ PRESS START❤ ENCORE",
+      "channel": "coldnadongie",
+      "category": "연예",
+      "views": 1498407,
+      "subscribers": 12700,
+      "multiple": 117.98,
+      "published_at": "2026-12-23",
+      "youtube_url": "https://www.youtube.com/watch?v=jVHkczre0DE",
+      "tags": []
+    },
+    {
+      "title": "4K60 261223 ILLIT MOKA 아일릿 모카 It's Me Fancam 직캠 @ PRESS START❤ ENCORE",
+      "channel": "coldnadongie",
+      "category": "연예",
+      "views": 442258,
+      "subscribers": 12700,
+      "multiple": 34.82,
+      "published_at": "2026-12-23",
+      "youtube_url": "https://www.youtube.com/watch?v=m1vhQTb3YBU",
+      "tags": []
+    },
+    {
       "title": "와...🔥7개국에서 상영 금지된 영화🔥 신이 인류를 쓸어버리기로 하자, 방주를 지은 남자가 '마지막 인간'까지 없애려 한 이유 ㄷㄷ [영화리뷰/결말포함]",
       "channel": "토리시네마",
       "category": "연예",
-      "views": 128528,
-      "subscribers": 4150,
-      "multiple": 30.97,
+      "views": 140870,
+      "subscribers": 4160,
+      "multiple": 33.86,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=n9_1gk-gqzY",
       "tags": []
@@ -468,113 +465,20 @@
       "title": "서로를 영원히 귀여워하는 레이와 카즈하 | 아이돌 집밥 향우회 🇯🇵 EP.01 [SUB]",
       "channel": "스튜디오 모닥",
       "category": "연예",
-      "views": 1050603,
-      "subscribers": 47900,
-      "multiple": 21.93,
+      "views": 1138603,
+      "subscribers": 48100,
+      "multiple": 23.67,
       "published_at": "2026-12-25",
       "youtube_url": "https://www.youtube.com/watch?v=1MBePMXUSQ4",
-      "tags": []
-    },
-    {
-      "title": "‘일가족 4명 전원 사형' 너무 기괴해 영화로 만들어진 일본의 실제 사건",
-      "channel": "테가미",
-      "category": "연예",
-      "views": 510530,
-      "subscribers": 33500,
-      "multiple": 15.24,
-      "published_at": "2026-12-26",
-      "youtube_url": "https://www.youtube.com/watch?v=WDxRWXnK5uA",
-      "tags": [
-        "테가미",
-        "일본사건파일",
-        "다크재팬",
-        "일본미제사건",
-        "일본 사건사고",
-        "일본 사건",
-        "일본 실화",
-        "일본 미제사건",
-        "일본 사건 다큐멘터리",
-        "일본 사건 라디오",
-        "일본 사건 몰아보기",
-        "미제사건"
-      ]
-    },
-    {
-      "title": "일반인과는 차원이 다른 사냥꾼들만의 복수법 [영화리뷰/결말포함]",
-      "channel": "디쿠무비",
-      "category": "연예",
-      "views": 190156,
-      "subscribers": 16600,
-      "multiple": 11.46,
-      "published_at": "2026-12-22",
-      "youtube_url": "https://www.youtube.com/watch?v=9fv_dTbEreo",
-      "tags": [
-        "영화리뷰",
-        "영화결말포함",
-        "결말포함",
-        "영화리뷰 결말포함",
-        "영화리뷰결말포함",
-        "복수극",
-        "사냥꾼",
-        "스릴러",
-        "스릴러 결말포함",
-        "스릴러 영화추천",
-        "스릴러 추천"
-      ]
-    },
-    {
-      "title": "재벌남 기싸움 1초 만에 꺾어버리는 조선 악녀 포스🔥연출·대사·연기합 삼박자 진짜 미쳤습니다🔥한국 드라마 몰아보기 [결말포함 통합본]",
-      "channel": "현그레이",
-      "category": "연예",
-      "views": 202235,
-      "subscribers": 21600,
-      "multiple": 9.36,
-      "published_at": "2026-12-24",
-      "youtube_url": "https://www.youtube.com/watch?v=dpSbh8gFyic",
-      "tags": []
-    },
-    {
-      "title": "우승 포수 박동원 FA 찬바람에 타팀 팬들이 '자업자득·쌤통' 외친 진짜 이유",
-      "channel": "경기 끝 댓글창",
-      "category": "스포츠",
-      "views": 640798,
-      "subscribers": 1400,
-      "multiple": 457.71,
-      "published_at": "2026-12-20",
-      "youtube_url": "https://www.youtube.com/watch?v=EO-WrK7mkAs",
-      "tags": [
-        "박동원",
-        "박동원 FA",
-        "LG트윈스",
-        "KBO",
-        "프로야구",
-        "FA",
-        "KIA 타이거즈",
-        "두산베어스",
-        "삼성라이온즈",
-        "한화이글스",
-        "롯데자이언츠",
-        "키움히어로즈"
-      ]
-    },
-    {
-      "title": "[김민수 하이라이트] 김민수, 1골 2도움으로 경기 지배! 킬마녹전 MOTM까지 차지!",
-      "channel": "K-Talent Europe",
-      "category": "스포츠",
-      "views": 193542,
-      "subscribers": 2300,
-      "multiple": 84.15,
-      "published_at": "2026-12-26",
-      "youtube_url": "https://www.youtube.com/watch?v=8J6_6l-N0kw",
       "tags": []
     },
     {
       "title": "\"시즌 최고평점 미친 원맨쇼\" 독일무대 한경기 2골 환상득점 터트린 MVP 22살 한국 무명선수 정체 ㄷㄷ",
       "channel": "스포멘터리",
       "category": "스포츠",
-      "views": 198674,
+      "views": 198927,
       "subscribers": 2650,
-      "multiple": 74.97,
+      "multiple": 75.07,
       "published_at": "2026-12-21",
       "youtube_url": "https://www.youtube.com/watch?v=a3i-wNZ1Abo",
       "tags": []
@@ -583,20 +487,31 @@
       "title": "우리나라는 역시 손흥민 보유국! 초대형 겹경사 터졌다…“쏘니에게 또 이런 대박이!” 깜짝 소식에 대한민국 발칵!",
       "channel": "풋볼매거진",
       "category": "스포츠",
-      "views": 88055,
+      "views": 93341,
       "subscribers": 2140,
-      "multiple": 41.15,
+      "multiple": 43.62,
       "published_at": "2026-12-25",
       "youtube_url": "https://www.youtube.com/watch?v=5otZxmCtCAY",
+      "tags": []
+    },
+    {
+      "title": "전체 1순위 정현우, LG로 가나? | 키움 트레이드 시나리오 TOP3",
+      "channel": "오늘의 스포츠픽",
+      "category": "스포츠",
+      "views": 54764,
+      "subscribers": 1660,
+      "multiple": 32.99,
+      "published_at": "2026-12-24",
+      "youtube_url": "https://www.youtube.com/watch?v=KJjIdHW-ENM",
       "tags": []
     },
     {
       "title": "2027 KBO 예상순위 10위부터 1위까지, 우승 후보는 어느 팀?",
       "channel": "야구이야기 이모저모",
       "category": "스포츠",
-      "views": 134363,
+      "views": 135566,
       "subscribers": 5220,
-      "multiple": 25.74,
+      "multiple": 25.97,
       "published_at": "2026-12-23",
       "youtube_url": "https://www.youtube.com/watch?v=IHN3MoIUszs",
       "tags": [
@@ -613,200 +528,193 @@
       ]
     },
     {
-      "title": "\"여행 때 본 건 다 가짜예요...\" 한국인들이 오해하는 일본 서민들의 실제 현실",
-      "channel": "경제나그네",
-      "category": "기타",
-      "views": 1227373,
-      "subscribers": 2090,
-      "multiple": 587.26,
-      "published_at": "2026-12-20",
-      "youtube_url": "https://www.youtube.com/watch?v=Rip5gLdlfDk",
-      "tags": [
-        "일본",
-        "일본 근황",
-        "일본 경제"
-      ]
-    },
-    {
-      "title": "카메라에 포착된 가장 무시무시한 피라냐의 공격 | 동물세계",
-      "channel": "동물세계",
-      "category": "기타",
-      "views": 509858,
-      "subscribers": 6810,
-      "multiple": 74.87,
-      "published_at": "2026-12-21",
-      "youtube_url": "https://www.youtube.com/watch?v=9oomklt71Ys",
-      "tags": [
-        "동물세계",
-        "동물의왕국",
-        "야생동물",
-        "동물싸움",
-        "동물공격",
-        "동물다큐",
-        "자연다큐",
-        "야생의순간",
-        "야생 동물 공격",
-        "야생 동물 싸움",
-        "동물 다큐멘터리",
-        "야생 동물 다큐멘터리"
-      ]
-    },
-    {
-      "title": "성우 본인이 직접 등판한 화제의 술게임 방송 ㅋㅋ",
-      "channel": "숏부기",
-      "category": "기타",
-      "views": 1216505,
-      "subscribers": 35300,
-      "multiple": 34.46,
-      "published_at": "2026-12-21",
-      "youtube_url": "https://www.youtube.com/watch?v=Wezmht56gQA",
+      "title": "[KFA 리포트] 오현규 vs 에스키셰히르스포르 | 1골! 그는 팀을 터키 컵 6라운드까지 이끌었습니다!!",
+      "channel": "Korean Football Abroad",
+      "category": "스포츠",
+      "views": 72575,
+      "subscribers": 3940,
+      "multiple": 18.42,
+      "published_at": "2026-12-24",
+      "youtube_url": "https://www.youtube.com/watch?v=iD5meCVgmwA",
       "tags": []
     },
     {
-      "title": "What If You Were Born With the Genetics of EVERY Animal?",
-      "channel": "Raph Explores",
+      "title": "[교사브이로그] 퇴근 후가 더 바쁜 직장인\\머랭롤\\모찌케이크",
+      "channel": "헤이Hey",
       "category": "기타",
-      "views": 1980362,
-      "subscribers": 66500,
-      "multiple": 29.78,
-      "published_at": "2026-12-23",
-      "youtube_url": "https://www.youtube.com/watch?v=gvF0sq_nFiw",
+      "views": 116694,
+      "subscribers": 9840,
+      "multiple": 11.86,
+      "published_at": "2026-12-25",
+      "youtube_url": "https://www.youtube.com/watch?v=5emC7Bp7yaw",
+      "tags": []
+    },
+    {
+      "title": "천만 명이 보고 충격받은 한국 게임",
+      "channel": "꼬등어",
+      "category": "기타",
+      "views": 427131,
+      "subscribers": 44200,
+      "multiple": 9.66,
+      "published_at": "2026-12-21",
+      "youtube_url": "https://www.youtube.com/watch?v=u1P8azYlaBY",
+      "tags": []
+    },
+    {
+      "title": "대파와 계란 있으면 이렇게 끓여보세요! 얼큰 칼칼 \"고기 없이도 전문점 맛 그대로\" 속이 확 풀리는  초간단 얼큰계란탕~ 아침국, 초간단국물요리, 계란국끓이는법",
+      "channel": "쿠킹옥 Cooking OK Korean food",
+      "category": "기타",
+      "views": 619860,
+      "subscribers": 87700,
+      "multiple": 7.07,
+      "published_at": "2026-12-21",
+      "youtube_url": "https://www.youtube.com/watch?v=hTmpdRFqESM",
       "tags": [
-        "what if",
-        "what if animation",
-        "animated story",
-        "stickman animation",
-        "animation",
-        "what if series",
-        "what if you had animal powers",
-        "genetics of every animal",
-        "animal powers",
-        "animal superpowers",
-        "god genetics",
-        "dna"
+        "얼큰계란탕",
+        "얼큰대파계란탕",
+        "계란탕",
+        "계란국",
+        "아침국",
+        "쿠킹옥",
+        "아침메뉴",
+        "해장국",
+        "한식",
+        "간단국",
+        "요리",
+        "레시피"
       ]
     },
     {
-      "title": "'올공 조롱' 개그우먼 난리났다 충격 자필 사과문 발칵",
-      "channel": "대한민국 핫포커스",
+      "title": "⭐️150분⭐️지금 방송하면 난리 날 그 시절 개그ㅋㅋ [명품남녀] #지금봐도웃긴 #그시절개그 #몰아보기#추억의개그#개그야#웃긴영상#옛날코미디",
+      "channel": "라떼TV",
       "category": "기타",
-      "views": 376438,
-      "subscribers": 16900,
-      "multiple": 22.27,
-      "published_at": "2026-12-21",
-      "youtube_url": "https://www.youtube.com/watch?v=FDoEAMPIQuo",
+      "views": 136220,
+      "subscribers": 20700,
+      "multiple": 6.58,
+      "published_at": "2026-12-24",
+      "youtube_url": "https://www.youtube.com/watch?v=_8V6pQ7r678",
       "tags": [
-        "#시사뉴스",
-        "#뉴스논평",
-        "#정치뉴스",
-        "#시사토론",
-        "#속보",
-        "#정치논평",
-        "#분석 및논평",
-        "#정치토론",
-        "#대통령연설분석",
-        "#국회뉴스"
+        "개그야",
+        "명품남녀",
+        "개그야명품남녀",
+        "웃긴영상",
+        "추억의개그",
+        "김주철",
+        "조현민",
+        "남정미",
+        "옛날개그",
+        "그때그시절",
+        "옛날코미디"
       ]
+    },
+    {
+      "title": "금손 겜돌이들에게 뚫려버린 게임 근황ㅋㅋ",
+      "channel": "고인물랭킹",
+      "category": "기타",
+      "views": 512012,
+      "subscribers": 93300,
+      "multiple": 5.49,
+      "published_at": "2026-12-24",
+      "youtube_url": "https://www.youtube.com/watch?v=MV3p5KZgEJs",
+      "tags": []
     }
   ],
   "keywords": [
     {
+      "keyword": "지금",
+      "count": 3,
+      "total_multiple": 441.6,
+      "categories": [
+        "정치·경제",
+        "기타"
+      ]
+    },
+    {
       "keyword": "정치",
       "count": 3,
-      "total_multiple": 106.87,
+      "total_multiple": 107.28,
       "categories": [
         "정치·경제"
-      ]
-    },
-    {
-      "keyword": "결말포함",
-      "count": 3,
-      "total_multiple": 51.79,
-      "categories": [
-        "연예"
-      ]
-    },
-    {
-      "keyword": "일본",
-      "count": 2,
-      "total_multiple": 602.5,
-      "categories": [
-        "연예",
-        "기타"
-      ]
-    },
-    {
-      "keyword": "실제",
-      "count": 2,
-      "total_multiple": 602.5,
-      "categories": [
-        "연예",
-        "기타"
-      ]
-    },
-    {
-      "keyword": "우승",
-      "count": 2,
-      "total_multiple": 483.45,
-      "categories": [
-        "스포츠"
-      ]
-    },
-    {
-      "keyword": "지금",
-      "count": 2,
-      "total_multiple": 439.54,
-      "categories": [
-        "정치·경제"
-      ]
-    },
-    {
-      "keyword": "발칵",
-      "count": 2,
-      "total_multiple": 63.42,
-      "categories": [
-        "스포츠",
-        "기타"
       ]
     },
     {
       "keyword": "영화리뷰",
       "count": 2,
-      "total_multiple": 42.43,
+      "total_multiple": 212.15,
       "categories": [
         "연예"
       ]
     },
     {
-      "keyword": "국회",
+      "keyword": "결말포함",
       "count": 2,
-      "total_multiple": 26.11,
+      "total_multiple": 212.15,
       "categories": [
-        "정치·경제"
+        "연예"
       ]
     },
     {
-      "keyword": "KBO",
+      "keyword": "K60",
       "count": 2,
-      "total_multiple": 483.45,
+      "total_multiple": 152.8,
       "categories": [
-        "스포츠"
+        "연예"
       ]
     },
     {
-      "keyword": "일본 근황",
-      "count": 1,
-      "total_multiple": 587.26,
+      "keyword": "ILLIT",
+      "count": 2,
+      "total_multiple": 152.8,
       "categories": [
-        "기타"
+        "연예"
       ]
     },
     {
-      "keyword": "일본 경제",
-      "count": 1,
-      "total_multiple": 587.26,
+      "keyword": "아일릿",
+      "count": 2,
+      "total_multiple": 152.8,
       "categories": [
-        "기타"
+        "연예"
+      ]
+    },
+    {
+      "keyword": "Fancam",
+      "count": 2,
+      "total_multiple": 152.8,
+      "categories": [
+        "연예"
+      ]
+    },
+    {
+      "keyword": "직캠",
+      "count": 2,
+      "total_multiple": 152.8,
+      "categories": [
+        "연예"
+      ]
+    },
+    {
+      "keyword": "PRESS",
+      "count": 2,
+      "total_multiple": 152.8,
+      "categories": [
+        "연예"
+      ]
+    },
+    {
+      "keyword": "START",
+      "count": 2,
+      "total_multiple": 152.8,
+      "categories": [
+        "연예"
+      ]
+    },
+    {
+      "keyword": "ENCORE",
+      "count": 2,
+      "total_multiple": 152.8,
+      "categories": [
+        "연예"
       ]
     }
   ]
