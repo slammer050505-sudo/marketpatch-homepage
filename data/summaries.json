@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "date": "2026-12-30",
+      "headline": "코스피 5,177.80(-1.16%), 코스닥 779.11(+2.27%) 마감 · 반도체 약세·순환매 강세, 올해 마지막 거래일",
+      "url": "https://m.blog.naver.com/slammer5"
+    },
+    {
       "date": "2026-12-29",
       "headline": "코스피 5,238.44(+1.93%), 코스닥 761.80(+3.27%) 마감 · 개인 매수·방산 강세",
       "url": "https://m.blog.naver.com/slammer5"
@@ -26,5 +31,5 @@
       "url": "https://m.blog.naver.com/slammer5"
     }
   ],
-  "updated_at": "2026-12-24T16:40:39+09:00"
+  "updated_at": "2026-12-30T16:41:56+09:00"
 }
