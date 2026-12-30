@@ -44,6 +44,20 @@
       "url": "https://realfifty.lantertainer.com/apt/168097"
     },
     {
+      "area": "송파 가락",
+      "discount_pct": -12.7,
+      "floor": "저층",
+      "group": "large",
+      "households": 9510,
+      "lowest_eok": 24.7,
+      "moved_in": "2018.12",
+      "name": "헬리오시티",
+      "reference_eok": 28.3,
+      "size": "전용 84㎡ 전후",
+      "source": "포털 집계",
+      "url": "https://realfifty.lantertainer.com/apt/111515"
+    },
+    {
       "area": "강동 고덕",
       "discount_pct": -12.4,
       "floor": "저층",
@@ -56,20 +70,6 @@
       "size": "전용 84㎡ 전후",
       "source": "포털 집계",
       "url": "https://realfifty.lantertainer.com/apt/108187"
-    },
-    {
-      "area": "송파 가락",
-      "discount_pct": -12.4,
-      "floor": "저층",
-      "group": "large",
-      "households": 9510,
-      "lowest_eok": 24.8,
-      "moved_in": "2018.12",
-      "name": "헬리오시티",
-      "reference_eok": 28.3,
-      "size": "전용 84㎡ 전후",
-      "source": "포털 집계",
-      "url": "https://realfifty.lantertainer.com/apt/111515"
     },
     {
       "area": "서대문 남가좌",
@@ -114,6 +114,6 @@
       "url": "https://realfifty.lantertainer.com/apt/134062"
     }
   ],
-  "note": "공급 30~35평 최저 호가, 2026-12-30 오전 포털 집계 재확인(포털 기준일 표기 2026-12-29, 8개 단지 모두 최저호가 변동 없음; 올림픽파크포레온 23.9억·개포자이프레지던스 30.0억 유지). 할인율은 기준가 산정 방식이 단지마다 달라 근사 비교이며, 매수 전 원문 확인 필요",
-  "updated_at": "2026-12-30T08:59:02+09:00"
+  "note": "공급 30~35평 최저 호가, 2026-12-30 오후 포털 집계 재확인(포털 기준일 표기 2026-12-30; 헬리오시티 24.8억→24.7억, 나머지 7개 단지 최저호가 변동 없음). 할인율은 기준가 산정 방식이 단지마다 달라 근사 비교이며, 매수 전 원문 확인 필요",
+  "updated_at": "2026-12-30T17:59:56+09:00"
 }
