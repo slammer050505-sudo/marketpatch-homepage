@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T18:01:29+09:00",
-  "measured_at": "2027-01-01T18:01:29+09:00",
+  "updated_at": "2027-01-01T21:01:33+09:00",
+  "measured_at": "2027-01-01T21:01:33+09:00",
   "method": "유튜브 전용: 정치·경제/연예/스포츠/기타 각 카테고리 최근 7일 영상 중 조회수÷구독자수 배수가 큰 순 Top 5. 조회수 5만 미만·구독자 1천 미만·구독자 비공개·미성년자 중심/미확인 폭로성 영상 제외. 신문기사 사용 안 함.",
   "note": "조회수와 구독자수는 측정 시각에 유튜브에서 직접 확인한 값입니다. 급등 키워드는 오늘 카테고리 Top 5 영상 제목에서 추출했습니다.",
   "categories": [
@@ -12,9 +12,9 @@
           "title": "예금 3억, 금리 오르자 건보료 97만 원? 한도가 줄어든 이유 #건강보험료 #예금금리",
           "channel": "월가와 여의도",
           "category": "정치·경제",
-          "views": 116579,
-          "subscribers": 1440,
-          "multiple": 80.96,
+          "views": 128096,
+          "subscribers": 1450,
+          "multiple": 88.34,
           "published_at": "2026-12-30",
           "youtube_url": "https://www.youtube.com/watch?v=mJ9LDNZz-R8",
           "tags": [
@@ -32,9 +32,9 @@
           "title": "2027년 원·달러 환율 대격변, 드디어 방향이 바뀝니다 | 김영익 교수",
           "channel": "돈의 흐름 연구소",
           "category": "정치·경제",
-          "views": 53396,
-          "subscribers": 1270,
-          "multiple": 42.04,
+          "views": 53457,
+          "subscribers": 1290,
+          "multiple": 41.44,
           "published_at": "2026-12-29",
           "youtube_url": "https://www.youtube.com/watch?v=sPb-P0aAXTo",
           "tags": [
@@ -56,9 +56,9 @@
           "title": "반토막 난 코스피, 1월엔 오를까? 삼성전자 다음 자리는 22만 원? | GFM투자연구소 이진우 소장, 이정민 앵커",
           "channel": "투자극장",
           "category": "정치·경제",
-          "views": 65120,
-          "subscribers": 6330,
-          "multiple": 10.29,
+          "views": 65624,
+          "subscribers": 6340,
+          "multiple": 10.35,
           "published_at": "2026-12-30",
           "youtube_url": "https://www.youtube.com/watch?v=1N40TKUHJFg",
           "tags": []
@@ -67,9 +67,9 @@
           "title": "메가·컴포즈 웃었는데…백종원 빽다방만 울었다, 왜? / 한국경제TV뉴스",
           "channel": "Korea Business News",
           "category": "정치·경제",
-          "views": 1689946,
+          "views": 1745806,
           "subscribers": 232000,
-          "multiple": 7.28,
+          "multiple": 7.53,
           "published_at": "2026-12-30",
           "youtube_url": "https://www.youtube.com/watch?v=Q8FRzekgY1o",
           "tags": [
@@ -88,28 +88,15 @@
           ]
         },
         {
-          "title": "새로 오픈한 자영업자들을 기다리는 함정들",
-          "channel": "김원장의 보이는 경제",
+          "title": "대학생들 탄핵 규탄을 응원하는 가수 최시원이 정치에 대해서 따끔하게 멤버들에게 말했었는데",
+          "channel": "자유한국",
           "category": "정치·경제",
-          "views": 207130,
-          "subscribers": 52900,
-          "multiple": 3.92,
-          "published_at": "2026-12-30",
-          "youtube_url": "https://www.youtube.com/watch?v=j6Zx8BHidGw",
-          "tags": [
-            "김원장",
-            "보이는경제",
-            "김원장기자",
-            "투자",
-            "투자심리",
-            "주식심리",
-            "개인투자자",
-            "주식투자",
-            "주식초보",
-            "하락장",
-            "조정장",
-            "코스피"
-          ]
+          "views": 2444620,
+          "subscribers": 348000,
+          "multiple": 7.02,
+          "published_at": "2026-12-26",
+          "youtube_url": "https://www.youtube.com/watch?v=8EWO9i0ZU3E",
+          "tags": []
         }
       ]
     },
@@ -118,36 +105,12 @@
       "label": "연예",
       "items": [
         {
-          "title": "귓병을 2년이나 숨기고 욕먹던 일본 가수, 서울 관객들이 벌인 뜻밖의 행동에 무대 위에서 끝내 무너져 버린 진짜 이유 | 나카시마 미카 눈의 꽃 떼창 일본반응",
-          "channel": "월드픽코리아",
-          "category": "연예",
-          "views": 375687,
-          "subscribers": 1240,
-          "multiple": 302.97,
-          "published_at": "2026-12-27",
-          "youtube_url": "https://www.youtube.com/watch?v=ZhDHycqJWvc",
-          "tags": [
-            "나카시마 미카",
-            "눈의 꽃",
-            "눈의 꽃 원곡",
-            "나카시마 미카 눈의 꽃",
-            "눈의 꽃 떼창",
-            "나카시마 미카 내한공연",
-            "나카시마 미카 한국공연",
-            "나카시마 미카 이관개방증",
-            "나카시마 미카 근황",
-            "박효신 눈의 꽃",
-            "미안하다 사랑한다",
-            "김재중 재친구"
-          ]
-        },
-        {
           "title": "🔥공개하자마자 900만🔥시청자 돌파해버린 레전드 시리즈 | 임진왜란 2년 뒤, 일본에선 무슨 일이? 히데요시가 죽자 시작된 권력 전쟁 [몰아보기, 영화리뷰]",
           "channel": "도파민무비",
           "category": "연예",
-          "views": 220978,
-          "subscribers": 1930,
-          "multiple": 114.5,
+          "views": 225116,
+          "subscribers": 1940,
+          "multiple": 116.04,
           "published_at": "2026-12-27",
           "youtube_url": "https://www.youtube.com/watch?v=G5ru8rYTU9k",
           "tags": [
@@ -169,9 +132,9 @@
           "title": "90세 배우 백수련의 여고 동창회! 친구들이 밝힌 새벽마다 사라진 이유",
           "channel": "마담 이누마_배우 백수련",
           "category": "연예",
-          "views": 188500,
-          "subscribers": 3030,
-          "multiple": 62.21,
+          "views": 189339,
+          "subscribers": 3050,
+          "multiple": 62.08,
           "published_at": "2026-12-25",
           "youtube_url": "https://www.youtube.com/watch?v=NLGmFq_DH7s",
           "tags": [
@@ -190,38 +153,49 @@
           ]
         },
         {
-          "title": "와.. 하필이면 8년 전 배지를 내려놓고 조용히 살던 전직 강력계 형사 리암 니슨을 화나게 한 납치범들의 최후 ㄷㄷㄷ [영화리뷰/결말포함]",
-          "channel": "영화정식",
-          "category": "연예",
-          "views": 245413,
-          "subscribers": 4990,
-          "multiple": 49.18,
-          "published_at": "2026-12-29",
-          "youtube_url": "https://www.youtube.com/watch?v=L9cwTYzb38A",
-          "tags": [
-            "영화정식",
-            "영화리뷰",
-            "결말포함",
-            "영화리뷰결말포함",
-            "영화요약",
-            "영화소개",
-            "영화추천",
-            "몰아보기",
-            "넷플릭스",
-            "결말",
-            "툼스톤",
-            "영화 툼스톤"
-          ]
-        },
-        {
           "title": "와... 지금 나오면 무조건 시청률 1위 바로 찍습니다🔥시대를 앞서간 흥미로운 소재로🔥심장 쫄깃하게 만들어 밤새 정주행 각인 개쩌는 드라마🔥한국 드라마 몰아보기 [결말포함 통합본]",
           "channel": "현그레이",
           "category": "연예",
-          "views": 582817,
-          "subscribers": 22200,
-          "multiple": 26.25,
+          "views": 596834,
+          "subscribers": 22300,
+          "multiple": 26.76,
           "published_at": "2026-12-26",
           "youtube_url": "https://www.youtube.com/watch?v=LFeH2wqgCWw",
+          "tags": []
+        },
+        {
+          "title": "AI영화 | 우렁각시 | 서른 해도 기다린다더니 여드레를 못 기다렸다 [판타지 로맨스 4K]",
+          "channel": "AI Short Theater",
+          "category": "연예",
+          "views": 240011,
+          "subscribers": 27000,
+          "multiple": 8.89,
+          "published_at": "2026-12-28",
+          "youtube_url": "https://www.youtube.com/watch?v=GMLz6DX68Go",
+          "tags": [
+            "우렁각시",
+            "새털옷의 신랑",
+            "한국 민담",
+            "우렁이 각시",
+            "한국 설화",
+            "전래동화",
+            "만석",
+            "판타지 로맨스",
+            "사극",
+            "AI 영화",
+            "AI 장편영화",
+            "AI단편극장"
+          ]
+        },
+        {
+          "title": "SBS 가요대전 끝나자 사람들이 리센느 직캠으로 달려간 이유",
+          "channel": "사람이 좋다",
+          "category": "연예",
+          "views": 316432,
+          "subscribers": 42100,
+          "multiple": 7.52,
+          "published_at": "2026-12-26",
+          "youtube_url": "https://www.youtube.com/watch?v=VLJpbBss7fU",
           "tags": []
         }
       ]
@@ -234,9 +208,9 @@
           "title": "모두가 3점을 쏘는 시대, 옛날 농구로 NBA를 뒤집은 스무 살??",
           "channel": "인생전당포",
           "category": "스포츠",
-          "views": 208931,
-          "subscribers": 1560,
-          "multiple": 133.93,
+          "views": 237196,
+          "subscribers": 1580,
+          "multiple": 150.12,
           "published_at": "2026-12-31",
           "youtube_url": "https://www.youtube.com/watch?v=FsbEK9NuguA",
           "tags": [
@@ -255,36 +229,47 @@
           ]
         },
         {
-          "title": "종휘 인생 다큐｜은퇴까지 고민했던 김연경의 옛 동료, 왜 정관장에 왔을까 #여자배구",
-          "channel": "스포츠 톡파원",
+          "title": "2027 KBO 스토브리그 10개 구단 성적표 공개! 전력 변화로 본 3강 3중 4약?",
+          "channel": "야구여우",
           "category": "스포츠",
-          "views": 206201,
-          "subscribers": 1790,
-          "multiple": 115.2,
+          "views": 209170,
+          "subscribers": 1470,
+          "multiple": 142.29,
           "published_at": "2026-12-27",
-          "youtube_url": "https://www.youtube.com/watch?v=eH8xO0CdBSQ",
+          "youtube_url": "https://www.youtube.com/watch?v=nxlUPJrsjlk",
+          "tags": []
+        },
+        {
+          "title": "불꽃야구 박재욱·신재영, 트라이아웃 탈락한 선수들이 여기 모여 있었다",
+          "channel": "불꽃야구리포트",
+          "category": "스포츠",
+          "views": 113861,
+          "subscribers": 1100,
+          "multiple": 103.51,
+          "published_at": "2026-12-31",
+          "youtube_url": "https://www.youtube.com/watch?v=ws_BLpSOm6U",
           "tags": [
-            "종휘",
-            "仲慧",
-            "Zhong Hui",
-            "정관장",
-            "정관장 레드스파크스",
-            "정관장 종휘",
-            "여자배구",
-            "V리그",
-            "2026-27 V리그",
-            "아시아쿼터",
-            "아웃사이드 히터",
-            "김연경"
+            "불꽃야구",
+            "불꽃야구 박재욱",
+            "불꽃야구 신재영",
+            "박재욱",
+            "신재영",
+            "불꽃야구 트라이아웃",
+            "박재욱 결혼",
+            "신재영 근황",
+            "박재욱 근황",
+            "김지수 코치",
+            "선성권",
+            "윤정현"
           ]
         },
         {
           "title": "[김민수 하이라이트] 김민수, 1골 2도움으로 경기 지배! 킬마녹전 MOTM까지 차지!",
           "channel": "K-Talent Europe",
           "category": "스포츠",
-          "views": 220869,
+          "views": 221068,
           "subscribers": 2380,
-          "multiple": 92.8,
+          "multiple": 92.89,
           "published_at": "2026-12-26",
           "youtube_url": "https://www.youtube.com/watch?v=8J6_6l-N0kw",
           "tags": []
@@ -293,9 +278,9 @@
           "title": "불꽃야구 이홍구 근황, 박재욱에게 밀려난 원년 포수는 지금 뭐 할까?",
           "channel": "불꽃야구리포트",
           "category": "스포츠",
-          "views": 100065,
-          "subscribers": 1090,
-          "multiple": 91.8,
+          "views": 101743,
+          "subscribers": 1100,
+          "multiple": 92.49,
           "published_at": "2026-12-30",
           "youtube_url": "https://www.youtube.com/watch?v=krTCrSmGFeg",
           "tags": [
@@ -312,17 +297,6 @@
             "윤상혁",
             "이용헌"
           ]
-        },
-        {
-          "title": "\"놀러 갈 힘도 없어요\" 박항서가 통째로 바꿔 놓은 태국 선수들의 하루｜태국·베트남 반응",
-          "channel": "지구촌박수TV",
-          "category": "스포츠",
-          "views": 450890,
-          "subscribers": 4980,
-          "multiple": 90.54,
-          "published_at": "2026-12-28",
-          "youtube_url": "https://www.youtube.com/watch?v=aq702cyEPXA",
-          "tags": []
         }
       ]
     },
@@ -331,12 +305,47 @@
       "label": "기타",
       "items": [
         {
+          "title": "일주일 10만 원 벌던 개그우먼, 16년 만의 첫 대상 | 김영희",
+          "channel": "K-POP MOMENT",
+          "category": "기타",
+          "views": 175398,
+          "subscribers": 1290,
+          "multiple": 135.97,
+          "published_at": "2026-12-27",
+          "youtube_url": "https://www.youtube.com/watch?v=xrsB5eMQPx4",
+          "tags": [
+            "KBS 연예대상",
+            "개그우먼 김영희",
+            "개그콘서트",
+            "김영희",
+            "끝사랑",
+            "두분토론",
+            "말자 할매",
+            "말자쇼",
+            "소통왕 말자 할매",
+            "앙대여",
+            "연예대상 대상",
+            "윤승열"
+          ]
+        },
+        {
+          "title": "너무 리얼한 게임을 AI에게 보여주면 일어나는 일",
+          "channel": "겜담화",
+          "category": "기타",
+          "views": 559681,
+          "subscribers": 6750,
+          "multiple": 82.92,
+          "published_at": "2026-12-27",
+          "youtube_url": "https://www.youtube.com/watch?v=URLgUDq2q0I",
+          "tags": []
+        },
+        {
           "title": "부자들끼리만 골프장에서 남몰래 먹는다는 논란의 배추 요리? 이 맛있는 걸 왜 이제 알았을까요!",
           "channel": "퇴근남편의 맛있는건강요리",
           "category": "기타",
-          "views": 247765,
-          "subscribers": 3650,
-          "multiple": 67.88,
+          "views": 257209,
+          "subscribers": 3720,
+          "multiple": 69.14,
           "published_at": "2026-12-29",
           "youtube_url": "https://www.youtube.com/watch?v=gBaXsDC9kkU",
           "tags": [
@@ -355,73 +364,38 @@
           ]
         },
         {
-          "title": "일본 젊은이들 사이 화제인 '소세지 계란 볶음' 진작 알았으면 매일 먹었을 텐데!",
-          "channel": "퇴근남편의 맛있는건강요리",
+          "title": "지뢰 200만 발이 묻힌 땅, 야생동물은 어떻게 살아갈까?",
+          "channel": "서준노트",
           "category": "기타",
-          "views": 204587,
-          "subscribers": 3650,
-          "multiple": 56.05,
-          "published_at": "2026-12-27",
-          "youtube_url": "https://www.youtube.com/watch?v=A3fQKwq-yGY",
+          "views": 86904,
+          "subscribers": 1610,
+          "multiple": 53.98,
+          "published_at": "2026-12-25",
+          "youtube_url": "https://www.youtube.com/watch?v=qU79AsV1640",
           "tags": [
-            "비엔나 소시지",
-            "비엔나 소세지",
-            "소시지",
-            "소세지",
-            "양파",
-            "계란",
-            "하프 마요네즈",
-            "마요네즈",
-            "식용유",
-            "간장",
-            "굴소스",
-            "알룰로스"
-          ]
-        },
-        {
-          "title": "집밥, 매일 하면서도 몰랐습니다. ‘쓸데없는 요리습관 5가지’",
-          "channel": "초간단요리 : 요캔두잇",
-          "category": "기타",
-          "views": 185144,
-          "subscribers": 4180,
-          "multiple": 44.29,
-          "published_at": "2026-12-28",
-          "youtube_url": "https://www.youtube.com/watch?v=Rk6MfJy1BWk",
-          "tags": [
-            "집밥",
-            "집밥요리",
-            "요리습관",
-            "쓸데없는요리습관",
-            "요리꿀팁",
-            "요리팁",
-            "주부공감",
-            "주부일상",
-            "살림노하우",
-            "살림꿀팁",
-            "살림팁",
-            "집안일줄이기"
+            "비무장지대",
+            "DMZ",
+            "DMZ 야생동물",
+            "비무장지대 동물",
+            "지뢰 200만 발",
+            "지뢰밭",
+            "지뢰와 야생동물",
+            "반달가슴곰",
+            "새끼 반달가슴곰",
+            "DMZ 반달가슴곰",
+            "고라니",
+            "멧돼지"
           ]
         },
         {
           "title": "요즘 트렌드라는 1인 게임 개발 근황",
           "channel": "제삐",
           "category": "기타",
-          "views": 325353,
+          "views": 326595,
           "subscribers": 14200,
-          "multiple": 22.91,
+          "multiple": 23.0,
           "published_at": "2026-12-27",
           "youtube_url": "https://www.youtube.com/watch?v=VgOxv7T-P68",
-          "tags": []
-        },
-        {
-          "title": "게임에서 치마를 구현하기 어려운 이유",
-          "channel": "팩트백과",
-          "category": "기타",
-          "views": 235230,
-          "subscribers": 14200,
-          "multiple": 16.57,
-          "published_at": "2026-12-28",
-          "youtube_url": "https://www.youtube.com/watch?v=Y2USo-2wZzo",
           "tags": []
         }
       ]
@@ -432,9 +406,9 @@
       "title": "예금 3억, 금리 오르자 건보료 97만 원? 한도가 줄어든 이유 #건강보험료 #예금금리",
       "channel": "월가와 여의도",
       "category": "정치·경제",
-      "views": 116579,
-      "subscribers": 1440,
-      "multiple": 80.96,
+      "views": 128096,
+      "subscribers": 1450,
+      "multiple": 88.34,
       "published_at": "2026-12-30",
       "youtube_url": "https://www.youtube.com/watch?v=mJ9LDNZz-R8",
       "tags": [
@@ -452,9 +426,9 @@
       "title": "2027년 원·달러 환율 대격변, 드디어 방향이 바뀝니다 | 김영익 교수",
       "channel": "돈의 흐름 연구소",
       "category": "정치·경제",
-      "views": 53396,
-      "subscribers": 1270,
-      "multiple": 42.04,
+      "views": 53457,
+      "subscribers": 1290,
+      "multiple": 41.44,
       "published_at": "2026-12-29",
       "youtube_url": "https://www.youtube.com/watch?v=sPb-P0aAXTo",
       "tags": [
@@ -476,9 +450,9 @@
       "title": "반토막 난 코스피, 1월엔 오를까? 삼성전자 다음 자리는 22만 원? | GFM투자연구소 이진우 소장, 이정민 앵커",
       "channel": "투자극장",
       "category": "정치·경제",
-      "views": 65120,
-      "subscribers": 6330,
-      "multiple": 10.29,
+      "views": 65624,
+      "subscribers": 6340,
+      "multiple": 10.35,
       "published_at": "2026-12-30",
       "youtube_url": "https://www.youtube.com/watch?v=1N40TKUHJFg",
       "tags": []
@@ -487,9 +461,9 @@
       "title": "메가·컴포즈 웃었는데…백종원 빽다방만 울었다, 왜? / 한국경제TV뉴스",
       "channel": "Korea Business News",
       "category": "정치·경제",
-      "views": 1689946,
+      "views": 1745806,
       "subscribers": 232000,
-      "multiple": 7.28,
+      "multiple": 7.53,
       "published_at": "2026-12-30",
       "youtube_url": "https://www.youtube.com/watch?v=Q8FRzekgY1o",
       "tags": [
@@ -508,60 +482,23 @@
       ]
     },
     {
-      "title": "새로 오픈한 자영업자들을 기다리는 함정들",
-      "channel": "김원장의 보이는 경제",
+      "title": "대학생들 탄핵 규탄을 응원하는 가수 최시원이 정치에 대해서 따끔하게 멤버들에게 말했었는데",
+      "channel": "자유한국",
       "category": "정치·경제",
-      "views": 207130,
-      "subscribers": 52900,
-      "multiple": 3.92,
-      "published_at": "2026-12-30",
-      "youtube_url": "https://www.youtube.com/watch?v=j6Zx8BHidGw",
-      "tags": [
-        "김원장",
-        "보이는경제",
-        "김원장기자",
-        "투자",
-        "투자심리",
-        "주식심리",
-        "개인투자자",
-        "주식투자",
-        "주식초보",
-        "하락장",
-        "조정장",
-        "코스피"
-      ]
-    },
-    {
-      "title": "귓병을 2년이나 숨기고 욕먹던 일본 가수, 서울 관객들이 벌인 뜻밖의 행동에 무대 위에서 끝내 무너져 버린 진짜 이유 | 나카시마 미카 눈의 꽃 떼창 일본반응",
-      "channel": "월드픽코리아",
-      "category": "연예",
-      "views": 375687,
-      "subscribers": 1240,
-      "multiple": 302.97,
-      "published_at": "2026-12-27",
-      "youtube_url": "https://www.youtube.com/watch?v=ZhDHycqJWvc",
-      "tags": [
-        "나카시마 미카",
-        "눈의 꽃",
-        "눈의 꽃 원곡",
-        "나카시마 미카 눈의 꽃",
-        "눈의 꽃 떼창",
-        "나카시마 미카 내한공연",
-        "나카시마 미카 한국공연",
-        "나카시마 미카 이관개방증",
-        "나카시마 미카 근황",
-        "박효신 눈의 꽃",
-        "미안하다 사랑한다",
-        "김재중 재친구"
-      ]
+      "views": 2444620,
+      "subscribers": 348000,
+      "multiple": 7.02,
+      "published_at": "2026-12-26",
+      "youtube_url": "https://www.youtube.com/watch?v=8EWO9i0ZU3E",
+      "tags": []
     },
     {
       "title": "🔥공개하자마자 900만🔥시청자 돌파해버린 레전드 시리즈 | 임진왜란 2년 뒤, 일본에선 무슨 일이? 히데요시가 죽자 시작된 권력 전쟁 [몰아보기, 영화리뷰]",
       "channel": "도파민무비",
       "category": "연예",
-      "views": 220978,
-      "subscribers": 1930,
-      "multiple": 114.5,
+      "views": 225116,
+      "subscribers": 1940,
+      "multiple": 116.04,
       "published_at": "2026-12-27",
       "youtube_url": "https://www.youtube.com/watch?v=G5ru8rYTU9k",
       "tags": [
@@ -583,9 +520,9 @@
       "title": "90세 배우 백수련의 여고 동창회! 친구들이 밝힌 새벽마다 사라진 이유",
       "channel": "마담 이누마_배우 백수련",
       "category": "연예",
-      "views": 188500,
-      "subscribers": 3030,
-      "multiple": 62.21,
+      "views": 189339,
+      "subscribers": 3050,
+      "multiple": 62.08,
       "published_at": "2026-12-25",
       "youtube_url": "https://www.youtube.com/watch?v=NLGmFq_DH7s",
       "tags": [
@@ -604,47 +541,58 @@
       ]
     },
     {
-      "title": "와.. 하필이면 8년 전 배지를 내려놓고 조용히 살던 전직 강력계 형사 리암 니슨을 화나게 한 납치범들의 최후 ㄷㄷㄷ [영화리뷰/결말포함]",
-      "channel": "영화정식",
-      "category": "연예",
-      "views": 245413,
-      "subscribers": 4990,
-      "multiple": 49.18,
-      "published_at": "2026-12-29",
-      "youtube_url": "https://www.youtube.com/watch?v=L9cwTYzb38A",
-      "tags": [
-        "영화정식",
-        "영화리뷰",
-        "결말포함",
-        "영화리뷰결말포함",
-        "영화요약",
-        "영화소개",
-        "영화추천",
-        "몰아보기",
-        "넷플릭스",
-        "결말",
-        "툼스톤",
-        "영화 툼스톤"
-      ]
-    },
-    {
       "title": "와... 지금 나오면 무조건 시청률 1위 바로 찍습니다🔥시대를 앞서간 흥미로운 소재로🔥심장 쫄깃하게 만들어 밤새 정주행 각인 개쩌는 드라마🔥한국 드라마 몰아보기 [결말포함 통합본]",
       "channel": "현그레이",
       "category": "연예",
-      "views": 582817,
-      "subscribers": 22200,
-      "multiple": 26.25,
+      "views": 596834,
+      "subscribers": 22300,
+      "multiple": 26.76,
       "published_at": "2026-12-26",
       "youtube_url": "https://www.youtube.com/watch?v=LFeH2wqgCWw",
+      "tags": []
+    },
+    {
+      "title": "AI영화 | 우렁각시 | 서른 해도 기다린다더니 여드레를 못 기다렸다 [판타지 로맨스 4K]",
+      "channel": "AI Short Theater",
+      "category": "연예",
+      "views": 240011,
+      "subscribers": 27000,
+      "multiple": 8.89,
+      "published_at": "2026-12-28",
+      "youtube_url": "https://www.youtube.com/watch?v=GMLz6DX68Go",
+      "tags": [
+        "우렁각시",
+        "새털옷의 신랑",
+        "한국 민담",
+        "우렁이 각시",
+        "한국 설화",
+        "전래동화",
+        "만석",
+        "판타지 로맨스",
+        "사극",
+        "AI 영화",
+        "AI 장편영화",
+        "AI단편극장"
+      ]
+    },
+    {
+      "title": "SBS 가요대전 끝나자 사람들이 리센느 직캠으로 달려간 이유",
+      "channel": "사람이 좋다",
+      "category": "연예",
+      "views": 316432,
+      "subscribers": 42100,
+      "multiple": 7.52,
+      "published_at": "2026-12-26",
+      "youtube_url": "https://www.youtube.com/watch?v=VLJpbBss7fU",
       "tags": []
     },
     {
       "title": "모두가 3점을 쏘는 시대, 옛날 농구로 NBA를 뒤집은 스무 살??",
       "channel": "인생전당포",
       "category": "스포츠",
-      "views": 208931,
-      "subscribers": 1560,
-      "multiple": 133.93,
+      "views": 237196,
+      "subscribers": 1580,
+      "multiple": 150.12,
       "published_at": "2026-12-31",
       "youtube_url": "https://www.youtube.com/watch?v=FsbEK9NuguA",
       "tags": [
@@ -663,36 +611,47 @@
       ]
     },
     {
-      "title": "종휘 인생 다큐｜은퇴까지 고민했던 김연경의 옛 동료, 왜 정관장에 왔을까 #여자배구",
-      "channel": "스포츠 톡파원",
+      "title": "2027 KBO 스토브리그 10개 구단 성적표 공개! 전력 변화로 본 3강 3중 4약?",
+      "channel": "야구여우",
       "category": "스포츠",
-      "views": 206201,
-      "subscribers": 1790,
-      "multiple": 115.2,
+      "views": 209170,
+      "subscribers": 1470,
+      "multiple": 142.29,
       "published_at": "2026-12-27",
-      "youtube_url": "https://www.youtube.com/watch?v=eH8xO0CdBSQ",
+      "youtube_url": "https://www.youtube.com/watch?v=nxlUPJrsjlk",
+      "tags": []
+    },
+    {
+      "title": "불꽃야구 박재욱·신재영, 트라이아웃 탈락한 선수들이 여기 모여 있었다",
+      "channel": "불꽃야구리포트",
+      "category": "스포츠",
+      "views": 113861,
+      "subscribers": 1100,
+      "multiple": 103.51,
+      "published_at": "2026-12-31",
+      "youtube_url": "https://www.youtube.com/watch?v=ws_BLpSOm6U",
       "tags": [
-        "종휘",
-        "仲慧",
-        "Zhong Hui",
-        "정관장",
-        "정관장 레드스파크스",
-        "정관장 종휘",
-        "여자배구",
-        "V리그",
-        "2026-27 V리그",
-        "아시아쿼터",
-        "아웃사이드 히터",
-        "김연경"
+        "불꽃야구",
+        "불꽃야구 박재욱",
+        "불꽃야구 신재영",
+        "박재욱",
+        "신재영",
+        "불꽃야구 트라이아웃",
+        "박재욱 결혼",
+        "신재영 근황",
+        "박재욱 근황",
+        "김지수 코치",
+        "선성권",
+        "윤정현"
       ]
     },
     {
       "title": "[김민수 하이라이트] 김민수, 1골 2도움으로 경기 지배! 킬마녹전 MOTM까지 차지!",
       "channel": "K-Talent Europe",
       "category": "스포츠",
-      "views": 220869,
+      "views": 221068,
       "subscribers": 2380,
-      "multiple": 92.8,
+      "multiple": 92.89,
       "published_at": "2026-12-26",
       "youtube_url": "https://www.youtube.com/watch?v=8J6_6l-N0kw",
       "tags": []
@@ -701,9 +660,9 @@
       "title": "불꽃야구 이홍구 근황, 박재욱에게 밀려난 원년 포수는 지금 뭐 할까?",
       "channel": "불꽃야구리포트",
       "category": "스포츠",
-      "views": 100065,
-      "subscribers": 1090,
-      "multiple": 91.8,
+      "views": 101743,
+      "subscribers": 1100,
+      "multiple": 92.49,
       "published_at": "2026-12-30",
       "youtube_url": "https://www.youtube.com/watch?v=krTCrSmGFeg",
       "tags": [
@@ -722,23 +681,47 @@
       ]
     },
     {
-      "title": "\"놀러 갈 힘도 없어요\" 박항서가 통째로 바꿔 놓은 태국 선수들의 하루｜태국·베트남 반응",
-      "channel": "지구촌박수TV",
-      "category": "스포츠",
-      "views": 450890,
-      "subscribers": 4980,
-      "multiple": 90.54,
-      "published_at": "2026-12-28",
-      "youtube_url": "https://www.youtube.com/watch?v=aq702cyEPXA",
+      "title": "일주일 10만 원 벌던 개그우먼, 16년 만의 첫 대상 | 김영희",
+      "channel": "K-POP MOMENT",
+      "category": "기타",
+      "views": 175398,
+      "subscribers": 1290,
+      "multiple": 135.97,
+      "published_at": "2026-12-27",
+      "youtube_url": "https://www.youtube.com/watch?v=xrsB5eMQPx4",
+      "tags": [
+        "KBS 연예대상",
+        "개그우먼 김영희",
+        "개그콘서트",
+        "김영희",
+        "끝사랑",
+        "두분토론",
+        "말자 할매",
+        "말자쇼",
+        "소통왕 말자 할매",
+        "앙대여",
+        "연예대상 대상",
+        "윤승열"
+      ]
+    },
+    {
+      "title": "너무 리얼한 게임을 AI에게 보여주면 일어나는 일",
+      "channel": "겜담화",
+      "category": "기타",
+      "views": 559681,
+      "subscribers": 6750,
+      "multiple": 82.92,
+      "published_at": "2026-12-27",
+      "youtube_url": "https://www.youtube.com/watch?v=URLgUDq2q0I",
       "tags": []
     },
     {
       "title": "부자들끼리만 골프장에서 남몰래 먹는다는 논란의 배추 요리? 이 맛있는 걸 왜 이제 알았을까요!",
       "channel": "퇴근남편의 맛있는건강요리",
       "category": "기타",
-      "views": 247765,
-      "subscribers": 3650,
-      "multiple": 67.88,
+      "views": 257209,
+      "subscribers": 3720,
+      "multiple": 69.14,
       "published_at": "2026-12-29",
       "youtube_url": "https://www.youtube.com/watch?v=gBaXsDC9kkU",
       "tags": [
@@ -757,98 +740,62 @@
       ]
     },
     {
-      "title": "일본 젊은이들 사이 화제인 '소세지 계란 볶음' 진작 알았으면 매일 먹었을 텐데!",
-      "channel": "퇴근남편의 맛있는건강요리",
+      "title": "지뢰 200만 발이 묻힌 땅, 야생동물은 어떻게 살아갈까?",
+      "channel": "서준노트",
       "category": "기타",
-      "views": 204587,
-      "subscribers": 3650,
-      "multiple": 56.05,
-      "published_at": "2026-12-27",
-      "youtube_url": "https://www.youtube.com/watch?v=A3fQKwq-yGY",
+      "views": 86904,
+      "subscribers": 1610,
+      "multiple": 53.98,
+      "published_at": "2026-12-25",
+      "youtube_url": "https://www.youtube.com/watch?v=qU79AsV1640",
       "tags": [
-        "비엔나 소시지",
-        "비엔나 소세지",
-        "소시지",
-        "소세지",
-        "양파",
-        "계란",
-        "하프 마요네즈",
-        "마요네즈",
-        "식용유",
-        "간장",
-        "굴소스",
-        "알룰로스"
-      ]
-    },
-    {
-      "title": "집밥, 매일 하면서도 몰랐습니다. ‘쓸데없는 요리습관 5가지’",
-      "channel": "초간단요리 : 요캔두잇",
-      "category": "기타",
-      "views": 185144,
-      "subscribers": 4180,
-      "multiple": 44.29,
-      "published_at": "2026-12-28",
-      "youtube_url": "https://www.youtube.com/watch?v=Rk6MfJy1BWk",
-      "tags": [
-        "집밥",
-        "집밥요리",
-        "요리습관",
-        "쓸데없는요리습관",
-        "요리꿀팁",
-        "요리팁",
-        "주부공감",
-        "주부일상",
-        "살림노하우",
-        "살림꿀팁",
-        "살림팁",
-        "집안일줄이기"
+        "비무장지대",
+        "DMZ",
+        "DMZ 야생동물",
+        "비무장지대 동물",
+        "지뢰 200만 발",
+        "지뢰밭",
+        "지뢰와 야생동물",
+        "반달가슴곰",
+        "새끼 반달가슴곰",
+        "DMZ 반달가슴곰",
+        "고라니",
+        "멧돼지"
       ]
     },
     {
       "title": "요즘 트렌드라는 1인 게임 개발 근황",
       "channel": "제삐",
       "category": "기타",
-      "views": 325353,
+      "views": 326595,
       "subscribers": 14200,
-      "multiple": 22.91,
+      "multiple": 23.0,
       "published_at": "2026-12-27",
       "youtube_url": "https://www.youtube.com/watch?v=VgOxv7T-P68",
-      "tags": []
-    },
-    {
-      "title": "게임에서 치마를 구현하기 어려운 이유",
-      "channel": "팩트백과",
-      "category": "기타",
-      "views": 235230,
-      "subscribers": 14200,
-      "multiple": 16.57,
-      "published_at": "2026-12-28",
-      "youtube_url": "https://www.youtube.com/watch?v=Y2USo-2wZzo",
       "tags": []
     }
   ],
   "keywords": [
     {
-      "keyword": "일본",
+      "keyword": "불꽃야구",
       "count": 2,
-      "total_multiple": 359.02,
+      "total_multiple": 196.0,
       "categories": [
-        "연예",
-        "기타"
+        "스포츠"
       ]
     },
     {
-      "keyword": "영화리뷰",
+      "keyword": "박재욱",
       "count": 2,
-      "total_multiple": 163.68,
+      "total_multiple": 196.0,
       "categories": [
-        "연예"
+        "스포츠"
       ]
     },
     {
       "keyword": "시대",
       "count": 2,
-      "total_multiple": 160.18,
+      "total_multiple": 176.88,
       "categories": [
         "연예",
         "스포츠"
@@ -857,7 +804,7 @@
     {
       "keyword": "몰아보기",
       "count": 2,
-      "total_multiple": 140.75,
+      "total_multiple": 142.8,
       "categories": [
         "연예"
       ]
@@ -865,66 +812,66 @@
     {
       "keyword": "지금",
       "count": 2,
-      "total_multiple": 118.05,
+      "total_multiple": 119.25,
       "categories": [
         "연예",
         "스포츠"
       ]
     },
     {
-      "keyword": "매일",
-      "count": 2,
-      "total_multiple": 100.34,
-      "categories": [
-        "기타"
-      ]
-    },
-    {
-      "keyword": "결말포함",
-      "count": 2,
-      "total_multiple": 75.43,
-      "categories": [
-        "연예"
-      ]
-    },
-    {
       "keyword": "게임",
       "count": 2,
-      "total_multiple": 39.48,
+      "total_multiple": 105.92,
       "categories": [
         "기타"
       ]
     },
     {
-      "keyword": "나카시마 미카",
+      "keyword": "3점슛",
       "count": 1,
-      "total_multiple": 302.97,
+      "total_multiple": 150.12,
       "categories": [
-        "연예"
+        "스포츠"
       ]
     },
     {
-      "keyword": "눈의 꽃",
+      "keyword": "Cooper Flagg",
       "count": 1,
-      "total_multiple": 302.97,
+      "total_multiple": 150.12,
       "categories": [
-        "연예"
+        "스포츠"
       ]
     },
     {
-      "keyword": "눈의 꽃 원곡",
+      "keyword": "NBA",
       "count": 1,
-      "total_multiple": 302.97,
+      "total_multiple": 150.12,
       "categories": [
-        "연예"
+        "스포츠"
       ]
     },
     {
-      "keyword": "나카시마 미카 눈의 꽃",
+      "keyword": "NBA 신인왕",
       "count": 1,
-      "total_multiple": 302.97,
+      "total_multiple": 150.12,
       "categories": [
-        "연예"
+        "스포츠"
+      ]
+    },
+    {
+      "keyword": "NBA 천재",
+      "count": 1,
+      "total_multiple": 150.12,
+      "categories": [
+        "스포츠"
+      ]
+    },
+    {
+      "keyword": "NBA 하이라이트",
+      "count": 1,
+      "total_multiple": 150.12,
+      "categories": [
+        "스포츠"
       ]
     }
   ]
